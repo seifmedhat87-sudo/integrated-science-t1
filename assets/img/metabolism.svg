@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" preserveAspectRatio="xMidYMid meet" role="img"><defs><marker id="ah-2f7d4f" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2f7d4f"/></marker><marker id="ah-c2560c" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c2560c"/></marker><marker id="ah-ffffff" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker></defs>
+<rect x="455" y="10" width="435" height="380" rx="14" fill="#f8fbf8" stroke="#d3dce2" stroke-width="1.5" opacity="1"/>
+<text x="672" y="42" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="17" font-weight="600" fill="#c2560c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أ) عمليات الهدم</text>
+<text x="672" y="66" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">تكسير جزيئات معقدة وإطلاق طاقة</text>
+<rect x="500" y="90" width="120" height="54" rx="10" fill="#ffe8cc" stroke="#c2560c" stroke-width="2" opacity="1"/>
+<text x="560" y="122" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">جلوكوز</text>
+<line x1="628" y1="117" x2="706" y2="117" stroke="#c2560c" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ah-c2560c)" opacity="1"/>
+<text x="667" y="104" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#c2560c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">تنفس خلوي</text>
+<rect x="714" y="82" width="150" height="72" rx="10" fill="#ffffff" stroke="#c2560c" stroke-width="2" opacity="1"/>
+<text x="789" y="106" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">ثاني أكسيد</text>
+<text x="789" y="126" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الكربون + ماء</text>
+<text x="789" y="146" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#c2560c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">+ طاقة</text>
+<text x="672" y="200" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">طاقة + نواتج بسيطة</text>
+<rect x="500" y="220" width="364" height="150" rx="10" fill="#fffdf7" stroke="#b06f00" stroke-width="1.5" opacity="1"/>
+<text x="682" y="250" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#b06f00" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">مثال من الكتاب:</text>
+<text x="682" y="278" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">تكسير سكر الجلوكوز أثناء التنفس</text>
+<text x="682" y="300" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الخلوي إلى ثاني أكسيد الكربون</text>
+<text x="682" y="322" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">وماء لإنتاج طاقة</text>
+<text x="682" y="352" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#c2560c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الهدم = إطلاق الطاقة المخزنة</text>
+<rect x="10" y="10" width="435" height="380" rx="14" fill="#f8fbfd" stroke="#d3dce2" stroke-width="1.5" opacity="1"/>
+<text x="227" y="42" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="17" font-weight="600" fill="#2f7d4f" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">ب) عمليات البناء</text>
+<text x="227" y="66" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">تكوين جزيئات كبيرة باستهلاك طاقة</text>
+<rect x="40" y="90" width="150" height="54" rx="10" fill="#d8f0d8" stroke="#2f7d4f" stroke-width="2" opacity="1"/>
+<text x="115" y="122" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">مواد بسيطة</text>
+<line x1="196" y1="117" x2="274" y2="117" stroke="#2f7d4f" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ah-2f7d4f)" opacity="1"/>
+<text x="235" y="104" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#2f7d4f" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">بناء ضوئي</text>
+<rect x="282" y="82" width="140" height="72" rx="10" fill="#ffffff" stroke="#2f7d4f" stroke-width="2" opacity="1"/>
+<text x="352" y="106" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">جلوكوز</text>
+<text x="352" y="126" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">+ أكسجين</text>
+<text x="352" y="146" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#2f7d4f" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">باستهلاك طاقة</text>
+<rect x="40" y="220" width="364" height="150" rx="10" fill="#f7fdf9" stroke="#2f7d4f" stroke-width="1.5" opacity="1"/>
+<text x="222" y="250" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#2f7d4f" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أمثلة من الكتاب:</text>
+<text x="222" y="278" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">البناء الضوئي في النبات</text>
+<text x="222" y="300" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">بناء البروتينات من الأحماض الأمينية</text>
+<text x="222" y="332" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#2f7d4f" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">البناء = تخزين الطاقة في الروابط</text>
+</svg>

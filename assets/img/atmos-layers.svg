@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" preserveAspectRatio="xMidYMid meet" role="img"><defs><marker id="ah-b06f00" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b06f00"/></marker><marker id="ah-ffffff" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker></defs>
+<rect x="10" y="10" width="880" height="450" rx="14" fill="#f7fbfd" stroke="#d3dce2" stroke-width="1.5" opacity="1"/>
+<text x="450" y="40" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="18" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">طبقات الغلاف الجوي من سطح الأرض إلى الفضاء</text>
+<rect x="80" y="400" width="300" height="46" rx="8" fill="#cfe6d8" stroke="#2f7d4f" stroke-width="1.5" opacity="1"/>
+<text x="230" y="428" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1c5c3a" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">سطح الأرض</text>
+<rect x="80" y="300" width="300" height="100" rx="12" fill="#bfe3f2" stroke="#ffffff" stroke-width="1.4" opacity="1"/>
+<text x="230" y="355.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">التروبوسفير</text>
+<text x="430" y="348.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">0 – 10 كم</text>
+<text x="430" y="365.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الطقس والسحب والرياح والحياة</text>
+<rect x="80" y="240" width="300" height="60" rx="12" fill="#dbeaf5" stroke="#ffffff" stroke-width="1.4" opacity="1"/>
+<text x="230" y="275.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الستراتوسفير</text>
+<text x="430" y="268.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">10 – 50 كم</text>
+<text x="430" y="285.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">طبقة الأوزون تمتص UV، تحليق الطائرات</text>
+<rect x="80" y="196" width="300" height="44" rx="12" fill="#c9d8ea" stroke="#ffffff" stroke-width="1.4" opacity="1"/>
+<text x="230" y="223.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الميزوسفير</text>
+<text x="430" y="216.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">50 – 80 كم</text>
+<text x="430" y="233.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أبرد طبقة (−93 °م) تحرق الشهب</text>
+<rect x="80" y="150" width="300" height="46" rx="12" fill="#f6dede" stroke="#ffffff" stroke-width="1.4" opacity="1"/>
+<text x="230" y="178.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الثيرموسفير</text>
+<text x="430" y="171.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">80 – 700 كم</text>
+<text x="430" y="188.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">تمتص الإشعاع، حرارة تتجاوز 2000 °م</text>
+<rect x="80" y="110" width="300" height="40" rx="12" fill="#ece4f5" stroke="#ffffff" stroke-width="1.4" opacity="1"/>
+<text x="230" y="135.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الإكسوسفير</text>
+<text x="430" y="128.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">700 – 1000 كم</text>
+<text x="430" y="145.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">مدارات الأقمار الصناعية</text>
+<line x1="392" y1="110" x2="392" y2="446" stroke="#5d666d" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<rect x="600" y="232" width="268" height="30" rx="9" fill="#fff3bf" stroke="#b06f00" stroke-width="2" opacity="1"/>
+<text x="734.0" y="251.32" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5a4508" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">طبقة الأوزون: 20 – 40 كم</text>
+<line x1="600" y1="247" x2="560" y2="262" stroke="#b06f00" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ah-b06f00)" opacity="1"/>
+<text x="700" y="120" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#c2560c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أشعة الشمس</text>
+<line x1="660" y1="138" x2="650" y2="236" stroke="#ffe0a3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="700" y1="138" x2="690" y2="236" stroke="#ffe0a3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="740" y1="138" x2="730" y2="236" stroke="#ffe0a3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="780" y1="138" x2="770" y2="236" stroke="#ffe0a3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="820" y1="138" x2="810" y2="236" stroke="#ffe0a3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<rect x="600" y="380" width="268" height="40" rx="9" fill="#ffe8cc" stroke="#c2560c" stroke-width="2" opacity="1"/>
+<text x="734.0" y="404.32" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#6b3512" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الإشعاع فوق البنفسجي يُمتص في الأوزون</text>
+</svg>

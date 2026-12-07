@@ -1,0 +1,84 @@
+{
+ "lesson": "lesson-10-1",
+ "title": "التوازن البيئي ودور الإنسان في استدامة الحياة المائية",
+ "segments": [
+  {
+   "id": "seg-01",
+   "text_file": "seg-01.txt",
+   "section": "s1",
+   "section_title": "أهمية التوازن البيئي في النظم المائية"
+  },
+  {
+   "id": "seg-02",
+   "text_file": "seg-02.txt",
+   "section": "s1",
+   "section_title": "أهمية التوازن البيئي في النظم المائية"
+  },
+  {
+   "id": "seg-03",
+   "text_file": "seg-03.txt",
+   "section": "s1",
+   "section_title": "أهمية التوازن البيئي في النظم المائية"
+  },
+  {
+   "id": "seg-04",
+   "text_file": "seg-04.txt",
+   "section": "s1",
+   "section_title": "أهمية التوازن البيئي في النظم المائية"
+  },
+  {
+   "id": "seg-05",
+   "text_file": "seg-05.txt",
+   "section": "s2",
+   "section_title": "مثال على التوازن: الشعاب المرجانية"
+  },
+  {
+   "id": "seg-06",
+   "text_file": "seg-06.txt",
+   "section": "s3",
+   "section_title": "تأثير الأنشطة البشرية على الحياة المائية"
+  },
+  {
+   "id": "seg-07",
+   "text_file": "seg-07.txt",
+   "section": "s4",
+   "section_title": "دور الإنسان في المحافظة على التوازن البيئي"
+  },
+  {
+   "id": "seg-08",
+   "text_file": "seg-08.txt",
+   "section": "s4",
+   "section_title": "دور الإنسان في المحافظة على التوازن البيئي"
+  },
+  {
+   "id": "seg-09",
+   "text_file": "seg-09.txt",
+   "section": "s4",
+   "section_title": "دور الإنسان في المحافظة على التوازن البيئي"
+  },
+  {
+   "id": "seg-10",
+   "text_file": "seg-10.txt",
+   "section": "s5",
+   "section_title": "بحث واستقصاء: خطة حماية نهر النيل"
+  },
+  {
+   "id": "seg-11",
+   "text_file": "seg-11.txt",
+   "section": "s5",
+   "section_title": "بحث واستقصاء: خطة حماية نهر النيل"
+  },
+  {
+   "id": "seg-12",
+   "text_file": "seg-12.txt",
+   "section": "s5",
+   "section_title": "بحث واستقصاء: خطة حماية نهر النيل"
+  },
+  {
+   "id": "seg-13",
+   "text_file": "seg-13.txt",
+   "section": "s5",
+   "section_title": "بحث واستقصاء: خطة حماية نهر النيل"
+  }
+ ]
+}

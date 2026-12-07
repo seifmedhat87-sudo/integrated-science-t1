@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" preserveAspectRatio="xMidYMid meet" role="img"><defs><marker id="ah-2f7d4f" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2f7d4f"/></marker><marker id="ah-c2560c" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c2560c"/></marker><marker id="ah-ffffff" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker><marker id="ah-1c6f9c" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1c6f9c"/></marker></defs>
+<rect x="0" y="0" width="1000" height="452" rx="0" fill="#f3f9fe" stroke="none" stroke-width="0" opacity="1"/>
+<line x1="174.84386151479202" y1="115.52282118611355" x2="200.3255925386643" y2="120.68822378678514" stroke="#b06f00" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<line x1="150.04681494683754" y1="152.34254494503935" x2="164.41262854369575" y2="174.0133409548846" stroke="#b06f00" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<line x1="106.47717881388645" y1="160.84386151479202" x2="101.31177621321487" y2="186.3255925386643" stroke="#b06f00" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<line x1="69.65745505496065" y1="136.04681494683754" x2="47.98665904511542" y2="150.41262854369575" stroke="#b06f00" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<line x1="61.15613848520798" y1="92.47717881388644" x2="35.674407461335704" y2="87.31177621321486" stroke="#b06f00" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<line x1="85.95318505316246" y1="55.65745505496064" x2="71.58737145630425" y2="33.98665904511542" stroke="#b06f00" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<line x1="129.52282118611356" y1="47.15613848520798" x2="134.68822378678513" y2="21.674407461335704" stroke="#b06f00" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<line x1="166.34254494503935" y1="71.95318505316246" x2="188.0133409548846" y2="57.587371456304254" stroke="#b06f00" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<ellipse cx="118" cy="104" rx="44" ry="44" fill="#fff3bf" stroke="#b06f00" stroke-width="3" opacity="1"/>
+<text x="118" y="108" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="15" font-weight="600" fill="#7a4c00" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الشمس</text>
+<text x="118" y="236" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#b06f00" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">محرك دورة الماء</text>
+<g data-g="cond"><path d="M 540 150 q 26 -44 68 -32 q 20 -40 62 -22 q 40 -18 58 18 q 44 2 40 34 q 4 28 -34 30 l -160 0 q -40 -2 -34 -28 z" fill="#ffffff" stroke="#1c6f9c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/></g>
+<g data-g="cond"><path d="M 286 104 q 18 -30 46 -22 q 14 -28 44 -15 q 28 -12 40 12 q 30 2 27 23 q 3 19 -23 21 l -112 0 q -28 -2 -22 -19 z" fill="#f8fcff" stroke="#1c6f9c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/></g>
+<g data-g="cond"><text x="700" y="62" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="15" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">تكاثف وتكوين السحب</text></g>
+<g data-g="precip"><line x1="556" y1="202" x2="546" y2="250" stroke="#1c6f9c" stroke-width="3" stroke-linecap="round" opacity="1"/></g>
+<g data-g="precip"><line x1="590" y1="202" x2="580" y2="250" stroke="#1c6f9c" stroke-width="3" stroke-linecap="round" opacity="1"/></g>
+<g data-g="precip"><line x1="624" y1="202" x2="614" y2="250" stroke="#1c6f9c" stroke-width="3" stroke-linecap="round" opacity="1"/></g>
+<g data-g="precip"><line x1="658" y1="202" x2="648" y2="250" stroke="#1c6f9c" stroke-width="3" stroke-linecap="round" opacity="1"/></g>
+<g data-g="precip"><line x1="692" y1="202" x2="682" y2="250" stroke="#1c6f9c" stroke-width="3" stroke-linecap="round" opacity="1"/></g>
+<g data-g="precip"><text x="504" y="262" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="15" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">هطول (مطر وثلج)</text></g>
+<path d="M 630 470 q 62 -16 124 -2 q 62 14 124 -2 q 62 -16 122 2 l 0 152 l -370 0 z" fill="#c4e5f8" stroke="#1c6f9c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 654 506 q 34 12 68 0 q 34 -12 68 0" fill="none" stroke="#1c6f9c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+<path d="M 806 534 q 34 12 68 0 q 34 -12 68 0" fill="none" stroke="#1c6f9c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+<text x="830" y="566" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="16" font-weight="600" fill="#0d4a6b" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">البحر والمحيطات</text>
+<text x="866" y="594" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">٩٧٪ من مياه الأرض مالحة</text>
+<g data-g="evap"><path d="M 676 468 q 10 -66 40 -104" fill="none" stroke="#c2560c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-c2560c)" opacity="0.95"/></g>
+<g data-g="evap"><path d="M 774 468 q 10 -66 40 -104" fill="none" stroke="#c2560c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-c2560c)" opacity="0.95"/></g>
+<g data-g="evap"><path d="M 872 468 q 10 -66 40 -104" fill="none" stroke="#c2560c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-c2560c)" opacity="0.95"/></g>
+<g data-g="evap"><text x="724" y="336" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="15" font-weight="600" fill="#c2560c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">تبخر</text></g>
+<path d="M 0 472 q 130 -16 220 2 q 96 18 190 -6 q 96 10 250 -6 l 0 158 l -660 0 z" fill="#d8f0d8" stroke="#2f7d4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 44 468 l 84 -92 l 60 92 z" fill="#e9f0f4" stroke="#3a4a57" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 44 468 l 84 -92 l 18 30 l -46 62 z" fill="#ffffff" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="196" y="428" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#3a4a57" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">جبل</text>
+<g data-g="runoff"><path d="M 300 470 q 66 26 132 18 q 84 -8 128 16" fill="none" stroke="#1c6f9c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/></g>
+<g data-g="runoff"><text x="348" y="528" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#0d4a6b" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">جريان سطحي</text></g>
+<g data-g="runoff"><path d="M 148 500 l 0 62" fill="none" stroke="#1c6f9c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-1c6f9c)" opacity="1"/></g>
+<g data-g="runoff"><text x="214" y="542" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#0d4a6b" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">تسرب</text></g>
+<g data-g="runoff"><rect x="56" y="574" width="470" height="16" rx="7" fill="#cfe9f7" stroke="#1c6f9c" stroke-width="2" opacity="1"/></g>
+<g data-g="runoff"><text x="290" y="566" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#0d4a6b" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">المياه الجوفية</text></g>
+<g data-g="trans"><rect x="424" y="424" width="14" height="48" rx="4" fill="#8a5a2b" stroke="#6b4420" stroke-width="2" opacity="1"/></g>
+<g data-g="trans"><ellipse cx="431" cy="396" rx="48" ry="36" fill="#bfe3c2" stroke="#2f7d4f" stroke-width="2.5" opacity="1"/></g>
+<g data-g="trans"><path d="M 431 362 q 4 -50 34 -76" fill="none" stroke="#2f7d4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-2f7d4f)" opacity="1"/></g>
+<g data-g="trans"><text x="516" y="330" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#2f7d4f" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">نتح</text></g>
+</svg>

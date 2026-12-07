@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9-1 تأثير الضغط المائي على الكائنات الحية — العلوم المتكاملة | الصف الأول الثانوي</title>
+<meta name="description" content="كل 10 أمتار تحت سطح البحر تضيف نحو ضغط جوي واحد. وعلى هذا التدرج بنت الكائنات البحرية تكيفاتها: مثانة عوم تضبط الطفو، وهياكل عظمية أو غضروفية، وأغشية خلوية مرنة في الأعماق السحيقة.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="assets/lib/katex/katex.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/listening.css">
+<script src="assets/lib/katex/katex.min.js"></script>
+<script src="assets/lib/chart.umd.js"></script>
+<script src="assets/lib/3Dmol-min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/listening.js" defer></script>
+</head>
+<body style="--acc:#6a4b8c;--acc-ink:#4c3664;--acc-soft:#eee7f6">
+<header class="topbar"><div class="topbar-in">
+  <a class="btn-back" href="index.html">كل الدروس</a>
+  <div class="brand">العلوم المتكاملة <span>· أولى ثانوي · الترم الأول</span></div>
+  <div class="spacer"></div>
+  <div class="brand" style="font-weight:500">الوحدة الأولى · النظام البيئي المائي</div>
+</div></header>
+<main>
+  <section class="lhero"><div class="wrap">
+    <div class="eyebrow">الوحدة الأولى — النظام البيئي المائي · درس 9-1</div>
+    <h1>تأثير الضغط المائي على الكائنات الحية</h1>
+    <p class="lede">كل 10 أمتار تحت سطح البحر تضيف نحو ضغط جوي واحد. وعلى هذا التدرج بنت الكائنات البحرية تكيفاتها: مثانة عوم تضبط الطفو، وهياكل عظمية أو غضروفية، وأغشية خلوية مرنة في الأعماق السحيقة.</p>
+    <div class="chips"><span class="acc">درس 9-1</span><span>ص 54–57 من الكتاب</span><span>رسم توضيحي</span><span>حاسبة ضغط</span><span>13 سؤال</span></div>
+  </div></section>
+
+  <div class="wrap">
+  <!-- LISTEN:START -->
+  <section class="listen" id="listen" aria-label="وضع الاستماع">
+    <div class="listen-in">
+      <div class="listen-top">
+        <span class="kind">وضع الاستماع</span>
+        <h2>اسمع الدرس</h2>
+        <span class="hint" id="lp-hint">شغّل الصوت، والقسم اللي بيتشرح بيتحدد لوحده</span>
+      </div>
+      <div class="listen-grid">
+        <div class="lp-stage">
+          <div class="lp-media" id="lp-media"></div>
+          <div class="lp-meta"><span class="lp-badge" id="lp-badge"></span><h3 class="lp-title" id="lp-title"></h3></div>
+          <ol class="lp-points" id="lp-points"></ol>
+        </div>
+        <div>
+          <div class="lp-controls">
+            <button class="lp-play" id="lp-play" type="button" data-state="paused" aria-label="تشغيل"><i></i></button>
+            <div class="lp-main">
+              <div class="lp-bar"><input class="lp-seek" id="lp-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="موضع الصوت"></div>
+              <div class="lp-times"><b id="lp-cur">0:00</b><span>/</span><span id="lp-dur">—</span></div>
+            </div>
+            <div class="lp-extra">
+              <button class="lp-mini" id="lp-back" type="button" aria-label="ارجع عشر ثوان">&minus;10</button>
+              <button class="lp-mini" id="lp-fwd" type="button" aria-label="قدم عشر ثوان">+10</button>
+              <button class="lp-mini" id="lp-rate" type="button" aria-label="سرعة القراءة">1&times;</button>
+            </div>
+          </div>
+          <ol class="lp-chips" id="lp-chips"></ol>
+        </div>
+      </div>
+      <audio id="listen-audio" preload="metadata" src="audio/lesson-9-1.mp3"></audio>
+    </div>
+  </section>
+  <script id="listen-config" type="application/json">{"key":"lesson-9-1","audio":"audio/lesson-9-1.mp3","total":688.7,"real_audio":true,"sections":{"s1":{"badge":"القسم ١","title":"الضغط في باطن السائل","points":["السوائل تقاوم الانضغاط بعكس الغازات","الضغط = وزن عمود السائل على وحدة المساحات","F = P × A والقوة عمودية على السطح","يزداد بالعمق وبالكثافة: البحر أعلى من البحيرة"]},"s2":{"badge":"القسم ٢","title":"الضغط الكلي تحت سطح البحر","points":["عند السطح: 1 ضغط جوي","كل 10 م تضيف نحو ضغط جوي","100 م = 11 ضغطًا جويًا، و1000 م = 101","P = Pₐ + ρgh"]},"s3":{"badge":"القسم ٣","title":"أولًا: المثانة الهوائية (كيس العوم)","points":["السطحية: بنية أقل قوة","200–1000 م: مثانة عوم غازية للطفو (السلمون)","أكثر من 2000 م: هياكل مدمجة وسوائل داخلية","الراي ومثانة السوائل والكبد الزيتي"]},"s4":{"badge":"القسم ٤","title":"ثانيًا: الهيكل العظمي والغضروفي","points":["العظمية (بلطي، بوري): دعم قوي وتحكم في الحركة","الغضروفية (قرش، راي): أخف وأكثر مرونة"]},"s5":{"badge":"القسم ٥","title":"ثالثًا: الأغشية الخلوية","points":["زيادة الأحماض الدهنية غير المشبعة في الأغشية","تحفظ سيولة الأغشية واستقرارها تحت الضغط"]}},"segments":[{"t":0.0,"section":"s1","id":"seg-01"},{"t":60.52,"section":"s1","id":"seg-02"},{"t":124.96,"section":"s1","id":"seg-03"},{"t":193.24,"section":"s2","id":"seg-04"},{"t":257.24,"section":"s2","id":"seg-05"},{"t":316.68,"section":"s2","id":"seg-06"},{"t":369.12,"section":"s3","id":"seg-07"},{"t":434.0,"section":"s3","id":"seg-08"},{"t":494.32,"section":"s4","id":"seg-09"},{"t":561.12,"section":"s5","id":"seg-10"},{"t":622.88,"section":"s5","id":"seg-11"}]}</script>
+  <!-- LISTEN:END -->
+    <div class="idea reveal">
+      <div class="lbl">الفكرة الرئيسية</div>
+      <p>يواجه الكائن في أعماق المحيطات بيئة قاسية تتطلب تكيفات فريدة للبقاء، أهمها العيش تحت ضغط مائي هائل. ويزداد ضغط الماء مع العمق ومع كثافة الماء، بمعدل ضغط جوي واحد لكل 10 أمتار تقريبًا. وقد طوّرت الكائنات تكيفات في مثاناتها وهياكلها وأغشيتها الخلوية لتحمل هذا الضغط.</p>
+    </div>
+
+    <div class="body-grid">
+      <article class="lesson-body"><section id="s1" class="reveal"><h2><span class="n">1</span>الضغط في باطن السائل</h2><p>تواجه الكائنات في أعماق المحيطات بيئة قاسية تتطلب تكيفات فريدة للبقاء منها العيش تحت ضغط مائي هائل. ولفهم ذلك نبدأ من الضغط في السائل نفسه.</p><p><b>الموائع</b> هي المواد التي تتميز بقدرتها على الإنسياب، وتشمل المواد السائلة والغازية. وبينما تتميز الغازات بقابليتها للإنضغاط وشغل أي حيز توجد فيه، تقاوم السوائل الإنضغاط، وبالتالي تحتفظ بحجمها ثابتًا تقريبًا.</p><p><b>الضغط عند نقطة في باطن سائل ساكن:</b> يوجد للسائل ضغط عند أي نقطة في باطنه يعادل وزن عمود السائل الذي يعلو تلك النقطة والمؤثر على وحدة المساحات حول تلك النقطة. وإذا وُجد جسم عند تلك النقطة فإنه يتأثر بقوة نتيجة لهذا الضغط، وتكون عمودية على سطحه.</p><p>وتُحسب القوة الضاغطة على جسم بالعلاقة: <span dir="ltr" style="display:inline-block">F = P × A</span>، حيث P هو الضغط عند تلك النقطة بوحدة <span class="en">N/m²</span>، وA مساحة السطح المعرضة لذلك الضغط بوحدة <span class="en">m²</span>.</p><p><b>الضغط المائي</b> هو الضغط الذي يؤثر به الماء عند أي نقطة تحت سطح الماء. ويزداد هذا الضغط كلما ازداد العمق (h) من سطح الماء، نظرًا لزيادة وزن الماء المؤثر على وحدة المساحات عند تلك النقطة. ويزداد أيضًا الضغط في باطن الماء بزيادة كثافة المياه (ρ)، فضغط الماء عند عمق معين في ماء البحر يكون أكبر من ضغطه عند نفس العمق في ماء بحيرة عذبة.</p></section><section id="s2" class="reveal"><h2><span class="n">2</span>الضغط الكلي تحت سطح البحر</h2><p>عند سطح البحر يكون الضغط مساويًا للضغط الجوي <span class="en">(Pₐ)</span>، والضغط الجوي العادي عند <span class="f">0 °C</span> يساوي <b>1 ضغط جوي</b> <span class="en">(1 atm.)</span> وهو ما يعادل <span class="f">1.013×10⁵ N/m²</span>.</p><ul><li>يزداد ضغط الماء تقريبًا بنحو <b>ضغط جوي واحد لكل 10 أمتار</b> أسفل السطح.</li><li>على عمق 100 متر يكون الضغط الذي يسببه الماء حوالي <b>10 أمثال</b> الضغط الجوي، وبالتالي يكون الضغط الكلي عند هذا العمق <b>11 مرة</b> قدر الضغط الجوي.</li><li>وفي أعماق البحار يكون الضغط لا يمكن تصوره، ومع ذلك فإن العديد من الكائنات البحرية تستطيع التكيف مع ارتفاع ضغط الماء.</li></ul><p><span dir="ltr" style="display:block;text-align:center;font-size:15px;margin:10px 0">P = Pₐ + ρgh</span></p><figure class="fig"><div class="frame"><svg id="svg-pressure-depth" class="fig-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" preserveAspectRatio="xMidYMid meet" role="img"><defs><marker id="ah-5d666d" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5d666d"/></marker><marker id="ah-ffffff" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker></defs>
+<rect x="10" y="10" width="880" height="450" rx="14" fill="#fbfcfd" stroke="#d3dce2" stroke-width="1.5" opacity="1"/>
+<text x="450" y="42" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="18" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الضغط المائي مع العمق وتكيفات الكائنات</text>
+<rect x="90" y="70" width="250" height="350" rx="12" fill="#cfe6f2" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="90" y="70" width="250" height="60" rx="12" fill="#e7f3fa" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="90" y="200" width="250" height="110" rx="12" fill="#9cc6dc" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="90" y="310" width="250" height="110" rx="12" fill="#2b5a72" stroke="none" stroke-width="2" opacity="1"/>
+<line x1="90" y1="70" x2="340" y2="70" stroke="#1c6f9c" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+<line x1="340" y1="70" x2="366" y2="70" stroke="#5d666d" stroke-width="1.4" stroke-linecap="round" opacity="1"/>
+<text x="392" y="66" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">0 م</text>
+<text x="392" y="84" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">1 ضغط جوي</text>
+<line x1="340" y1="110" x2="366" y2="110" stroke="#5d666d" stroke-width="1.4" stroke-linecap="round" opacity="1"/>
+<text x="392" y="106" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">10 م</text>
+<text x="392" y="124" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">2 ضغط جوي</text>
+<line x1="340" y1="200" x2="366" y2="200" stroke="#5d666d" stroke-width="1.4" stroke-linecap="round" opacity="1"/>
+<text x="392" y="196" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">100 م</text>
+<text x="392" y="214" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">11 ضغط جوي</text>
+<line x1="340" y1="310" x2="366" y2="310" stroke="#5d666d" stroke-width="1.4" stroke-linecap="round" opacity="1"/>
+<text x="392" y="306" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">1000 م</text>
+<text x="392" y="324" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">101 ضغط جوي</text>
+<line x1="340" y1="400" x2="366" y2="400" stroke="#5d666d" stroke-width="1.4" stroke-linecap="round" opacity="1"/>
+<text x="392" y="396" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">2000 م</text>
+<text x="392" y="414" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">201 ضغط جوي</text>
+<text x="215" y="100" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#123c4c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">منطقة سطحية</text>
+<text x="215" y="250" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#0e3a4c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أعماق متوسطة</text>
+<text x="215" y="372" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أعماق سحيقة</text>
+<rect x="560" y="88" width="300" height="56" rx="9" fill="#d0ebff" stroke="#1c6f9c" stroke-width="2" opacity="1"/>
+<text x="710.0" y="120.68" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#123c4c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">بنية جسمية أقل قوة</text>
+<rect x="560" y="216" width="300" height="56" rx="9" fill="#d8f0d8" stroke="#2f7d4f" stroke-width="2" opacity="1"/>
+<text x="710.0" y="248.68" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#14452f" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">مثانة عوم غازية للطفو</text>
+<rect x="560" y="300" width="300" height="56" rx="9" fill="#e9e0f8" stroke="#6b3fa0" stroke-width="2" opacity="1"/>
+<text x="710.0" y="332.68" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#3c2456" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">هياكل مدمجة وسوائل داخلية</text>
+<rect x="560" y="372" width="300" height="56" rx="9" fill="#ffe8cc" stroke="#c2560c" stroke-width="2" opacity="1"/>
+<text x="710.0" y="404.68" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#6b3512" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أغشية مرنة وأحماض غير مشبعة</text>
+<line x1="505" y1="116" x2="545" y2="116" stroke="#5d666d" stroke-width="1.4" stroke-linecap="round" marker-end="url(#ah-5d666d)" opacity="1"/>
+<line x1="505" y1="244" x2="545" y2="244" stroke="#5d666d" stroke-width="1.4" stroke-linecap="round" marker-end="url(#ah-5d666d)" opacity="1"/>
+<line x1="505" y1="328" x2="545" y2="328" stroke="#5d666d" stroke-width="1.4" stroke-linecap="round" marker-end="url(#ah-5d666d)" opacity="1"/>
+<line x1="505" y1="400" x2="545" y2="400" stroke="#5d666d" stroke-width="1.4" stroke-linecap="round" marker-end="url(#ah-5d666d)" opacity="1"/>
+<rect x="60" y="434" width="700" height="26" rx="9" fill="#fff3bf" stroke="#b06f00" stroke-width="2" opacity="1"/>
+<text x="410.0" y="451.32" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5a4508" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">كل 10 أمتار أسفل السطح تزيد الضغط نحو ضغط جوي واحد</text>
+</svg></div><figcaption><b>شكل</b> الضغط المائي مع العمق: كل 10 أمتار تضيف نحو ضغط جوي، ولكل نطاق عمق تكيفاته. (الكتاب ص 54–56)</figcaption></figure></section><section id="s3" class="reveal"><h2><span class="n">3</span>أولًا: المثانة الهوائية (كيس العوم)</h2><ul><li><b>الكائنات السطحية:</b> الكائنات التي تعيش بالقرب من سطح الماء تواجه ضغطًا مائيًا منخفضًا نسبيًا، وبالتالي تكون بنيتها الجسمية أقل قوة مقارنة بالكائنات التي تعيش في الأعماق.</li><li><b>الكائنات في الأعماق المتوسطة:</b> في أعماق أكبر من 200 متر إلى 1000 متر تكون الكائنات الحية أكثر تخصصًا للتعامل مع الضغط المتزايد. فبعض الأسماك لديها <b>مثانة سباحة</b> مملوءة بالغازات تساعدها على التحكم في طفوها والتوازن في الماء، ومنها أسماك تهاجر بين البحر والأنهار مثل أسماك السلمون.</li><li><b>الكائنات في الأعماق السحيقة:</b> على أعماق أكبر من 2000 متر يكون الضغط المائي شديدًا جدًا، والكائنات التي تعيش في هذه البيئات غالبًا ما تكون ذات هياكل جسدية مدمجة ومكونات بروتينية وسوائل داخلية تتحمل الضغط العالي.</li></ul><p>وتمتلك بعض هذه الكائنات مثانات غازية لضمان عدم تعرضها للانهيار تحت هذا الضغط، مثل <b>سمكة الراي</b>، أو تمتلك مثانة تحتوي على سوائل بدلًا من الغازات وتعتمد على <b>الكبد الكبير</b> الغني بالزيوت لزيادة طفوها والتحكم في العمق.</p></section><section id="s4" class="reveal"><h2><span class="n">4</span>ثانيًا: الهيكل العظمي والغضروفي</h2><p><b>الأسماك العظمية</b> <span class="en">(bony fish)</span> مثل سمك البلطي وسمك البوري تمتاز بامتلاك هيكل عظمي مصنوع من العظام، يوفر دعمًا قويًا لجسم السمكة، ويساعد في التحكم في حركتها ومواجهة الضغوط المختلفة مثل حركة الماء أو ضغط الماء.</p><p><b>الأسماك الغضروفية</b> <span class="en">(cartilaginous fish)</span> مثل أسماك القرش والراي هي مجموعة من الأسماك تمتاز بامتلاكها هيكلًا غضروفيًا بدلًا من الهيكل العظمي. والغضروف نسيج أكثر مرونة وأخف وزنًا مقارنة بالعظام، مما يمنح الأسماك الغضروفية مرونة أكثر من الأسماك العظمية.</p></section><section id="s5" class="reveal"><h2><span class="n">5</span>ثالثًا: الأغشية الخلوية</h2><p>طوّرت أسماك أعماق البحار تكيفات فريدة في أغشية خلاياها لتحمل الضغط الهائل في الأعماق السحيقة. ويتحقق ذلك من خلال <b>زيادة مستويات الأحماض الدهنية غير المشبعة</b> في تركيب أغشية خلاياها.</p><p>وتساعد هذه الأحماض الدهنية في الحفاظ على سيولة الأغشية واستقرارها تحت الضغط، مما يمنع تلف الخلايا.</p></section></article>
+      <aside class="toc">
+        <div class="box">
+          <h4>محتويات الدرس</h4>
+          <ol><li><a href="#s1">الضغط في باطن السائل</a></li><li><a href="#s2">الضغط الكلي تحت سطح البحر</a></li><li><a href="#s3">أولًا: المثانة الهوائية (كيس العوم)</a></li><li><a href="#s4">ثانيًا: الهيكل العظمي والغضروفي</a></li><li><a href="#s5">ثالثًا: الأغشية الخلوية</a></li></ol>
+          <a href="#interactive" style="display:block;margin-top:10px">العنصر التفاعلي ←</a>
+          <a href="#quiz" style="display:block">اختبار الدرس ←</a>
+        </div>
+      </aside>
+    </div>
+
+    
+<section class="panel" id="interactive">
+  <div class="panel-head">
+    <span class="badge">تفاعل</span>
+    <h2>كم يبلغ الضغط عند هذا العمق؟</h2>
+    <span class="hint">حرّك المؤشر لتغوص أعمق وتقرأ الضغط الكلي</span>
+  </div>
+  <div class="panel-body">
+    <label style="display:block;font-size:14px;margin-bottom:8px">العمق تحت سطح البحر: <b id="pVal">10</b> متر</label>
+    <input type="range" id="pRange" min="0" max="3000" value="10" step="10" style="width:100%">
+    <div class="split" style="margin-top:16px;grid-template-columns:1fr 1fr;gap:28px">
+      <div>
+        <div style="font-size:15px;line-height:2.1" id="pOut"></div>
+        <div style="height:16px;border-radius:9px;background:#e8eef2;overflow:hidden;margin-top:14px">
+          <div id="pFill" style="height:100%;width:0;background:linear-gradient(90deg,#1f6b8f,#6a4b8c);transition:width .15s"></div>
+        </div>
+      </div>
+      <div>
+        <div id="pZone" style="font-size:14px;line-height:2.1"></div>
+      </div>
+    </div>
+    <p class="hint" style="margin-top:12px">الحساب وفق الكتاب: الضغط الكلي = الضغط الجوي + ضغط الماء، ويزداد ضغط الماء نحو ضغط جوي واحد لكل 10 أمتار أسفل السطح.</p>
+  </div>
+</section>
+<script>
+(function(){
+  var r=document.getElementById("pRange"),v=document.getElementById("pVal"),out=document.getElementById("pOut"),
+      zone=document.getElementById("pZone"),fill=document.getElementById("pFill");
+  function paint(){
+    var d=+r.value; v.textContent=d;
+    var water=d/10, total=1+water;
+    out.innerHTML="ضغط الماء: <b>"+(water<10?water.toFixed(water%1?1:0):Math.round(water))+"</b> ضغط جوي<br>"+
+                  "الضغط الكلي: <b>"+(total<10?total.toFixed(total%1?1:0):Math.round(total))+"</b> ضغط جوي<br>"+
+                  "أي نحو <b>"+(total*1.013).toFixed(total<10?1:0)+"×10⁵</b> نيوتن/م²";
+    fill.style.width=Math.min(100,d/3000*100)+"%";
+    var z = d<200?"منطقة سطحية: بنية جسمية أقل قوة، والضغط منخفض نسبيًا.":
+           (d<1000?"أعماق متوسطة: كائنات أكثر تخصصًا، ومنها أسماك لها مثانة عوم غازية تضبط طفوها.":
+           (d<2000?"أعماق كبيرة: الضغط شديد، وهياكل مدمجة ومكونات بروتينية وسوائل داخلية تتحمل الضغط.":
+           "أعماق سحيقة: أغشية خلوية غنية بالأحماض الدهنية غير المشبعة تحفظ سيولتها واستقرارها."));
+    zone.innerHTML="<b>ماذا يحدث للكائنات هنا؟</b><br>"+z;
+  }
+  r.addEventListener("input",paint); paint();
+})();
+</script>
+
+
+    <section class="quiz" id="quiz" data-quiz="91" data-next="lesson-10-1.html">
+      <div class="quiz-head">
+        <div class="row">
+          <h2>اختبار الدرس</h2>
+          <span class="count" data-qcount></span>
+        </div>
+        <div class="quiz-progress">
+          <div class="bar"><i data-qbar></i></div>
+          <span class="pct" data-qpct>0%</span>
+        </div>
+      </div>
+      <div class="qwrap" data-qwrap>
+        <div class="qcard">
+          <div class="qtop"><span class="qno" data-qno>1</span><span class="qtext" data-qtext></span></div>
+          <div class="opts" data-opts></div>
+          <div class="fb" data-fb></div>
+          <div class="qfoot">
+            <button class="btn btn-primary" type="button" data-next disabled>السؤال التالي</button>
+            <span class="score" data-qscore></span>
+          </div>
+        </div>
+      </div>
+      <div class="result" data-result></div>
+    </section>
+  </div>
+
+  <footer class="site-foot"><div class="wrap">
+    <span>المصدر: كتاب العلوم المتكاملة — الصف الأول الثانوي، الفصل الدراسي الأول.</span>
+    <span class="spacer"></span>
+    <a href="index.html">كل الدروس</a>
+  </div></footer>
+</main>
+<script id="quiz-data" type="application/json">[{"q": "يوجد للسائل ضغط عند أي نقطة في باطنه يعادل ......... عمود السائل الذي يعلو تلك النقطة.", "opts": ["كتلة", "حجم", "وزن", "كثافة"], "a": 2, "why": "ضغط السائل عند نقطة يعادل وزن عمود السائل الذي يعلو تلك النقطة والمؤثر على وحدة المساحات حولها.", "ref": "ص 54"}, {"q": "يزداد ضغط الماء تقريبًا بنحو ......... لكل 10 أمتار أسفل السطح.", "opts": ["واحد باسكال", "10 باسكال", "واحد ضغط جوي", "10 ضغط جوي"], "a": 2, "why": "يزداد ضغط الماء تقريبًا بنحو ضغط جوي واحد لكل 10 أمتار أسفل السطح.", "ref": "ص 55"}, {"q": "ما الوظيفة الرئيسية لمثانة السباحة في الأسماك التي تعيش في الأعماق المتوسطة؟", "opts": ["إنتاج الحرارة للحفاظ على درجة حرارة الجسم", "المساعدة في الهضم", "التحكم في الطفو", "تخزين الأكسجين للتنفس"], "a": 2, "why": "مثانة السباحة المملوءة بالغازات تساعد السمكة على التحكم في طفوها والتوازن في الماء.", "ref": "ص 55"}, {"q": "كيف تتكيف الأسماك التي تعيش في أعماق سحيقة مع الضغط المرتفع؟", "opts": ["بزيادة حجم المثانة السباحة", "بتقليل كثافة أجسامها", "بزيادة معدل ضربات القلب", "بزيادة حجم الخياشيم"], "a": 1, "why": "الكائنات في الأعماق السحيقة ذات هياكل جسدية مدمجة ومكونات بروتينية وسوائل داخلية تتحمل الضغط العالي، أي بنية أقل كثافة وقوة.", "ref": "ص 55–56"}, {"q": "ما أهمية الأحماض الدهنية غير المشبعة في أغشية خلايا الكائنات البحرية التي تعيش في الأعماق؟", "opts": ["تزيد من صلابة الأغشية", "تزيد من مرونة الأغشية وتحفظ سيولتها", "تزيد من نفاذية الأغشية", "تقلل من مساحة سطح الأغشية"], "a": 1, "why": "زيادة مستويات الأحماض الدهنية غير المشبعة في أغشية الخلايا تساعد في الحفاظ على سيولة الأغشية واستقرارها تحت الضغط، مما يمنع تلف الخلايا.", "ref": "ص 56"}, {"q": "الضغط الجوي العادي عند 0°م يساوي:", "opts": ["1 ضغط جوي ويعادل 1.013×10⁵ نيوتن/م²", "10 ضغط جوي", "0.5 ضغط جوي", "100 ضغط جوي"], "a": 0, "why": "الضغط الجوي العادي عند 0°م يساوي 1 ضغط جوي، وهو ما يعادل 1.013×10⁵ نيوتن/م².", "ref": "ص 55"}, {"q": "عند عمق 100 متر تحت سطح البحر يكون الضغط الكلي:", "opts": ["1 ضغط جوي", "10 ضغط جوي", "11 ضغط جوي", "100 ضغط جوي"], "a": 2, "why": "ضغط الماء عند 100 متر نحو 10 ضغط جوي، ويضاف إليه ضغط جوي واحد للغلاف الجوي، فيكون الكلي 11 ضغط جوي.", "ref": "ص 55"}, {"q": "القوة الضاغطة على جسم في سائل تُحسب من العلاقة:", "opts": ["F = P ÷ A", "F = P × A", "F = ρ × g", "F = P + A"], "a": 1, "why": "القوة الضاغطة = الضغط × مساحة السطح المعرضة له، أي F = P × A.", "ref": "ص 54"}, {"q": "ضغط الماء عند عمق معين في ماء البحر مقارنة بنفس العمق في بحيرة عذبة:", "opts": ["أكبر", "أقل", "متساوٍ", "يساوي صفرًا"], "a": 0, "why": "يزداد الضغط بزيادة كثافة المياه، وكثافة ماء البحر أكبر، لذلك ضغطه عند نفس العمق أكبر من ضغط ماء البحيرة العذبة.", "ref": "ص 55"}, {"q": "تمتلك سمكة الراي مثانة تحتوي على سوائل بدلًا من الغازات وتعتمد على الكبد الكبير الغني بالزيوت لكي:", "opts": ["تزيد طفوها وتتحكم في العمق", "تنتج الحرارة", "تهضم الطعام بسرعة", "تخزن الأكسجين"], "a": 0, "why": "المثانة المملوءة بالسوائل مع كبد كبير غني بالزيوت تساعد سمكة الراي على زيادة طفوها والتحكم في العمق دون أن تنهار تحت الضغط.", "ref": "ص 56"}, {"q": "أي مجموعة من الأسماك تمتلك هيكلًا غضروفيًا بدلًا من الهيكل العظمي؟", "opts": ["البلطي والبوري", "القرش والراي", "السلمون والتونة", "القد والباراكودا"], "a": 1, "why": "أسماك القرش والراي من الأسماك الغضروفية، أما البلطي والبوري فمن الأسماك العظمية.", "ref": "ص 56"}, {"q": "النسيج الأكثر مرونة والأخف وزنًا مقارنة بالعظام هو:", "opts": ["الغضروف", "العظم", "الكيتين", "الكولاجين"], "a": 0, "why": "الغضروف نسيج أكثر مرونة وأخف وزنًا مقارنة بالعظام، مما يمنح الأسماك الغضروفية مرونة أكثر.", "ref": "ص 56"}, {"q": "الكائنات التي تعيش بالقرب من سطح الماء تكون بنيتها الجسمية:", "opts": ["أقل قوة لأن الضغط منخفض نسبيًا", "أقوى من كائنات الأعماق", "مدمجة تمامًا", "بلا هيكل"], "a": 0, "why": "الكائنات السطحية تواجه ضغطًا مائيًا منخفضًا نسبيًا، لذلك تكون بنيتها الجسمية أقل قوة مقارنة بكائنات الأعماق.", "ref": "ص 55"}]</script>
+<script src="assets/js/quiz.js"></script>
+<script>if(window.SCI&&SCI.math)SCI.math();</script>
+</body>
+</html>

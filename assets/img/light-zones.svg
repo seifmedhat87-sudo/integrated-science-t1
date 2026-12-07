@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" preserveAspectRatio="xMidYMid meet" role="img"><defs><marker id="ah-5d666d" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5d666d"/></marker><marker id="ah-ffffff" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker></defs>
+<rect x="10" y="10" width="880" height="450" rx="14" fill="#fbfcfd" stroke="#d3dce2" stroke-width="1.5" opacity="1"/>
+<text x="450" y="42" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="18" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">المناطق الضوئية في مياه المحيط</text>
+<rect x="150" y="58" width="420" height="30" rx="4" fill="#eef7fd" stroke="none" stroke-width="2" opacity="1"/>
+<text x="360" y="78" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">سطح الماء</text>
+<rect x="150" y="88" width="420" height="118" rx="12" fill="#bfe3f2" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="150" y="206" width="420" height="118" rx="12" fill="#6aa9c9" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="150" y="324" width="420" height="116" rx="12" fill="#1d4f68" stroke="none" stroke-width="2" opacity="1"/>
+<line x1="150" y1="88" x2="570" y2="88" stroke="#1c6f9c" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+<line x1="150" y1="206" x2="570" y2="206" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="150" y1="324" x2="570" y2="324" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="160" y1="58" x2="230" y2="200" stroke="#ffe9a8" stroke-width="2" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="230" y1="58" x2="300" y2="200" stroke="#ffe9a8" stroke-width="2" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="300" y1="58" x2="370" y2="200" stroke="#ffe9a8" stroke-width="2" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="370" y1="58" x2="440" y2="200" stroke="#ffe9a8" stroke-width="2" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="440" y1="58" x2="510" y2="200" stroke="#ffe9a8" stroke-width="2" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<text x="360" y="150" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#123c4c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">المنطقة المضاءة (السطحية)</text>
+<text x="360" y="262" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">المنطقة الشفقية (متوسطة العمق)</text>
+<text x="360" y="380" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">المنطقة المظلمة (الأعماق)</text>
+<line x1="585" y1="88" x2="585" y2="440" stroke="#5d666d" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ah-5d666d)" opacity="1"/>
+<text x="612" y="92" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">0 م</text>
+<text x="618" y="208" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">200 م</text>
+<text x="624" y="326" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">1000 م</text>
+<text x="78" y="140" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">ضوء</text>
+<text x="78" y="162" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">شمس</text>
+<text x="78" y="262" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#b06f00" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">1%</text>
+<text x="78" y="282" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">عند 100 م</text>
+<text x="78" y="380" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">لا ضوء</text>
+<rect x="70" y="432" width="760" height="28" rx="9" fill="#ffe8cc" stroke="#c2560c" stroke-width="2" opacity="1"/>
+<text x="450.0" y="450.32" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#6b3512" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">ترتيب امتصاص الألوان: الأحمر ثم البرتقالي ثم الأصفر ثم الأخضر، والأزرق ينفذ أعمق</text>
+</svg>

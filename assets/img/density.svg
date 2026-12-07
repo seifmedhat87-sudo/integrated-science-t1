@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid meet" role="img"><defs><marker id="ah-1f2429" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2429"/></marker><marker id="ah-ffffff" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker></defs>
+<rect x="20" y="16" width="630" height="568" rx="18" fill="#fbfdfe" stroke="#d3dce2" stroke-width="2" opacity="1"/>
+<text x="335" y="58" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="20" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">بحيرة في منطقة قطبية</text>
+<text x="335" y="86" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">لماذا يتجمد السطح قبل القاع؟</text>
+<rect x="60" y="126" width="550" height="392" rx="12" fill="#cfe9f7" stroke="#1c6f9c" stroke-width="3" opacity="1"/>
+<rect x="60" y="126" width="550" height="58" rx="12" fill="#eaf6ff" stroke="#1c6f9c" stroke-width="3" opacity="1"/>
+<line x1="96" y1="146" x2="126" y2="170" stroke="#9cc7e0" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+<line x1="178" y1="146" x2="208" y2="170" stroke="#9cc7e0" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+<line x1="260" y1="146" x2="290" y2="170" stroke="#9cc7e0" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+<line x1="342" y1="146" x2="372" y2="170" stroke="#9cc7e0" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+<line x1="424" y1="146" x2="454" y2="170" stroke="#9cc7e0" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+<line x1="506" y1="146" x2="536" y2="170" stroke="#9cc7e0" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+<text x="335" y="162" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="15" font-weight="600" fill="#0d4a6b" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">طبقة جليد عازلة · 0°م</text>
+<rect x="400" y="198" width="176" height="32" rx="9" fill="#ffffff" stroke="#1c6f9c" stroke-width="2" opacity="1"/>
+<text x="488.0" y="219.04" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">السطح: 0°م</text>
+<rect x="400" y="306" width="176" height="32" rx="9" fill="#ffffff" stroke="#1c6f9c" stroke-width="2" opacity="1"/>
+<text x="488.0" y="327.04" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أسفل السطح: 4°م</text>
+<rect x="400" y="448" width="176" height="32" rx="9" fill="#ffffff" stroke="#1c6f9c" stroke-width="2" opacity="1"/>
+<text x="488.0" y="469.04" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">القاع: 4°م تقريبًا</text>
+<path d="M 160 254 q 30 -18 54 0 q -24 18 -54 0 z" fill="#ffd8a8" stroke="#c2560c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 160 254 l -16 -11 l 0 22 z" fill="#ffd8a8" stroke="#c2560c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 232 358 q 30 -18 54 0 q -24 18 -54 0 z" fill="#ffd8a8" stroke="#c2560c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 232 358 l -16 -11 l 0 22 z" fill="#ffd8a8" stroke="#c2560c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 150 442 q 30 -18 54 0 q -24 18 -54 0 z" fill="#ffd8a8" stroke="#c2560c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 150 442 l -16 -11 l 0 22 z" fill="#ffd8a8" stroke="#c2560c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="230" y="496" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#0d4a6b" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الكائنات تبقى حية تحت الجليد</text>
+<rect x="670" y="16" width="310" height="568" rx="18" fill="#fbfdfe" stroke="#d3dce2" stroke-width="2" opacity="1"/>
+<text x="825" y="58" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="18" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الكثافة ودرجة الحرارة</text>
+<line x1="710" y1="340" x2="946" y2="340" stroke="#1f2429" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ah-1f2429)" opacity="1"/>
+<line x1="710" y1="340" x2="710" y2="168" stroke="#1f2429" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ah-1f2429)" opacity="1"/>
+<text x="716" y="132" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الكثافة</text>
+<path d="M 710.0 190.0 L 721.2 184.6 L 732.4 179.2 L 743.6 173.8 L 754.8 168.4 L 766.0 171.5 L 777.2 176.9 L 788.4 183.6 L 799.6 191.5 L 810.8 200.4 L 822.0 210.1 L 833.2 220.5 L 844.4 231.6 L 855.6 243.4 L 866.8 255.8 L 878.0 268.7 L 889.2 282.2 L 900.4 296.2 L 911.6 310.7 L 922.8 325.7 L 934.0 341.1" fill="none" stroke="#6b3fa0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="754.8" y1="340" x2="754.8" y2="168.4" stroke="#6b3fa0" stroke-width="2" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<ellipse cx="754.8" cy="168.4" rx="6" ry="6" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="2" opacity="1"/>
+<rect x="760" y="122" width="150" height="30" rx="9" fill="#f6f2fd" stroke="#6b3fa0" stroke-width="2" opacity="1"/>
+<text x="835.0" y="141.68" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#6b3fa0" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أعلى كثافة عند 4°م</text>
+<text x="708" y="364" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="ltr" unicode-bidi="isolate" opacity="1">0</text>
+<text x="756.8" y="364" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="ltr" unicode-bidi="isolate" opacity="1">4</text>
+<text x="936" y="364" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="ltr" unicode-bidi="isolate" opacity="1">20</text>
+<text x="918" y="330" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">°م</text>
+<text x="825" y="398" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">من 0 إلى 4°م: ينكمش الماء وتزداد كثافته</text>
+<text x="825" y="424" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">فوق 4°م: يتمدد وتقل كثافته</text>
+<text x="825" y="462" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="15" font-weight="600" fill="#6b3fa0" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">1 g/cm³ عند 4°م</text>
+<text x="825" y="486" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#5d666d" text-anchor="middle" direction="ltr" unicode-bidi="isolate" opacity="1">= 1000 kg/m³</text>
+<rect x="700" y="508" width="250" height="66" rx="10" fill="#f6f2fd" stroke="#6b3fa0" stroke-width="2" opacity="1"/>
+<text x="825" y="530" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="14" font-weight="600" fill="#6b3fa0" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الجليد أقل كثافة من الماء</text>
+<text x="825" y="556" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#6b3fa0" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">فيطفو ولا يغرق</text>
+</svg>

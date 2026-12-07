@@ -1,0 +1,72 @@
+{
+ "lesson": "lesson-9-1",
+ "title": "تأثير الضغط المائي على الكائنات الحية",
+ "segments": [
+  {
+   "id": "seg-01",
+   "text_file": "seg-01.txt",
+   "section": "s1",
+   "section_title": "الضغط في باطن السائل"
+  },
+  {
+   "id": "seg-02",
+   "text_file": "seg-02.txt",
+   "section": "s1",
+   "section_title": "الضغط في باطن السائل"
+  },
+  {
+   "id": "seg-03",
+   "text_file": "seg-03.txt",
+   "section": "s1",
+   "section_title": "الضغط في باطن السائل"
+  },
+  {
+   "id": "seg-04",
+   "text_file": "seg-04.txt",
+   "section": "s2",
+   "section_title": "الضغط الكلي تحت سطح البحر"
+  },
+  {
+   "id": "seg-05",
+   "text_file": "seg-05.txt",
+   "section": "s2",
+   "section_title": "الضغط الكلي تحت سطح البحر"
+  },
+  {
+   "id": "seg-06",
+   "text_file": "seg-06.txt",
+   "section": "s2",
+   "section_title": "الضغط الكلي تحت سطح البحر"
+  },
+  {
+   "id": "seg-07",
+   "text_file": "seg-07.txt",
+   "section": "s3",
+   "section_title": "أولًا: المثانة الهوائية (كيس العوم)"
+  },
+  {
+   "id": "seg-08",
+   "text_file": "seg-08.txt",
+   "section": "s3",
+   "section_title": "أولًا: المثانة الهوائية (كيس العوم)"
+  },
+  {
+   "id": "seg-09",
+   "text_file": "seg-09.txt",
+   "section": "s4",
+   "section_title": "ثانيًا: الهيكل العظمي والغضروفي"
+  },
+  {
+   "id": "seg-10",
+   "text_file": "seg-10.txt",
+   "section": "s5",
+   "section_title": "ثالثًا: الأغشية الخلوية"
+  },
+  {
+   "id": "seg-11",
+   "text_file": "seg-11.txt",
+   "section": "s5",
+   "section_title": "ثالثًا: الأغشية الخلوية"
+  }
+ ]
+}

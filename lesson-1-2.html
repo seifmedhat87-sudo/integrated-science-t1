@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1-2 مكونات وطبقات الغلاف الجوي — العلوم المتكاملة | الصف الأول الثانوي</title>
+<meta name="description" content="غلاف رقيق من الغازات يحيط بالأرض: نيتروجين وأكسجين في معظمه، مقسم إلى خمس طبقات لكل منها وظيفتها، من الطقس في التروبوسفير إلى مدارات الأقمار في الإكسوسفير.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="assets/lib/katex/katex.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/listening.css">
+<script src="assets/lib/katex/katex.min.js"></script>
+<script src="assets/lib/chart.umd.js"></script>
+<script src="assets/lib/3Dmol-min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/listening.js" defer></script>
+</head>
+<body style="--acc:#17629b;--acc-ink:#10466f;--acc-soft:#e4eef7">
+<header class="topbar"><div class="topbar-in">
+  <a class="btn-back" href="index.html">كل الدروس</a>
+  <div class="brand">العلوم المتكاملة <span>· أولى ثانوي · الترم الأول</span></div>
+  <div class="spacer"></div>
+  <div class="brand" style="font-weight:500">الوحدة الثانية · الغلاف الجوي</div>
+</div></header>
+<main>
+  <section class="lhero"><div class="wrap">
+    <div class="eyebrow">الوحدة الثانية — الغلاف الجوي · درس 1-2</div>
+    <h1>مكونات وطبقات الغلاف الجوي</h1>
+    <p class="lede">غلاف رقيق من الغازات يحيط بالأرض: نيتروجين وأكسجين في معظمه، مقسم إلى خمس طبقات لكل منها وظيفتها، من الطقس في التروبوسفير إلى مدارات الأقمار في الإكسوسفير.</p>
+    <div class="chips"><span class="acc">درس 1-2</span><span>ص 66–74 من الكتاب</span><span>رسم توضيحي</span><span>مستكشف طبقات</span><span>14 سؤال</span></div>
+  </div></section>
+
+  <div class="wrap">
+  <!-- LISTEN:START -->
+  <section class="listen" id="listen" aria-label="وضع الاستماع">
+    <div class="listen-in">
+      <div class="listen-top">
+        <span class="kind">وضع الاستماع</span>
+        <h2>اسمع الدرس</h2>
+        <span class="hint" id="lp-hint">شغّل الصوت، والقسم اللي بيتشرح بيتحدد لوحده</span>
+      </div>
+      <div class="listen-grid">
+        <div class="lp-stage">
+          <div class="lp-media" id="lp-media"></div>
+          <div class="lp-meta"><span class="lp-badge" id="lp-badge"></span><h3 class="lp-title" id="lp-title"></h3></div>
+          <ol class="lp-points" id="lp-points"></ol>
+        </div>
+        <div>
+          <div class="lp-controls">
+            <button class="lp-play" id="lp-play" type="button" data-state="paused" aria-label="تشغيل"><i></i></button>
+            <div class="lp-main">
+              <div class="lp-bar"><input class="lp-seek" id="lp-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="موضع الصوت"></div>
+              <div class="lp-times"><b id="lp-cur">0:00</b><span>/</span><span id="lp-dur">—</span></div>
+            </div>
+            <div class="lp-extra">
+              <button class="lp-mini" id="lp-back" type="button" aria-label="ارجع عشر ثوان">&minus;10</button>
+              <button class="lp-mini" id="lp-fwd" type="button" aria-label="قدم عشر ثوان">+10</button>
+              <button class="lp-mini" id="lp-rate" type="button" aria-label="سرعة القراءة">1&times;</button>
+            </div>
+          </div>
+          <ol class="lp-chips" id="lp-chips"></ol>
+        </div>
+      </div>
+      <audio id="listen-audio" preload="metadata" src="audio/lesson-1-2.mp3"></audio>
+    </div>
+  </section>
+  <script id="listen-config" type="application/json">{"key":"lesson-1-2","audio":"audio/lesson-1-2.mp3","total":2077.9,"real_audio":true,"sections":{"s1":{"badge":"القسم ١","title":"ما الغلاف الجوي؟ وديناميكية مكوناته","points":["طبقة من الغازات تحيط بكوكب الأرض","أهم مكوناته: النيتروجين والأكسجين وثاني أكسيد الكربون، ثم الأرجون وغازات أخرى","نسبه ليست ثابتة: التنفس والبناء الضوئي والبراكين تغيرها"]},"s2":{"badge":"القسم ٢","title":"أهمية الغلاف الجوي","points":["غطاء عازل يحمي من الإشعاعات الشمسية الضارة والأجسام القادمة من الفضاء","يحتفظ بجزء من الإشعاع الشمسي فيبقى سطح الكوكب معتدلًا","دور رئيس في دورة الماء: التبخر والتكثيف والهطول"]},"s3":{"badge":"القسم ٣","title":"المكونات الكيميائية الرئيسية","chart":[["النيتروجين",78,"78%"],["الأكسجين",21,"21%"],["الأرجون",1,"0.93%"],["ثاني أكسيد الكربون",0.04,"0.04%"]]},"s4":{"badge":"القسم ٤","title":"طبقات الغلاف الجوي","points":["التروبوسفير: حتى ١٠ كم تقريبًا، الطقس وأغنى تنوع حيوي","الستراتوسفير: ١٠–٥٠ كم، طبقة الأوزون وحركة هواء أفقية","الميزوسفير: ٥٠–٨٠ كم، احتراق معظم الشهب","الثيرموسفير: ٨٠–٧٠٠ كم، الأيونوسفير والشفق القطبي","الإكسوسفير: ٧٠٠–١٠٠٠ كم، مدارات الأقمار الصناعية"]},"s5":{"badge":"القسم ٥","title":"سرعة الإفلات: لماذا تحتفظ الأرض بغلافها؟","points":["السرعة الفعالة Vrms تعتمد على كتلة الجزيء ودرجة الحرارة","سرعة الإفلات من الأرض نحو ١١.٢ كم/ث","يبقى الغاز إذا كانت Vrms أقل من Vesc، ويهرب إذا ساوت أو تجاوزت"]}},"segments":[{"t":0.0,"section":"s1","id":"seg-01"},{"t":83.32,"section":"s1","id":"seg-02"},{"t":171.68,"section":"s1","id":"seg-03"},{"t":241.8,"section":"s2","id":"seg-04"},{"t":309.04,"section":"s2","id":"seg-05"},{"t":386.56,"section":"s2","id":"seg-06"},{"t":470.08,"section":"s3","id":"seg-07"},{"t":553.72,"section":"s3","id":"seg-08"},{"t":642.4,"section":"s3","id":"seg-09"},{"t":714.44,"section":"s3","id":"seg-10"},{"t":801.84,"section":"s3","id":"seg-11"},{"t":893.72,"section":"s4","id":"seg-12"},{"t":973.32,"section":"s4","id":"seg-13"},{"t":1051.28,"section":"s4","id":"seg-14"},{"t":1130.84,"section":"s4","id":"seg-15"},{"t":1204.28,"section":"s4","id":"seg-16"},{"t":1287.6,"section":"s4","id":"seg-17"},{"t":1370.32,"section":"s4","id":"seg-18"},{"t":1461.36,"section":"s4","id":"seg-19"},{"t":1549.32,"section":"s4","id":"seg-20"},{"t":1649.68,"section":"s4","id":"seg-21"},{"t":1730.52,"section":"s4","id":"seg-22"},{"t":1827.08,"section":"s5","id":"seg-23"},{"t":1968.4,"section":"s5","id":"seg-24"}]}</script>
+  <!-- LISTEN:END -->
+    <div class="idea reveal">
+      <div class="lbl">الفكرة الرئيسية</div>
+      <p>الغلاف الجوي طبقة من الغازات تحيط بكوكب الأرض، وتتكون أساسًا من النيتروجين والأكسجين وثاني أكسيد الكربون والأرجون وكميات ضئيلة من غازات أخرى. ونسب مكوناته ليست ثابتة بل تتغير من خلال التنفس والبناء الضوئي والظواهر الجيولوجية. ويقسم الغلاف الجوي إلى طبقات لكل منها خصائصها ووظيفتها في حماية الحياة.</p>
+    </div>
+
+    <div class="body-grid">
+      <article class="lesson-body"><section id="s1" class="reveal"><h2><span class="n">1</span>ما الغلاف الجوي؟ وديناميكية مكوناته</h2><p>الغلاف الجوي طبقة من الغازات يحيط بكوكب الأرض، ويتكون بشكل أساسي من عدة غازات أهمها <b>النيتروجين والأكسجين وثاني أكسيد الكربون</b>، بالإضافة إلى الأرجون وكميات ضئيلة من غازات أخرى.</p><p><b>ديناميكية الغلاف الجوي:</b> نسب مكونات الغلاف الجوي ليست ثابتة، بل تتغير باستمرار من خلال عمليات طبيعية متنوعة، وتلعب الكائنات الحية دورًا محوريًا في هذا التغير:</p><ul><li>في عملية <b>التنفس</b> تستهلك الكائنات الحية الأكسجين من الغلاف الجوي وتطلق ثاني أكسيد الكربون.</li><li>وفي عملية <b>البناء الضوئي</b> تنتقص النباتات ثاني أكسيد الكربون من الهواء الجوي وتطلق الأكسجين.</li><li>ويمكن أيضًا للظواهر الجيولوجية مثل <b>الثورات البركانية</b> أن تضيف كميات كبيرة من الغازات إلى الغلاف الجوي.</li></ul></section><section id="s2" class="reveal"><h2><span class="n">2</span>أهمية الغلاف الجوي</h2><ul><li>يعمل كغطاء عازل يحمي الأرض من الإشعاعات الشمسية الضارة والأجسام القادمة من الفضاء، والتي يمكن أن تسبب ضررًا كبيرًا للكائنات الحية.</li><li>يحتفظ بجزء من الإشعاع الشمسي، فيساعد في الحفاظ على درجة حرارة سطح الكوكب معتدلة ومناسبة للحياة.</li><li>يلعب دورًا رئيسًا في دورة الماء في الطبيعة من خلال عمليات التبخر والتكثيف والهطول، مما يسمح بتوزيع المياه العذبة على سطح الكوكب.</li></ul></section><section id="s3" class="reveal"><h2><span class="n">3</span>المكونات الكيميائية الرئيسية</h2><ul><li><b>النيتروجين <span class="en">(N₂)</span>:</b> يمثل حوالي <b>78%</b> من حجم الغلاف الجوي، ويدخل الغلاف الجوي عندما تتحلل النباتات والحيوانات الميتة أو ضمن الغازات المتصاعدة من البراكين. وهو غاز خامل إلى حد كبير لا يتفاعل بسهولة، ويحتاج تفاعله ظروفًا خاصة مثل البرق أو درجات الحرارة المرتفعة، لذلك نسبة أكاسيده ضئيلة في الهواء الجوي.</li><li><b>الأكسجين <span class="en">(O₂)</span>:</b> ثاني أكثر الغازات توفرًا، ويمثل حوالي <b>21%</b> من حجم الغلاف الجوي، ويُنتج بشكل أساسي بواسطة الكائنات الحية المنتجة للغذاء أثناء البناء الضوئي. وهو ضروري لعملية التنفس، ونشط كيميائيًا حيث يمثل العنصر الفعال في عمليات الاحتراق والكثير من التفاعلات الكيميائية.</li><li><b>الأرجون <span class="en">(Ar)</span>:</b> يمثل حوالي <b>0.93%</b> من حجم الغلاف الجوي، وهو أحد الغازات الخاملة التي تضم أيضًا الهيليوم والنيون.</li><li><b>ثاني أكسيد الكربون <span class="en">(CO₂)</span>:</b> يمثل حوالي <b>0.04%</b>، وتتفاوت مستوياته من منطقة لأخرى. وهو أحد الغازات الدفيئة التي تحبس الحرارة في الغلاف الجوي وتمنعها من التسرب إلى الفضاء، وهو ما يُعرف بظاهرة الاحتباس الحراري.</li></ul><p>ويحتوي الغلاف الجوي على غازات أخرى مثل بخار الماء <span class="en">(H₂O)</span>، وثاني أكسيد الكبريت <span class="en">(SO₂)</span>، والأوزون <span class="en">(O₃)</span>، وأول أكسيد الكربون <span class="en">(CO)</span>، وثاني أكسيد النيتروجين <span class="en">(NO₂)</span>.</p><figure class="fig"><div class="frame"><svg id="svg-atmos-layers" class="fig-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" preserveAspectRatio="xMidYMid meet" role="img"><defs><marker id="ah-b06f00" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b06f00"/></marker><marker id="ah-ffffff" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker></defs>
+<rect x="10" y="10" width="880" height="450" rx="14" fill="#f7fbfd" stroke="#d3dce2" stroke-width="1.5" opacity="1"/>
+<text x="450" y="40" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="18" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">طبقات الغلاف الجوي من سطح الأرض إلى الفضاء</text>
+<rect x="80" y="400" width="300" height="46" rx="8" fill="#cfe6d8" stroke="#2f7d4f" stroke-width="1.5" opacity="1"/>
+<text x="230" y="428" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1c5c3a" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">سطح الأرض</text>
+<rect x="80" y="300" width="300" height="100" rx="12" fill="#bfe3f2" stroke="#ffffff" stroke-width="1.4" opacity="1"/>
+<text x="230" y="355.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">التروبوسفير</text>
+<text x="430" y="348.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">0 – 10 كم</text>
+<text x="430" y="365.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الطقس والسحب والرياح والحياة</text>
+<rect x="80" y="240" width="300" height="60" rx="12" fill="#dbeaf5" stroke="#ffffff" stroke-width="1.4" opacity="1"/>
+<text x="230" y="275.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الستراتوسفير</text>
+<text x="430" y="268.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">10 – 50 كم</text>
+<text x="430" y="285.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">طبقة الأوزون تمتص UV، تحليق الطائرات</text>
+<rect x="80" y="196" width="300" height="44" rx="12" fill="#c9d8ea" stroke="#ffffff" stroke-width="1.4" opacity="1"/>
+<text x="230" y="223.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الميزوسفير</text>
+<text x="430" y="216.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">50 – 80 كم</text>
+<text x="430" y="233.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أبرد طبقة (−93 °م) تحرق الشهب</text>
+<rect x="80" y="150" width="300" height="46" rx="12" fill="#f6dede" stroke="#ffffff" stroke-width="1.4" opacity="1"/>
+<text x="230" y="178.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الثيرموسفير</text>
+<text x="430" y="171.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">80 – 700 كم</text>
+<text x="430" y="188.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">تمتص الإشعاع، حرارة تتجاوز 2000 °م</text>
+<rect x="80" y="110" width="300" height="40" rx="12" fill="#ece4f5" stroke="#ffffff" stroke-width="1.4" opacity="1"/>
+<text x="230" y="135.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1f2429" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الإكسوسفير</text>
+<text x="430" y="128.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">700 – 1000 كم</text>
+<text x="430" y="145.0" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="11" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">مدارات الأقمار الصناعية</text>
+<line x1="392" y1="110" x2="392" y2="446" stroke="#5d666d" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<rect x="600" y="232" width="268" height="30" rx="9" fill="#fff3bf" stroke="#b06f00" stroke-width="2" opacity="1"/>
+<text x="734.0" y="251.32" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5a4508" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">طبقة الأوزون: 20 – 40 كم</text>
+<line x1="600" y1="247" x2="560" y2="262" stroke="#b06f00" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ah-b06f00)" opacity="1"/>
+<text x="700" y="120" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#c2560c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أشعة الشمس</text>
+<line x1="660" y1="138" x2="650" y2="236" stroke="#ffe0a3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="700" y1="138" x2="690" y2="236" stroke="#ffe0a3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="740" y1="138" x2="730" y2="236" stroke="#ffe0a3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="780" y1="138" x2="770" y2="236" stroke="#ffe0a3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<line x1="820" y1="138" x2="810" y2="236" stroke="#ffe0a3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<rect x="600" y="380" width="268" height="40" rx="9" fill="#ffe8cc" stroke="#c2560c" stroke-width="2" opacity="1"/>
+<text x="734.0" y="404.32" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#6b3512" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الإشعاع فوق البنفسجي يُمتص في الأوزون</text>
+</svg></div><figcaption><b>شكل</b> طبقات الغلاف الجوي ومداها ووظيفة كل طبقة، وموضع طبقة الأوزون. (الكتاب ص 68–71)</figcaption></figure></section><section id="s4" class="reveal"><h2><span class="n">4</span>طبقات الغلاف الجوي</h2><p>يقسم الغلاف الجوي إلى عدة طبقات لكل منها خصائص تميزها، وترتيبها بدءًا من سطح الأرض:</p><p><b>1. التروبوسفير <span class="en">(Troposphere)</span>:</b> أقرب الطبقات لسطح الأرض، وتمتد في المتوسط إلى ارتفاع حوالي <b>10 كم</b>، وتعتبر أكثر طبقات الغلاف الجوي كثافة. وتحدث فيها معظم الظواهر الجوية المتعلقة بالطقس والمناخ مثل تكوّن السحب وسقوط الأمطار وحركة الرياح. ويبلغ متوسط درجة حرارة سطح الأرض أسفل هذه الطبقة حوالي <span class="f">15 °C</span>، وتنخفض الحرارة مع الارتفاع بمقدار <b><span class="f">6.5 °C</span> لكل 1000 متر</b>، ويرجع ذلك إلى تناقص الضغط الجوي مع الارتفاع، ويستمر الانخفاض حتى نهاية التروبوسفير عند ارتفاع 11 كم تقريبًا.</p><p><b>التروبوبوز:</b> طبقة رقيقة من الهواء في الجزء العلوي من التروبوسفير تعمل كحاجز أو منطقة انتقالية بين التروبوسفير والستراتوسفير، حيث تمنع الهواء البارد في التروبوسفير من الاختلاط بالهواء الدافئ في الستراتوسفير.</p><p><b>التنوع الحيوي في التروبوسفير:</b> التروبوسفير موطن لأغنى أشكال الحياة تنوعًا على كوكب الأرض، ونعني بالتنوع الحيوي جميع الكائنات الحية الموجودة في مكان معين من أصغر الميكروبات إلى أضخم الحيوانات والنباتات. ووجود الحياة فيه يرتبط بخصائص هذه الطبقة: غازات الأكسجين وثاني أكسيد الكربون وبخار الماء، ودرجة الحرارة المناسبة للعمليات البيولوجية، والضغط الجوي المناسب لعيش الكائنات.</p><p><b>2. الستراتوسفير <span class="en">(Stratosphere)</span>:</b> تمتد من 10 كم إلى ارتفاع يصل إلى <b>50 كم</b>. لا تتغير درجة الحرارة خلالها حتى ارتفاع 20 كم حيث تبدأ طبقة الأوزون، ثم ترتفع الحرارة كلما ارتفعنا خلال طبقة الأوزون التي تمتد إلى نحو <b>40 كم</b> بسبب امتصاص الأوزون للأشعة فوق البنفسجية. وتكون حركة الهواء فيها أفقية، ما يجعلها طبقة مفضلة لتحليق الطائرات.</p><p><b>طبقة الأوزون:</b> تمثل درعًا لا غنى عنه لحماية الحياة، فتمتص جزيئات الأوزون <span class="en">(O₃)</span> معظم الأشعة فوق البنفسجية <span class="en">(UV)</span> الضارة القادمة من الشمس، ووصول كميات كبيرة منها إلى سطح الأرض يمكن أن يسبب أضرارًا جسيمة للحمض النووي <span class="en">(DNA)</span> وأمراضًا خطيرة مثل سرطان الجلد، إضافة إلى تدمير النظم البيئية البرية والمائية.</p><p><b>3. الميزوسفير <span class="en">(Mesosphere)</span>:</b> تمتد من <b>50 كم إلى 80 كم</b>، وتُعد أكثر طبقات الغلاف الجوي اختلافًا في درجة الحرارة حيث تصل إلى <span class="f">−93 °C</span>، بسبب قلة جزيئات الغاز القادرة على امتصاص الإشعاع الشمسي. وفيها تحترق وتتلاشى معظم الشهب التي تدخل الغلاف الجوي.</p><p><b>4. الثيرموسفير <span class="en">(Thermosphere)</span>:</b> تمتد من <b>80 كم حتى 700 كم</b>، وفيها تمتص غازات النيتروجين والأكسجين الإشعاع الشمسي وتصل درجات الحرارة إلى ما يزيد عن <span class="f">2000 °C</span>.</p><p><b>طبقة الأيونوسفير <span class="en">(Ionosphere)</span>:</b> تمتص ذرات الأكسجين والنيتروجين في الجزء السفلي من الثيرموسفير (من 80 كم إلى 550 كم) معظم الإشعاع الشمسي عالي التردد مثل الأشعة السينية وأشعة جاما، فتتأين ذرات الغازات. وتُسمى هذه الأجزاء السفلية من الثيرموسفير بالغلاف الأيوني لوجود معظم أيونات الغازات المشحونة كهربيًا بها. ويمكن لهذه الطبقة أن تعكس الموجات الكهرومغناطيسية، لذا تُستخدم في الاتصالات اللاسلكية لمسافات كبيرة.</p><p><b>الشفق القطبي <span class="en">(Aurora)</span>:</b> عند وصول الجسيمات المشحونة عالية الطاقة من الشمس (جزء من الرياح الشمسية) إلى الأرض فإنها تتأثر بالمجال المغناطيسي وتُجذب نحو القطبين، حيث تصطدم بالأيونات والذرات في طبقة الأيونوسفير. ويؤدي الاصطدام إلى إثارة الذرات، وعند عودتها إلى حالتها الأرضية تطلق فوتونات ضوئية بألوان مختلفة، وينتج عنها أضواء ساطعة نراها في السماء.</p><p><b>5. الإكسوسفير <span class="en">(Exosphere)</span>:</b> أعلى طبقة في الغلاف الجوي، ويمتد من <b>700 كم إلى 1000 كم</b>. تتحرك بعض الذرات والجزيئات فيها لمسافات كبيرة دون أن تصطدم بجزيء أو ذرة أخرى، ويمكنها في النهاية التغلب على جاذبية الأرض فتتطلق إلى الفضاء. ولانخفاض كثافتها الشديد تُعد المنطقة المثالية لوضع الأقمار الصناعية والمكوكات الفضائية، حيث لا تواجه مقاومة تُذكر. ووجود الأقمار الصناعية له تأثير مباشر على حياتنا اليومية في الاتصالات والإنترنت وأنظمة تحديد المواقع <span class="en">(GPS)</span> وبيانات الطقس والمناخ.</p></section><section id="s5" class="reveal"><h2><span class="n">5</span>سرعة الإفلات: لماذا تحتفظ الأرض بغلافها؟</h2><p>معظم كواكب المجموعة الشمسية لا يمتلك غلافًا غازيًا، فتصل كمية هائلة من الإشعاع الشمسي إلى سطح الكوكب وترتفع درجة حرارته بدرجة كبيرة. وعند غياب الشمس مع دورانه يبعث الإشعاع من الكوكب إلى الفضاء، فيبرد بسرعة شديدة لعدم وجود غلاف غازي يحتفظ بالإشعاع.</p><p>وتتحرك جزيئات كل غاز بسرعات هائلة تعتمد على كتلة الجزيء ودرجة الحرارة، وتكون هذه السرعة الفعالة <span class="en">(Vrms)</span> أكبر كلما كانت كتلة الجزيء أقل، وأيضًا كلما ارتفعت درجة حرارة الغاز.</p><p>وللإفلات من جاذبية كوكب يجب أن يكتسب الجسم سرعة معينة تسمى <b>سرعة الإفلات (الهروب) <span class="en">(Vesc)</span></b>، وهي مقدار ثابت لأي جسم على كوكب معين، وتبلغ سرعة الإفلات من جاذبية الأرض حوالي <b><span class="f">11.2 km/s</span></b>.</p><ul><li>إذا كانت السرعة الفعالة لجزيئات الغاز <b>أقل</b> من سرعة الإفلات <span class="en">(Vrms < Vesc)</span>، فإن جزيئات الغاز لا يمكنها الهروب إلى الفضاء، ويحتفظ الكوكب بهذا الغاز على سطحه.</li><li>أما إذا كانت <b>تساوي أو أكبر</b> من سرعة الإفلات <span class="en">(Vrms ≥ Vesc)</span>، فإن جزيئات الغاز يمكنها الإفلات من جاذبية الكوكب إلى الفضاء، وبالتالي يصبح هذا الغاز نادرًا أو غير موجود على سطح الكوكب.</li></ul></section></article>
+      <aside class="toc">
+        <div class="box">
+          <h4>محتويات الدرس</h4>
+          <ol><li><a href="#s1">ما الغلاف الجوي؟ وديناميكية مكوناته</a></li><li><a href="#s2">أهمية الغلاف الجوي</a></li><li><a href="#s3">المكونات الكيميائية الرئيسية</a></li><li><a href="#s4">طبقات الغلاف الجوي</a></li><li><a href="#s5">سرعة الإفلات: لماذا تحتفظ الأرض بغلافها؟</a></li></ol>
+          <a href="#interactive" style="display:block;margin-top:10px">العنصر التفاعلي ←</a>
+          <a href="#quiz" style="display:block">اختبار الدرس ←</a>
+        </div>
+      </aside>
+    </div>
+
+    
+<section class="panel" id="interactive">
+  <div class="panel-head">
+    <span class="badge">تفاعل</span>
+    <h2>استكشف طبقات الغلاف الجوي</h2>
+    <span class="hint">اختر طبقة لتعرف مداها وخصائصها</span>
+  </div>
+  <div class="panel-body">
+    <div class="split" style="grid-template-columns:.55fr 1.45fr;gap:26px">
+      <div id="layerBtns"></div>
+      <div>
+        <div id="layerName" style="font-size:19px;font-weight:700;margin-bottom:8px"></div>
+        <div id="layerBody" style="font-size:14px;line-height:2"></div>
+        <div style="margin-top:14px;height:18px;border-radius:9px;background:#e8eef2;overflow:hidden">
+          <div id="layerBar" style="height:100%;width:0;background:#17629b;transition:width .2s"></div>
+        </div>
+        <div class="hint" id="layerHint" style="margin-top:8px"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var L=[
+    {n:"التروبوسفير",r:"0 – 10 كم",h:10,c:"#17629b",
+     d:"أقرب الطبقات لسطح الأرض وأكثرها كثافة، وفيها تحدث معظم الظواهر الجوية: السحب والأمطار والرياح. تنخفض الحرارة فيها بمقدار 6.5°م لكل 1000 متر، وهي الطبقة التي تضم أغلب الكائنات الحية."},
+    {n:"الستراتوسفير",r:"10 – 50 كم",h:40,c:"#2f7d9e",
+     d:"تعلو التروبوسفير، وتضم طبقة الأوزون التي تمتد إلى نحو 40 كم وتحمي الأرض من الأشعة فوق البنفسجية. حركة الهواء فيها أفقية، لذلك تفضلها الطائرات في التحليق."},
+    {n:"الميزوسفير",r:"50 – 80 كم",h:30,c:"#6a7fb0",
+     d:"أكثر الطبقات اختلافًا في درجة الحرارة حيث تصل إلى 93 تحت الصفر، بسبب قلة جزيئات الغاز القادرة على امتصاص الإشعاع الشمسي، وفيها تحترق معظم الشهب وتتلاشى."},
+    {n:"الثيرموسفير",r:"80 – 700 كم",h:620,c:"#a1662f",
+     d:"تمتص فيها غازات النيتروجين والأكسجين الإشعاع الشمسي، وتصل الحرارة إلى أكثر من 2000°م. وفيها الغلاف الأيوني (الأيونوسفير) الذي يعكس موجات الراديو وينتج الشفق القطبي."},
+    {n:"الإكسوسفير",r:"700 – 1000 كم",h:300,c:"#7a3f8f",
+     d:"أعلى الطبقات وأقربها إلى الفراغ، تتحرك فيها الذرات لمسافات كبيرة وقد تفلت إلى الفضاء. قلة كثافتها تجعلها المكان المثالي لمدارات الأقمار الصناعية."}
+  ];
+  var btns=document.getElementById("layerBtns"),nm=document.getElementById("layerName"),
+      bd=document.getElementById("layerBody"),bar=document.getElementById("layerBar"),hint=document.getElementById("layerHint");
+  function draw(i){
+    var l=L[i];
+    nm.textContent=l.n+"  ("+l.r+")";
+    bd.textContent=l.d;
+    bar.style.width=Math.min(100,l.h/1000*100)+"%";
+    bar.style.background=l.c;
+    hint.textContent="عرض الشريط يمثل سمك الطبقة على مقياس 1000 كم.";
+    var all=btns.querySelectorAll("button");
+    for(var k=0;k<all.length;k++){ all[k].style.background=(k===i?l.c:"#fff"); all[k].style.color=(k===i?"#fff":"#15191c"); }
+  }
+  for(var i=0;i<L.length;i++){
+    var b=document.createElement("button");
+    b.textContent=L[i].n;
+    b.style.cssText="display:block;width:100%;text-align:right;margin-bottom:8px;padding:11px 14px;border-radius:11px;border:1px solid #d5cfc1;background:#fff;font-family:inherit;font-size:14px;cursor:pointer";
+    b.setAttribute("data-i",i);
+    b.addEventListener("click",function(){ draw(+this.getAttribute("data-i")); });
+    btns.appendChild(b);
+  }
+  draw(0);
+})();
+</script>
+
+
+    <section class="quiz" id="quiz" data-quiz="12" data-next="lesson-2-2.html">
+      <div class="quiz-head">
+        <div class="row">
+          <h2>اختبار الدرس</h2>
+          <span class="count" data-qcount></span>
+        </div>
+        <div class="quiz-progress">
+          <div class="bar"><i data-qbar></i></div>
+          <span class="pct" data-qpct>0%</span>
+        </div>
+      </div>
+      <div class="qwrap" data-qwrap>
+        <div class="qcard">
+          <div class="qtop"><span class="qno" data-qno>1</span><span class="qtext" data-qtext></span></div>
+          <div class="opts" data-opts></div>
+          <div class="fb" data-fb></div>
+          <div class="qfoot">
+            <button class="btn btn-primary" type="button" data-next disabled>السؤال التالي</button>
+            <span class="score" data-qscore></span>
+          </div>
+        </div>
+      </div>
+      <div class="result" data-result></div>
+    </section>
+  </div>
+
+  <footer class="site-foot"><div class="wrap">
+    <span>المصدر: كتاب العلوم المتكاملة — الصف الأول الثانوي، الفصل الدراسي الأول.</span>
+    <span class="spacer"></span>
+    <a href="index.html">كل الدروس</a>
+  </div></footer>
+</main>
+<script id="quiz-data" type="application/json">[{"q": "أكثر الغازات وجودًا في الغلاف الجوي للأرض:", "opts": ["الأكسجين", "النيتروجين", "الأرجون", "ثاني أكسيد الكربون"], "a": 1, "why": "يمثل غاز النيتروجين حوالي 78% من حجم الغلاف الجوي، فهو أكثر الغازات وجودًا فيه.", "ref": "ص 67"}, {"q": "يمثل غاز الأكسجين حوالي ......... من حجم الهواء الجوي.", "opts": ["0.04%", "0.93%", "21%", "78%"], "a": 2, "why": "الأكسجين ثاني أكثر الغازات توفرًا في الغلاف الجوي، ويمثل حوالي 21% من حجمه.", "ref": "ص 67"}, {"q": "على الرغم من ارتفاع نسبة النيتروجين في الهواء الجوي فإن أكاسيده توجد بنسبة ضئيلة جدًا بسبب:", "opts": ["أن النيتروجين ينتج من تحلل الحيوان والنبات", "وجود رابطة ثلاثية قوية بين ذرتي النيتروجين تجعله خاملًا إلى حد كبير", "تفاعله مع الأكسجين في درجات الحرارة المنخفضة", "تفاعله مع الأكاسيد أثناء الظواهر الطبيعية"], "a": 1, "why": "النيتروجين غاز خامل إلى حد كبير لا يتفاعل بسهولة، ويحتاج تفاعله ظروفًا خاصة مثل البرق أو درجات الحرارة المرتفعة.", "ref": "ص 67"}, {"q": "تقوم طبقة ......... بامتصاص الأشعة فوق البنفسجية قصيرة الطول الموجي.", "opts": ["الأرجون", "الأوزون", "النيتروجين", "الأكسجين"], "a": 1, "why": "جزيئات الأوزون O₃ تمتص معظم الأشعة فوق البنفسجية الضارة القادمة من الشمس.", "ref": "ص 70"}, {"q": "تمتد طبقة الأوزون في الغلاف الجوي من ارتفاع ......... تقريبًا من سطح الأرض.", "opts": ["10 – 20 كم", "20 – 40 كم", "40 – 50 كم", "50 – 80 كم"], "a": 1, "why": "تبدأ طبقة الأوزون عند ارتفاع 20 كم وتمتد إلى نحو 40 كم، حيث ترتفع الحرارة بسبب امتصاص الأوزون للأشعة فوق البنفسجية.", "ref": "ص 69–70"}, {"q": "إذا كانت درجة حرارة الهواء عند موضع ما على سطح الأرض 5°م، فما درجة حرارة الهواء عند قمة جبل ارتفاعه 2 كم عن هذا الموضع؟", "opts": ["1.5 °م", "0 °م", "− 1.5 °م", "− 8 °م"], "a": 3, "why": "تنخفض الحرارة في التروبوسفير بمقدار 6.5°م لكل 1000 متر، أي 13°م لكل 2 كم، فتكون الحرارة 5 − 13 = − 8°م.", "ref": "ص 68"}, {"q": "الطبقة التي تحدث فيها معظم الظواهر الجوية مثل السحب والأمطار والرياح هي:", "opts": ["التروبوسفير", "الستراتوسفير", "الميزوسفير", "الإكسوسفير"], "a": 0, "why": "تحدث في طبقة التروبوسفير معظم الظواهر الجوية المتعلقة بالطقس والمناخ مثل تكوّن السحب وسقوط الأمطار وحركة الرياح.", "ref": "ص 68"}, {"q": "الطبقة التي تحترق وتتلاشى فيها معظم الشهب هي:", "opts": ["التروبوسفير", "الستراتوسفير", "الميزوسفير", "الثيرموسفير"], "a": 2, "why": "معظم الشهب التي تدخل الغلاف الجوي من الفضاء الخارجي تحترق وتتلاشى تمامًا خلال طبقة الميزوسفير.", "ref": "ص 70"}, {"q": "أبرد طبقات الغلاف الجوي حيث تصل الحرارة إلى −93°م هي:", "opts": ["الميزوسفير", "التروبوسفير", "الستراتوسفير", "الإكسوسفير"], "a": 0, "why": "الميزوسفير أكثر طبقات الغلاف الجوي اختلافًا في درجة الحرارة، حيث تصل الحرارة فيها إلى −93°م.", "ref": "ص 70"}, {"q": "الطبقة المثالية لوضع الأقمار الصناعية لأنها قريبة من حالة الفراغ:", "opts": ["التروبوسفير", "الستراتوسفير", "الأيونوسفير", "الإكسوسفير"], "a": 3, "why": "الإكسوسفير منخفض الكثافة جدًا وقريب من حالة الفراغ، فلا تواجه الأقمار الصناعية مقاومة تُذكر وتبقى في مداراتها.", "ref": "ص 71"}, {"q": "ظاهرة الشفق القطبي ترتبط بطبقة:", "opts": ["الإكسوسفير", "الأيونوسفير", "الميزوسفير", "التروبوسفير"], "a": 1, "why": "الجسيمات المشحونة من الرياح الشمسية تصطدم بالأيونات والذرات في طبقة الأيونوسفير، فتثيرها وتنتج الأضواء الساطعة.", "ref": "ص 71"}, {"q": "تبلغ سرعة الإفلات من جاذبية الأرض حوالي:", "opts": ["1.2 km/s", "11.2 km/s", "112 km/s", "11.2 m/s"], "a": 1, "why": "سرعة الإفلات (الهروب) من جاذبية الأرض تبلغ حوالي 11.2 كم/ث.", "ref": "ص 72"}, {"q": "يحتفظ الكوكب بغاز على سطحه عندما تكون:", "opts": ["Vrms أكبر من Vesc", "Vrms مساوية لـ Vesc", "Vrms أقل من Vesc", "Vesc تساوي صفرًا"], "a": 2, "why": "إذا كانت السرعة الفعالة لجزيئات الغاز أقل من سرعة الإفلات (Vrms < Vesc) لا تستطيع الجزيئات الهروب، ويحتفظ الكوكب بالغاز.", "ref": "ص 72–73"}, {"q": "ثاني أكسيد الكربون أحد الغازات الدفيئة، ومعنى ذلك أنه:", "opts": ["يمنع دخول ضوء الشمس إلى الأرض", "يحبس الحرارة في الغلاف الجوي ويمنع تسربها إلى الفضاء", "يبرد الغلاف الجوي", "يمتص الأشعة فوق البنفسجية"], "a": 1, "why": "غازات الدفيئة ومنها ثاني أكسيد الكربون تحبس الحرارة في الغلاف الجوي للأرض وتمنعها من التسرب إلى الفضاء، وهو ما يُعرف بظاهرة الاحتباس الحراري.", "ref": "ص 67"}]</script>
+<script src="assets/js/quiz.js"></script>
+<script>if(window.SCI&&SCI.math)SCI.math();</script>
+</body>
+</html>

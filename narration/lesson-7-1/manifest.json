@@ -1,0 +1,126 @@
+{
+ "lesson": "lesson-7-1",
+ "title": "تأثير غازات الهواء الجوي على البيئات المائية",
+ "segments": [
+  {
+   "id": "seg-01",
+   "text_file": "seg-01.txt",
+   "section": "s1",
+   "section_title": "الأكسجين وثاني أكسيد الكربون في البيئة المائية"
+  },
+  {
+   "id": "seg-02",
+   "text_file": "seg-02.txt",
+   "section": "s1",
+   "section_title": "الأكسجين وثاني أكسيد الكربون في البيئة المائية"
+  },
+  {
+   "id": "seg-03",
+   "text_file": "seg-03.txt",
+   "section": "s1",
+   "section_title": "الأكسجين وثاني أكسيد الكربون في البيئة المائية"
+  },
+  {
+   "id": "seg-04",
+   "text_file": "seg-04.txt",
+   "section": "s1",
+   "section_title": "الأكسجين وثاني أكسيد الكربون في البيئة المائية"
+  },
+  {
+   "id": "seg-05",
+   "text_file": "seg-05.txt",
+   "section": "s1",
+   "section_title": "الأكسجين وثاني أكسيد الكربون في البيئة المائية"
+  },
+  {
+   "id": "seg-06",
+   "text_file": "seg-06.txt",
+   "section": "s2",
+   "section_title": "ذوبانية الغازين في الماء"
+  },
+  {
+   "id": "seg-07",
+   "text_file": "seg-07.txt",
+   "section": "s2",
+   "section_title": "ذوبانية الغازين في الماء"
+  },
+  {
+   "id": "seg-08",
+   "text_file": "seg-08.txt",
+   "section": "s2",
+   "section_title": "ذوبانية الغازين في الماء"
+  },
+  {
+   "id": "seg-09",
+   "text_file": "seg-09.txt",
+   "section": "s3",
+   "section_title": "تأثير زيادة الأكسجين المذاب"
+  },
+  {
+   "id": "seg-10",
+   "text_file": "seg-10.txt",
+   "section": "s3",
+   "section_title": "تأثير زيادة الأكسجين المذاب"
+  },
+  {
+   "id": "seg-11",
+   "text_file": "seg-11.txt",
+   "section": "s4",
+   "section_title": "تأثير زيادة ثاني أكسيد الكربون"
+  },
+  {
+   "id": "seg-12",
+   "text_file": "seg-12.txt",
+   "section": "s4",
+   "section_title": "تأثير زيادة ثاني أكسيد الكربون"
+  },
+  {
+   "id": "seg-13",
+   "text_file": "seg-13.txt",
+   "section": "s4",
+   "section_title": "تأثير زيادة ثاني أكسيد الكربون"
+  },
+  {
+   "id": "seg-14",
+   "text_file": "seg-14.txt",
+   "section": "s4",
+   "section_title": "تأثير زيادة ثاني أكسيد الكربون"
+  },
+  {
+   "id": "seg-15",
+   "text_file": "seg-15.txt",
+   "section": "s4",
+   "section_title": "تأثير زيادة ثاني أكسيد الكربون"
+  },
+  {
+   "id": "seg-16",
+   "text_file": "seg-16.txt",
+   "section": "s5",
+   "section_title": "تأثير نقص ثاني أكسيد الكربون في الماء"
+  },
+  {
+   "id": "seg-17",
+   "text_file": "seg-17.txt",
+   "section": "s5",
+   "section_title": "تأثير نقص ثاني أكسيد الكربون في الماء"
+  },
+  {
+   "id": "seg-18",
+   "text_file": "seg-18.txt",
+   "section": "s5",
+   "section_title": "تأثير نقص ثاني أكسيد الكربون في الماء"
+  },
+  {
+   "id": "seg-19",
+   "text_file": "seg-19.txt",
+   "section": "s5",
+   "section_title": "تأثير نقص ثاني أكسيد الكربون في الماء"
+  },
+  {
+   "id": "seg-20",
+   "text_file": "seg-20.txt",
+   "section": "s5",
+   "section_title": "تأثير نقص ثاني أكسيد الكربون في الماء"
+  }
+ ]
+}

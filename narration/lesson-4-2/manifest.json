@@ -1,0 +1,156 @@
+{
+ "lesson": "lesson-4-2",
+ "title": "الغلاف الجوي ودور العلم في استدامته",
+ "segments": [
+  {
+   "id": "seg-01",
+   "text_file": "seg-01.txt",
+   "section": "s1",
+   "section_title": "كيف يحدث الاحتباس الحراري؟"
+  },
+  {
+   "id": "seg-02",
+   "text_file": "seg-02.txt",
+   "section": "s1",
+   "section_title": "كيف يحدث الاحتباس الحراري؟"
+  },
+  {
+   "id": "seg-03",
+   "text_file": "seg-03.txt",
+   "section": "s1",
+   "section_title": "كيف يحدث الاحتباس الحراري؟"
+  },
+  {
+   "id": "seg-04",
+   "text_file": "seg-04.txt",
+   "section": "s1",
+   "section_title": "كيف يحدث الاحتباس الحراري؟"
+  },
+  {
+   "id": "seg-05",
+   "text_file": "seg-05.txt",
+   "section": "s2",
+   "section_title": "الآثار السلبية للاحتباس الحراري وسبل الحد منه"
+  },
+  {
+   "id": "seg-06",
+   "text_file": "seg-06.txt",
+   "section": "s2",
+   "section_title": "الآثار السلبية للاحتباس الحراري وسبل الحد منه"
+  },
+  {
+   "id": "seg-07",
+   "text_file": "seg-07.txt",
+   "section": "s2",
+   "section_title": "الآثار السلبية للاحتباس الحراري وسبل الحد منه"
+  },
+  {
+   "id": "seg-08",
+   "text_file": "seg-08.txt",
+   "section": "s2",
+   "section_title": "الآثار السلبية للاحتباس الحراري وسبل الحد منه"
+  },
+  {
+   "id": "seg-09",
+   "text_file": "seg-09.txt",
+   "section": "s3",
+   "section_title": "تلوث الهواء وأول أكسيد الكربون"
+  },
+  {
+   "id": "seg-10",
+   "text_file": "seg-10.txt",
+   "section": "s3",
+   "section_title": "تلوث الهواء وأول أكسيد الكربون"
+  },
+  {
+   "id": "seg-11",
+   "text_file": "seg-11.txt",
+   "section": "s3",
+   "section_title": "تلوث الهواء وأول أكسيد الكربون"
+  },
+  {
+   "id": "seg-12",
+   "text_file": "seg-12.txt",
+   "section": "s4",
+   "section_title": "أكاسيد الكبريت والنيتروجين وتكوّن الأمطار الحمضية"
+  },
+  {
+   "id": "seg-13",
+   "text_file": "seg-13.txt",
+   "section": "s4",
+   "section_title": "أكاسيد الكبريت والنيتروجين وتكوّن الأمطار الحمضية"
+  },
+  {
+   "id": "seg-14",
+   "text_file": "seg-14.txt",
+   "section": "s4",
+   "section_title": "أكاسيد الكبريت والنيتروجين وتكوّن الأمطار الحمضية"
+  },
+  {
+   "id": "seg-15",
+   "text_file": "seg-15.txt",
+   "section": "s5",
+   "section_title": "الآثار الضارة للأمطار الحمضية"
+  },
+  {
+   "id": "seg-16",
+   "text_file": "seg-16.txt",
+   "section": "s5",
+   "section_title": "الآثار الضارة للأمطار الحمضية"
+  },
+  {
+   "id": "seg-17",
+   "text_file": "seg-17.txt",
+   "section": "s5",
+   "section_title": "الآثار الضارة للأمطار الحمضية"
+  },
+  {
+   "id": "seg-18",
+   "text_file": "seg-18.txt",
+   "section": "s5",
+   "section_title": "الآثار الضارة للأمطار الحمضية"
+  },
+  {
+   "id": "seg-19",
+   "text_file": "seg-19.txt",
+   "section": "s5",
+   "section_title": "الآثار الضارة للأمطار الحمضية"
+  },
+  {
+   "id": "seg-20",
+   "text_file": "seg-20.txt",
+   "section": "s6",
+   "section_title": "دور العلم والتكنولوجيا في الحماية والتنبؤ"
+  },
+  {
+   "id": "seg-21",
+   "text_file": "seg-21.txt",
+   "section": "s6",
+   "section_title": "دور العلم والتكنولوجيا في الحماية والتنبؤ"
+  },
+  {
+   "id": "seg-22",
+   "text_file": "seg-22.txt",
+   "section": "s6",
+   "section_title": "دور العلم والتكنولوجيا في الحماية والتنبؤ"
+  },
+  {
+   "id": "seg-23",
+   "text_file": "seg-23.txt",
+   "section": "s6",
+   "section_title": "دور العلم والتكنولوجيا في الحماية والتنبؤ"
+  },
+  {
+   "id": "seg-24",
+   "text_file": "seg-24.txt",
+   "section": "s6",
+   "section_title": "دور العلم والتكنولوجيا في الحماية والتنبؤ"
+  },
+  {
+   "id": "seg-25",
+   "text_file": "seg-25.txt",
+   "section": "s6",
+   "section_title": "دور العلم والتكنولوجيا في الحماية والتنبؤ"
+  }
+ ]
+}

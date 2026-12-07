@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" preserveAspectRatio="xMidYMid meet" role="img"><defs><marker id="ah-ffffff" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker></defs>
+<rect x="10" y="10" width="880" height="450" rx="14" fill="#f7fbfd" stroke="#d3dce2" stroke-width="1.5" opacity="1"/>
+<text x="450" y="44" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="18" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">تكيفات الأسماك التركيبية</text>
+<ellipse cx="430" cy="220" rx="150" ry="70" fill="#d0ebff" stroke="#1c6f9c" stroke-width="2.5" opacity="1"/>
+<path d="M 575 220 L 645 165 L 645 275 Z" fill="#d0ebff" stroke="#1c6f9c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 400 152 L 450 108 L 490 150 Z" fill="#ffffff" stroke="#1c6f9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 430 245 L 470 292 L 402 272 Z" fill="#ffffff" stroke="#1c6f9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<ellipse cx="330" cy="200" rx="12" ry="12" fill="#ffffff" stroke="#1f2429" stroke-width="2" opacity="1"/>
+<ellipse cx="330" cy="200" rx="5" ry="5" fill="#1f2429" stroke="#1f2429" stroke-width="1" opacity="1"/>
+<path d="M 355 185 Q 340 220 355 255" fill="none" stroke="#1c6f9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 388 205 Q 400 220 412 205" fill="none" stroke="#8fc4da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 388 232 Q 400 247 412 232" fill="none" stroke="#8fc4da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 438 205 Q 450 220 462 205" fill="none" stroke="#8fc4da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 438 232 Q 450 247 462 232" fill="none" stroke="#8fc4da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 488 205 Q 500 220 512 205" fill="none" stroke="#8fc4da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 488 232 Q 500 247 512 232" fill="none" stroke="#8fc4da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="430" y1="108" x2="430" y2="74" stroke="#5d666d" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<text x="430" y="64" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">زعنفة ظهرية</text>
+<line x1="300" y1="290" x2="190" y2="330" stroke="#5d666d" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<text x="150" y="340" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">جسم انسيابي</text>
+<text x="150" y="362" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">يقلل مقاومة الماء</text>
+<line x1="470" y1="292" x2="560" y2="340" stroke="#5d666d" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<text x="620" y="348" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">زعانف للحركة</text>
+<line x1="345" y1="220" x2="250" y2="250" stroke="#5d666d" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<text x="150" y="250" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">خياشيم</text>
+<text x="150" y="272" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">استخلاص الأكسجين</text>
+<line x1="500" y1="190" x2="700" y2="130" stroke="#5d666d" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="9 7" opacity="1"/>
+<text x="770" y="124" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">حراشيف ومخاط</text>
+<text x="770" y="146" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">طبقة عازلة للماء</text>
+<text x="450" y="400" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="13" font-weight="600" fill="#1c6f9c" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">الجسم الانسيابي والزعانف والحراشيف والمخاط والخياشيم</text>
+<text x="450" y="426" font-family="Tajawal, 'Noto Naskh Arabic', sans-serif" font-size="12" font-weight="600" fill="#5d666d" text-anchor="middle" direction="rtl" unicode-bidi="isolate" opacity="1">أمثلة على التكيفات التركيبية العامة للأسماك</text>
+</svg>

@@ -1,0 +1,162 @@
+{
+ "lesson": "lesson-3-1",
+ "title": "الخواص الفيزيائية للماء",
+ "segments": [
+  {
+   "id": "seg-01",
+   "text_file": "seg-01.txt",
+   "section": "s1",
+   "section_title": "الكثافة والهيدرومتر"
+  },
+  {
+   "id": "seg-02",
+   "text_file": "seg-02.txt",
+   "section": "s1",
+   "section_title": "الكثافة والهيدرومتر"
+  },
+  {
+   "id": "seg-03",
+   "text_file": "seg-03.txt",
+   "section": "s1",
+   "section_title": "الكثافة والهيدرومتر"
+  },
+  {
+   "id": "seg-04",
+   "text_file": "seg-04.txt",
+   "section": "s1",
+   "section_title": "الكثافة والهيدرومتر"
+  },
+  {
+   "id": "seg-05",
+   "text_file": "seg-05.txt",
+   "section": "s1",
+   "section_title": "الكثافة والهيدرومتر"
+  },
+  {
+   "id": "seg-06",
+   "text_file": "seg-06.txt",
+   "section": "s2",
+   "section_title": "كثافة مياه المحيطات والتيارات المائية"
+  },
+  {
+   "id": "seg-07",
+   "text_file": "seg-07.txt",
+   "section": "s2",
+   "section_title": "كثافة مياه المحيطات والتيارات المائية"
+  },
+  {
+   "id": "seg-08",
+   "text_file": "seg-08.txt",
+   "section": "s2",
+   "section_title": "كثافة مياه المحيطات والتيارات المائية"
+  },
+  {
+   "id": "seg-09",
+   "text_file": "seg-09.txt",
+   "section": "s3",
+   "section_title": "شذوذ الماء: لماذا يطفو الجليد؟"
+  },
+  {
+   "id": "seg-10",
+   "text_file": "seg-10.txt",
+   "section": "s3",
+   "section_title": "شذوذ الماء: لماذا يطفو الجليد؟"
+  },
+  {
+   "id": "seg-11",
+   "text_file": "seg-11.txt",
+   "section": "s3",
+   "section_title": "شذوذ الماء: لماذا يطفو الجليد؟"
+  },
+  {
+   "id": "seg-12",
+   "text_file": "seg-12.txt",
+   "section": "s4",
+   "section_title": "كمية الحرارة ودرجة الحرارة"
+  },
+  {
+   "id": "seg-13",
+   "text_file": "seg-13.txt",
+   "section": "s4",
+   "section_title": "كمية الحرارة ودرجة الحرارة"
+  },
+  {
+   "id": "seg-14",
+   "text_file": "seg-14.txt",
+   "section": "s4",
+   "section_title": "كمية الحرارة ودرجة الحرارة"
+  },
+  {
+   "id": "seg-15",
+   "text_file": "seg-15.txt",
+   "section": "s4",
+   "section_title": "كمية الحرارة ودرجة الحرارة"
+  },
+  {
+   "id": "seg-16",
+   "text_file": "seg-16.txt",
+   "section": "s5",
+   "section_title": "الحرارة النوعية"
+  },
+  {
+   "id": "seg-17",
+   "text_file": "seg-17.txt",
+   "section": "s5",
+   "section_title": "الحرارة النوعية"
+  },
+  {
+   "id": "seg-18",
+   "text_file": "seg-18.txt",
+   "section": "s5",
+   "section_title": "الحرارة النوعية"
+  },
+  {
+   "id": "seg-19",
+   "text_file": "seg-19.txt",
+   "section": "s5",
+   "section_title": "الحرارة النوعية"
+  },
+  {
+   "id": "seg-20",
+   "text_file": "seg-20.txt",
+   "section": "s6",
+   "section_title": "الحرارة الكامنة للتصعيد"
+  },
+  {
+   "id": "seg-21",
+   "text_file": "seg-21.txt",
+   "section": "s6",
+   "section_title": "الحرارة الكامنة للتصعيد"
+  },
+  {
+   "id": "seg-22",
+   "text_file": "seg-22.txt",
+   "section": "s6",
+   "section_title": "الحرارة الكامنة للتصعيد"
+  },
+  {
+   "id": "seg-23",
+   "text_file": "seg-23.txt",
+   "section": "s7",
+   "section_title": "نسيم البحر وتأثير الحرارة على الكائنات البحرية"
+  },
+  {
+   "id": "seg-24",
+   "text_file": "seg-24.txt",
+   "section": "s7",
+   "section_title": "نسيم البحر وتأثير الحرارة على الكائنات البحرية"
+  },
+  {
+   "id": "seg-25",
+   "text_file": "seg-25.txt",
+   "section": "s7",
+   "section_title": "نسيم البحر وتأثير الحرارة على الكائنات البحرية"
+  },
+  {
+   "id": "seg-26",
+   "text_file": "seg-26.txt",
+   "section": "s7",
+   "section_title": "نسيم البحر وتأثير الحرارة على الكائنات البحرية"
+  }
+ ]
+}
