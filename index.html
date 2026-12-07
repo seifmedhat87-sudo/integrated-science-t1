@@ -12,6 +12,7 @@
 <script src="assets/lib/katex/katex.min.js"></script>
 <script src="assets/lib/chart.umd.js"></script>
 <script src="assets/lib/3Dmol-min.js"></script>
+<script src="assets/data/lessons.js"></script>
 <script src="assets/js/app.js"></script>
 </head>
 <body>
@@ -31,7 +32,7 @@
       <div class="hero-stats">
         <div class="stat"><b>14</b><span>درسًا في الترم</span></div>
         <div class="stat"><b>2</b><span>وحدة دراسية</span></div>
-        <div class="stat"><b>186</b><span>سؤالًا تفاعليًا</span></div>
+        <div class="stat"><b data-bank-count>658</b><span>سؤالًا تفاعليًا</span></div>
       </div>
     </div>
     <div class="progress-card">
@@ -152,5 +153,30 @@
     <span>يعمل بدون إنترنت (ما عدا محاكاة PhET الاختيارية)</span>
   </div></footer>
 </main>
+<script>
+/* أرقام البنك تتقرأ من assets/data/lessons.js اللي بيتولّد من البنك نفسه، مش أرقام مكتوبة بالإيد. */
+(function () {
+  var L = window.SCI_LESSONS;
+  if (!L || !L.lessons) return;
+  var byId = {};
+  L.lessons.forEach(function (l) { byId[l.id] = l; });
+  var total = L.total;
+  if (!total) { total = 0; L.lessons.forEach(function (l) { total += (l.q || 0); }); }
+  if (total) {
+    document.querySelectorAll('[data-bank-count]').forEach(function (el) { el.textContent = total; });
+  }
+  document.querySelectorAll('a.lcard[data-lesson-card]').forEach(function (card) {
+    var c = card.getAttribute('data-lesson-card');
+    var id = c.slice(0, -1) + '-' + c.slice(-1);
+    var l = byId[id];
+    if (!l || !l.q) return;
+    var meta = card.querySelector('.meta');
+    if (!meta) return;
+    var items = meta.querySelectorAll('i');
+    var last = items[items.length - 1];
+    if (last && /\u0633\u0624\u0627\u0644/.test(last.textContent)) last.textContent = l.q + ' \u0633\u0624\u0627\u0644';
+  });
+})();
+</script>
 </body>
 </html>

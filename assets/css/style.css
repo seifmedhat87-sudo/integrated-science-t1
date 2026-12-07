@@ -186,6 +186,10 @@ b, strong { font-weight: 700; color: var(--ink); }
   color: var(--ink-3); border: 1px solid var(--rule); border-radius: 999px; padding: 3px 12px;
 }
 .unit-head .line { flex: 1; height: 1px; background: var(--rule-soft); }
+.unit-head { flex-wrap: wrap; row-gap: 8px; }
+.unit-head h2 { flex: 0 1 auto; }
+.unit-head .tag, .unit-head .unit-link { flex: 0 0 auto; white-space: nowrap; }
+.unit-head .line { min-width: 24px; }
 
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s4); }
 

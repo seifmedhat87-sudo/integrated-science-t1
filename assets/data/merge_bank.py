@@ -48,8 +48,9 @@ for lid in order:
                "unit": "u1" if re.search(r"الوحدة الأولى", h) else "u2",
                "pages": (re.search(r"ص\s*([0-9–\-]+)\s*من الكتاب", h) or [None, ""])[1],
                "sections": [re.sub(r"^\d+\s*", "", re.sub(r"<[^>]+>", "", s).strip()) for s in
-                            re.findall(r'<section id="s\d+" class="reveal">\s*<h2[^>]*>(.*?)</h2>', h, re.S)]})
+                            re.findall(r'<section id="s\d+" class="reveal">\s*<h2[^>]*>(.*?)</h2>', h, re.S)],
+               "q": report[lid]})
 open("assets/data/lessons.js", "w", encoding="utf-8").write(
-    "window.SCI_LESSONS=%s;\n" % json.dumps({"units": {"u1": "النظام البيئي المائي", "u2": "الغلاف الجوي"}, "lessons": lm},
+    "window.SCI_LESSONS=%s;\n" % json.dumps({"units": {"u1": "النظام البيئي المائي", "u2": "الغلاف الجوي"}, "total": sum(report.values()), "lessons": lm},
                                             ensure_ascii=False, separators=(",", ":")))
 print(json.dumps(report, ensure_ascii=False), "TOTAL", sum(report.values()))
