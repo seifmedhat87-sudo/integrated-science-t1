@@ -554,6 +554,8 @@ html[data-theme="dark"] {
   color-scheme: dark;
 }
 html[data-theme="dark"] body { background: var(--paper); color: var(--ink); }
+/* بعض الصفحات بتحدد لون التمييز في style على body، وده بيغلب توكنز الوضع الداكن، فنثبته هنا. */
+html[data-theme="dark"] body { --acc: #2f9fb0 !important; --acc-ink: #7fd0dc !important; --acc-soft: #123038 !important; }
 html[data-theme="dark"] .topbar { background: rgba(16,21,26,.92); border-bottom-color: var(--rule-soft); }
 html[data-theme="dark"] .opt,
 html[data-theme="dark"] .ord,
