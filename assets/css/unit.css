@@ -1,0 +1,79 @@
+/* صفحات الوحدات: مقدمة، أهداف، خريطة مفاهيم تفاعلية، واختبار قبلي/بعدي.
+   كل القيم من توكنز التصميم الأساسي في style.css. */
+
+.unit-page { padding: 20px 0 64px; }
+.uhero { padding: 10px 0 6px; }
+.uhero h1 { font-size: clamp(22px, 4vw, 32px); margin: 6px 0 10px; }
+.uhero .lede { max-width: 62ch; }
+.uhero-stats { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.uhero-stats .tag { font-size: 13px; padding: 5px 11px; }
+
+.upanel { background: var(--card); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 18px 16px; margin-top: 18px; }
+.upanel > h2 { font-size: 18px; margin: 0 0 4px; }
+.upanel > .sub { font-size: 13px; color: var(--ink-3); margin: 0 0 14px; }
+
+/* شريط تقدم الوحدة */
+.uprog { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+.uprog .bar { flex: 1; height: 8px; background: var(--well-2); border-radius: 99px; overflow: hidden; }
+.uprog .bar i { display: block; height: 100%; width: 0; background: var(--acc); transition: width .3s ease; }
+.uprog .n { font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* الأهداف */
+.obj-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.obj-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.75; color: var(--ink-2); }
+.obj-list li .b { flex: 0 0 auto; font-size: 12px; font-weight: 700; color: var(--acc-ink); background: var(--acc-soft); border-radius: 8px; padding: 2px 8px; margin-top: 3px; }
+
+/* خريطة المفاهيم */
+.cmap { display: grid; gap: 0; }
+.cmap-root { justify-self: center; text-align: center; background: var(--acc); color: #fff; border-radius: 14px; padding: 12px 22px; box-shadow: 0 6px 18px rgba(0,0,0,.10); }
+.cmap-root .k { display: block; font-size: 11px; opacity: .8; letter-spacing: .04em; margin-bottom: 2px; }
+.cmap-root b { font-size: 17px; }
+.cmap-bus { height: 22px; position: relative; }
+.cmap-bus::before { content: ""; position: absolute; top: 0; bottom: 11px; right: 50%; border-right: 2px solid var(--rule); }
+.cmap-bus::after { content: ""; position: absolute; bottom: 0; right: 6%; left: 6%; border-top: 2px solid var(--rule); }
+.cmap-clusters { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.cmap-cluster { position: relative; background: var(--well); border: 1px solid var(--rule-soft); border-radius: 16px; padding: 14px 12px 12px; }
+.cmap-cluster::before { content: ""; position: absolute; top: -12px; right: 50%; height: 12px; border-right: 2px solid var(--rule); }
+.cl-head { font-size: 14px; font-weight: 700; color: var(--acc-ink); margin: 0 0 10px; padding-bottom: 8px; border-bottom: 1px dashed var(--rule); }
+.cl-lesson { background: var(--card); border: 1px solid var(--rule-soft); border-radius: 12px; padding: 10px; margin-bottom: 10px; }
+.cl-lesson:last-child { margin-bottom: 0; }
+.cl-l { display: flex; align-items: baseline; gap: 7px; font-size: 14px; font-weight: 700; color: var(--ink); text-decoration: none; line-height: 1.5; }
+.cl-l i { font-style: normal; font-size: 11px; font-weight: 700; color: var(--acc-ink); background: var(--acc-soft); border-radius: 6px; padding: 1px 6px; flex: 0 0 auto; }
+.cl-l:hover { color: var(--acc-ink); }
+.cl-s { font-size: 11px; color: var(--ink-3); margin: 4px 0 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: 12px; line-height: 1.5; text-decoration: none; color: var(--ink-2); background: var(--paper); border: 1px solid var(--rule); border-radius: 99px; padding: 4px 10px; }
+.chip:hover { border-color: var(--acc); color: var(--acc-ink); background: var(--acc-soft); }
+.cmap-note { font-size: 12px; color: var(--ink-3); margin-top: 12px; }
+
+/* اختبار قبلي / بعدي */
+.prepost { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.pp-card { background: var(--well); border: 1px solid var(--rule-soft); border-radius: 16px; padding: 16px 14px; display: flex; flex-direction: column; gap: 8px; }
+.pp-card .tag { align-self: flex-start; }
+.pp-card h3 { font-size: 16px; margin: 0; }
+.pp-card p { font-size: 14px; color: var(--ink-2); margin: 0; line-height: 1.7; }
+.pp-card .btn { align-self: flex-start; margin-top: 4px; }
+
+/* دروس الوحدة */
+.unit-lessons { display: grid; gap: 8px; }
+.ul-row { display: flex; align-items: center; gap: 10px; text-decoration: none; background: var(--paper); border: 1px solid var(--rule-soft); border-radius: 12px; padding: 10px 12px; }
+.ul-row:hover { border-color: var(--acc); }
+.ul-row .id { font-size: 11px; font-weight: 700; color: var(--acc-ink); background: var(--acc-soft); border-radius: 6px; padding: 1px 7px; }
+.ul-row .t { flex: 1; font-size: 15px; color: var(--ink); line-height: 1.5; }
+.ul-row .s { font-size: 11px; color: var(--ink-3); white-space: nowrap; }
+.ul-row .p { flex: 0 0 54px; height: 5px; background: var(--well-2); border-radius: 99px; overflow: hidden; }
+.ul-row .p i { display: block; height: 100%; width: 0; background: var(--acc); }
+
+.unit-foot { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+
+html[data-theme="dark"] .cmap-root { color: #06232a; }
+html[data-theme="dark"] .cl-lesson,
+html[data-theme="dark"] .ul-row,
+html[data-theme="dark"] .chip { background: var(--well-2); }
+html[data-theme="dark"] .cmap-cluster,
+html[data-theme="dark"] .pp-card { background: var(--well); }
+
+@media (max-width: 620px) {
+  .cmap-bus::after, .cmap-cluster::before { display: none; }
+  .cmap-bus { height: 14px; }
+}

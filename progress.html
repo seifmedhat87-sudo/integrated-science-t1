@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة تقدمي — العلوم المتكاملة | الصف الأول الثانوي</title>
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app2.css">
+<script src="assets/lib/chart.umd.js"></script>
+<script src="assets/data/lessons.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/bank.js"></script>
+</head>
+<body style="--acc:#0d6775;--acc-ink:#094a54;--acc-soft:#e4f0f2">
+<header class="topbar"><div class="topbar-in">
+  <a class="btn-back" href="index.html">كل الدروس</a>
+  <div class="brand">العلوم المتكاملة <span>· أولى ثانوي · الترم الأول</span></div>
+  <div class="spacer"></div>
+  <a class="btn-back" href="exam.html?mode=review&count=15">مراجعة الأخطاء</a>
+  <a class="btn-back" href="lab.html">المعمل</a>
+</div></header>
+
+<main class="wrap dash">
+  <section class="lhero" style="padding:26px 0 10px">
+    <div class="eyebrow">لوحة تقدمي</div>
+    <h1>مستواك في المنهج</h1>
+    <p class="lede">كل حاجة هنا محفوظة في المتصفح: درجاتك، وقتك، والمفاهيم اللي محتاجة مراجعة. تقدر تقفل الصفحة وترجع تكمل من نفس المكان.</p>
+  </section>
+
+  <section class="stat-grid" id="stats"></section>
+
+  <section class="panel-card">
+    <h2>تقدمك في الدروس</h2>
+    <div id="units"></div>
+  </section>
+
+  <section class="two-col">
+    <div class="panel-card">
+      <h2>أضعف المفاهيم</h2>
+      <div id="weak"><p class="muted">لسه مفيش بيانات كفاية. حل تدريب على أي درس.</p></div>
+    </div>
+    <div class="panel-card">
+      <h2>آخر 14 يوم</h2>
+      <div class="chart-box"><canvas id="days"></canvas></div>
+    </div>
+  </section>
+
+  <section class="panel-card">
+    <h2>مستحق للمراجعة</h2>
+    <div id="due"></div>
+  </section>
+
+  <section class="panel-card">
+    <h2>آخر الاختبارات</h2>
+    <div id="exams"><p class="muted">لسه مفيش اختبارات.</p></div>
+  </section>
+
+  <div class="dash-foot">
+    <a class="btn btn-primary" href="exam.html?mode=adaptive&count=15">ابدأ تدريب تكيفي</a>
+    <a class="btn btn-ghost" href="exam.html?mode=exam&count=20&minutes=20">اختبار سريع 20 سؤال</a>
+    <button class="btn btn-ghost" id="reset">تصفير التقدم</button>
+  </div>
+</main>
+<script src="assets/js/dashboard.js"></script>
+</body>
+</html>

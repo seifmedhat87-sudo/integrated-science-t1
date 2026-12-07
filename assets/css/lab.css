@@ -1,0 +1,48 @@
+/* المعمل الافتراضي: محطات تجريب بمتغيرات + دفتر تجارب. كل القيم من توكنز style.css. */
+
+.lab-page { padding: 20px 0 64px; }
+.lab-hero { padding: 8px 0 4px; }
+.lab-hero h1 { font-size: clamp(22px, 4vw, 32px); margin: 6px 0 10px; }
+.lab-hero .lede { max-width: 62ch; }
+
+.lab-nav { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 4px; }
+.lab-nav a { font-family: var(--f-display); font-size: 13px; text-decoration: none; color: var(--ink-2); border: 1px solid var(--rule); border-radius: 99px; padding: 6px 12px; background: var(--card); }
+.lab-nav a:hover { border-color: var(--acc); color: var(--acc-ink); }
+
+.station { background: var(--card); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 16px; margin-top: 16px; }
+.st-head { display: flex; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
+.st-head h2 { font-size: 18px; margin: 0; flex: 1; min-width: 180px; }
+.st-head .st-link { font-size: 12px; color: var(--acc-ink); text-decoration: none; border: 1px solid var(--rule); border-radius: 99px; padding: 4px 10px; white-space: nowrap; }
+.st-head .st-link:hover { border-color: var(--acc); }
+.st-desc { font-size: 14px; color: var(--ink-2); margin: 8px 0 0; line-height: 1.7; }
+
+.st-body { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 16px; margin-top: 14px; align-items: start; }
+@media (max-width: 700px) { .st-body { grid-template-columns: 1fr; } }
+
+.lab-svg { width: 100%; height: auto; display: block; border-radius: 14px; background: var(--well); }
+.st-ctl { display: grid; gap: 12px; }
+.ctl label { display: flex; justify-content: space-between; font-size: 13px; color: var(--ink-2); margin-bottom: 4px; }
+.ctl label b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.ctl input[type=range] { width: 100%; accent-color: var(--acc); }
+.ctl select { width: 100%; font: inherit; font-size: 14px; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 10px; background: var(--paper); color: var(--ink); }
+
+.readouts { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; margin-top: 12px; }
+.ro { background: var(--well); border-radius: 12px; padding: 9px 10px; }
+.ro span { display: block; font-size: 11px; color: var(--ink-3); margin-bottom: 2px; }
+.ro b { font-size: 15px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.verdict { margin-top: 10px; font-size: 14px; line-height: 1.7; border-radius: 12px; padding: 10px 12px; background: var(--acc-soft); color: var(--acc-ink); }
+.verdict.warn { background: #fdf3e2; color: #7a4a08; }
+.verdict.bad { background: var(--bad-soft); color: var(--bad); }
+html[data-theme="dark"] .verdict.warn { background: #2a2214; color: #e6b25c; }
+
+.st-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.st-actions .btn { font-size: 14px; padding: 7px 14px; }
+
+/* دفتر التجارب */
+.nb-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.nb-table th, .nb-table td { text-align: right; padding: 8px 6px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+.nb-table th { font-size: 12px; color: var(--ink-3); font-weight: 600; }
+.nb-table td.n { color: var(--ink-3); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nb-empty { font-size: 14px; color: var(--ink-3); }
+.nb-foot { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.nb-foot .btn { font-size: 14px; padding: 7px 14px; }

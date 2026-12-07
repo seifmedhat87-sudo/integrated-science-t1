@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المعمل الافتراضي — العلوم المتكاملة | الصف الأول الثانوي</title>
+<meta name="description" content="ست محطات تجريب تفاعلية في العلوم المتكاملة: الأسموزية، ذوبانية الغازات، الضوء مع العمق، الضغط المائي، سرعة الإفلات، والحرارة النوعية، مع دفتر تجارب.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/app2.css">
+<link rel="stylesheet" href="assets/css/lab.css">
+</head>
+<body style="--acc:#0d6775;--acc-ink:#094a54;--acc-soft:#e4f0f2">
+<header class="topbar"><div class="topbar-in">
+  <a class="btn-back" href="index.html">كل الدروس</a>
+  <div class="brand">العلوم المتكاملة <span>· أولى ثانوي · الترم الأول</span></div>
+  <div class="spacer"></div>
+  <a class="btn-back" href="progress.html">لوحة تقدمي</a>
+</div></header>
+
+<main class="wrap lab-page">
+  <section class="lab-hero">
+    <div class="eyebrow">المعمل الافتراضي</div>
+    <h1>جرّب بنفسك</h1>
+    <p class="lede">ست محطات تجريب، كل واحدة فيها متغيرات تقدر تغيّرها وتشوف النتيجة على طول: اتجاه الماء في الأسموزية، ذوبانية الغازات مع الحرارة، شدة الضوء مع العمق، الضغط وكيس العوم، سرعة الإفلات، والحرارة النوعية. كل محطة مربوطة بدرسها في الكتاب، وكل محاولة تقدر تسجلها في دفتر التجارب.</p>
+    <div class="lab-nav" id="lab-nav"></div>
+  </section>
+
+  <div id="lab-stations"></div>
+
+  <section class="station" id="notebook">
+    <div class="st-head"><h2>دفتر التجارب</h2><span class="tag tag-l" id="nb-count">0 تجربة محفوظة</span></div>
+    <p class="st-desc">كل محاولة بتسجلها بتتحفظ في المتصفح مع القياس اللي طلع منها، وتقدر تصدّرها كملف CSV.</p>
+    <div id="lab-notebook" style="margin-top:12px"></div>
+    <div class="nb-foot">
+      <button class="btn btn-ghost" type="button" id="nb-export">صدّر CSV</button>
+      <button class="btn btn-ghost" type="button" id="nb-clear">مسح الدفتر</button>
+      <a class="btn btn-primary" href="exam.html?mode=adaptive&count=15">اختبر نفسك بعد التجارب</a>
+    </div>
+  </section>
+
+  <div class="unit-foot">
+    <a class="btn btn-ghost" href="index.html">كل الدروس</a>
+    <a class="btn btn-ghost" href="unit-1.html">الوحدة الأولى</a>
+    <a class="btn btn-ghost" href="unit-2.html">الوحدة الثانية</a>
+    <a class="btn btn-ghost" href="progress.html">لوحة تقدمي</a>
+  </div>
+</main>
+<script src="assets/js/lab.js"></script>
+<script>
+(function () {
+  var nav = document.getElementById("lab-nav");
+  if (!nav) return;
+  var links = [["st-osmosis", "الأسموزية"], ["st-gas", "ذوبانية الغازات"], ["st-light", "الضوء والعمق"],
+    ["st-pressure", "الضغط المائي"], ["st-escape", "سرعة الإفلات"], ["st-heat", "الحرارة النوعية"], ["notebook", "دفتر التجارب"]];
+  nav.innerHTML = links.map(function (l) { return '<a href="#' + l[0] + '">' + l[1] + '</a>'; }).join("");
+})();
+</script>
+</body>
+</html>
