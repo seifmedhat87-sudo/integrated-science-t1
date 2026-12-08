@@ -478,35 +478,39 @@ svg.in .fx{
 #hero h1{font-size:clamp(2.4rem,5.2vw,4rem);line-height:1.12}
 .quiz .opts.two{grid-template-columns:1fr 1fr;gap:var(--s1) var(--s4)}
 .quiz .q .pg{font-size:var(--fs-1);color:var(--ink-2);white-space:nowrap;margin-inline-start:var(--s2)}
-/* ---------- المشغّل الصوتي (المرحلة الثانية) ---------- */
-.play-all{display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap;margin-block-start:var(--s5)}
-.play-all .btn{margin-block-start:0}
-.play-note{font-size:var(--fs-1);color:var(--ink-2);max-width:32ch;line-height:1.65}
-.bank-line{margin-block-start:0}
-.btn.listen{margin-block-start:0;margin-inline-start:auto;min-height:32px;padding-inline:var(--s2);
-  font-size:var(--fs-1);gap:var(--s1);border-color:var(--rule);color:var(--accent);transition:none}
-.btn.listen:hover,.btn.listen:focus-visible{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.btn.listen .ico{display:inline-flex;width:10px;height:10px;flex:none}
-.kicker .btn.listen{flex:none}
-.is-playing{background:rgba(14,91,94,.055)}
-.is-playing .btn.listen{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.audiobar{position:fixed;inset-inline:0;inset-block-end:0;z-index:60;
-  background:var(--paper);border-block-start:1px solid var(--rule);
-  box-shadow:0 -6px 18px rgba(18,25,26,.07)}
-.audiobar[hidden]{display:none}
-.ab-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2);
-  max-width:var(--measure);margin-inline:auto;padding:var(--s2) var(--s3);box-sizing:border-box}
-.ab-btn{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;
-  background:transparent;border:1px solid var(--rule);border-radius:var(--r);color:var(--ink);cursor:pointer;
-  transition:border-color var(--d1) var(--e1),color var(--d1) var(--e1)}
-.ab-btn:hover,.ab-btn:focus-visible{border-color:var(--accent);color:var(--accent)}
-.ab-text{flex:1 1 8rem;min-width:0;display:flex;flex-direction:column;gap:1px;line-height:1.35}
-.ab-count{font-size:var(--fs-1);color:var(--accent);font-variant-numeric:tabular-nums}
-.ab-title{font-size:var(--fs-1);color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ab-progress{flex:0 0 100%;height:3px;background:var(--rule);border-radius:2px;overflow:hidden}
-.ab-progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s linear}
-body.has-audio{padding-block-end:88px}
-@media print{.audiobar,.listen-row,.play-all{display:none!important}body.has-audio{padding-block-end:0}}
+/* ============================================================
+   التعليق الصوتي — مشغّل واحد لكل قسم، والنص تحته جملة جملة
+   ============================================================ */
+.audioblk{margin-block-start:var(--s6);border-block-start:1px solid var(--rule);
+  padding-block-start:var(--s4);max-width:var(--measure)}
+.abk{margin:0 0 var(--s2);font-size:.72rem;letter-spacing:.06em;color:var(--accent);font-weight:700}
+.abhead{display:flex;align-items:center;gap:var(--s3)}
+.audioblk audio{display:none}
+.abplay{flex:none;width:2.5rem;height:2.5rem;border-radius:50%;border:1px solid var(--accent);
+  background:var(--paper);color:var(--accent);display:grid;place-items:center;cursor:pointer;
+  padding:0;transition:background .2s,color .2s}
+.abplay:hover,.abplay:focus-visible{background:var(--accent);color:var(--paper)}
+.abplay svg{width:15px;height:15px;fill:currentColor;display:block}
+.abplay .ico-pause{display:none}
+.audioblk.playing .ico-play{display:none}
+.audioblk.playing .ico-pause{display:block}
+.abtrack{flex:1 1 auto;height:6px;background:var(--rule);border-radius:3px;position:relative;
+  cursor:pointer;touch-action:none}
+.abtrack:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.abfill{position:absolute;inset-block:0;left:0;width:0;background:var(--accent);border-radius:3px}
+.abtime{flex:none;font-size:.78rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.abtext{margin-block-start:var(--s3);font-size:.94rem;line-height:2;color:rgba(75,85,86,.55)}
+.abtext .s{border-radius:2px;transition:background .3s,color .3s;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+.abtext .s.on{background:var(--surface);color:var(--ink);box-shadow:inset 0 -2px 0 var(--accent)}
+.part.flip .audioblk{margin-inline-start:auto}
+.wrap > .audioblk{grid-column:1/-1}
+.wrap > .col{min-width:0}
+.bank-line{margin-block-start:var(--s4)}
+.bank-line a{display:inline-flex;align-items:center;min-height:40px;padding-inline:var(--s4);
+  border:1px solid var(--accent);border-radius:6px;color:var(--accent);text-decoration:none;font-size:var(--fs-1)}
+.bank-line a:hover,.bank-line a:focus-visible{background:var(--accent);color:var(--paper)}
+@media print{.audioblk{display:none!important}}
 @page{size:A4;margin:14mm}
 @media print{.part{padding-block:var(--s5)}h1,h2,h3{break-after:avoid}.item,.q,.plate,.analogy{break-inside:avoid}}
 
@@ -554,22 +558,28 @@ body.has-audio{padding-block-end:88px}
         <span>عذب متاح <b><bdi class="num" dir="ltr">1%</bdi></b></span>
         <span>متجمد <b><bdi class="num" dir="ltr">2%</bdi></b></span>
       </p>
-      <div class="play-all">
-        <button class="btn primary" type="button" data-play="l01-open">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><path d="M5 2.6v10.8L13.6 8z" fill="currentColor"/></svg></span>
-          <span>شغّل الدرس</span>
-        </button>
-        <span class="play-note">تسع مقاطع صوتية، <bdi class="num" dir="ltr">13:19</bdi> دقيقة، تُحمّل عند الطلب.</span>
-      </div>
-      <p class="bank-line"><a class="btn" href="bank-1-1.html">بنك أسئلة الدرس</a></p>
     </div>
     <aside class="side-note" aria-label="بطاقة الدرس">
       <span class="k">بطاقة الدرس</span>
       <span class="s">ثلاث صفحات في الكتاب (<bdi class="num" dir="ltr">5–7</bdi>)، وثلاثة أشكال، وستة تدريبات، ولا معادلات ولا جداول.</span>
-      <span class="s">الصفحة مقسّمة إلى أقسام، ولكل قسم معرّف ثابت (<span dir="ltr">id</span>) ولكل قسم زر «اسمع» يشغّل شرحه الصوتي.</span>
+      <span class="s">الصفحة مقسّمة إلى أقسام، ولكل قسم معرّف ثابت (<span dir="ltr">id</span>) ولكل قسم مشغّل صوتي تحته نص المقطع، والجملة الجارية تتظلل وحدها أثناء التشغيل.</span>
       <span class="s">نص الكتاب منقول حرفيًا وموسوم <span class="tag">نص الكتاب</span>، وكل ما أضفناه موسوم <span class="tag tag-t">توضيح</span> أو <span class="tag tag-n">غير مذكور</span>.</span>
     </aside>
+  <div class="audioblk" data-audio data-dur="71.52" data-times="0.00,5.52,14.54,29.14,36.95,41.47,44.22,50.75,62.48">
+  <p class="abk">التعليق الصوتي</p>
+  <div class="abhead">
+    <button class="abplay" type="button" data-play aria-pressed="false" aria-label="تشغيل التعليق الصوتي لهذا القسم">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72L19 12z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="abtrack" data-track dir="ltr" role="slider" tabindex="0" aria-label="موضع التشغيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="abfill" data-fill></div></div>
+    <span class="abtime"><bdi dir="ltr" data-time>00:00 / 01:12</bdi></span>
   </div>
+  <p class="abtext"><span class="s">قبل أي رقم، لنتفق على الفكرة التي يقوم عليها هذا الدرس.</span> <span class="s">لو نظرت إلى الأرض من الفضاء، أول ما يميزها عن بقية كواكب النظام الشمسي هو اللون الأزرق، لون الماء.</span> <span class="s">الغلاف المائي هو الماء الموجود على كوكبنا، وهو ليس تفصيلًا جماليًا في الصورة، بل هو السبب في أن الأرض هي الكوكب الوحيد الذي نعرفه فيه حياة.</span> <span class="s">ولهذا خصص الكتاب لهذا الدرس أول صفحة في الوحدة كلها، وسمّى الوحدة باسم النظام البيئي المائي.</span> <span class="s">سنسأل ثلاثة أسئلة: كم يشغل الماء من سطح الأرض؟</span> <span class="s">وأين يوجد هذا الماء بالتحديد؟</span> <span class="s">وكيف يتحرك بين السماء والأرض ثم يعود؟</span> <span class="s">ثلاث صفحات فقط، لكنها المفتاح الذي ستفهم به كل ما يأتي بعدها في الوحدة، لأن بقية الدروس عن الماء ستبني على هذه الصورة الأولى.</span> <span class="s">وطريقة عملنا واحدة: نفهم الفكرة، ثم نقرأ الرقم على الصفحة، ثم نسمّي الخطأ الذي يقع فيه أكثر الطلاب.</span></p>
+  <audio preload="none" src="audio/1-1/l01-open.mp3"></audio>
+</div>
+<p class="bank-line"><a href="bank-1-1.html">بنك أسئلة الدرس</a></p>
+</div>
 </section>
 
 <!-- ============ 01 الغلاف المائي ============ -->
@@ -577,7 +587,7 @@ body.has-audio{padding-block-end:88px}
   <div class="wrap">
     <div class="col">
       <div class="part-head">
-        <p class="kicker"><span class="n">01</span><span>الغلاف المائي</span><button class="btn listen" type="button" data-play="l02-ghilaf"><span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="10" height="10"><path d="M5 2.6v10.8L13.6 8z" fill="currentColor"/></svg></span><span>اسمع</span></button></p>
+        <p class="kicker"><span class="n">01</span><span>الغلاف المائي</span></p>
         <h2>الكوكب الذي غطّى الماء سطحه</h2>
       </div>
 
@@ -624,7 +634,19 @@ body.has-audio{padding-block-end:88px}
         <span class="s">المصدر: الكتاب، ص 5 — أُعيد رسمه هنا خطًا بخط داخل الصفحة، ولا توجد أي صورة من الكتاب.</span>
       </figcaption>
     </figure>
+  <div class="audioblk" data-audio data-dur="90.52" data-times="0.00,2.82,9.11,16.95,20.25,26.39,34.35,37.49,47.47,55.28,70.14,70.74,77.70,85.91">
+  <p class="abk">التعليق الصوتي</p>
+  <div class="abhead">
+    <button class="abplay" type="button" data-play aria-pressed="false" aria-label="تشغيل التعليق الصوتي لهذا القسم">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72L19 12z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="abtrack" data-track dir="ltr" role="slider" tabindex="0" aria-label="موضع التشغيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="abfill" data-fill></div></div>
+    <span class="abtime"><bdi dir="ltr" data-time>00:00 / 01:31</bdi></span>
   </div>
+  <p class="abtext"><span class="s">أول سؤال: كم؟</span> <span class="s">يقول الكتاب إن المياه تغطي حوالي سبعين بالمئة من سطح الكرة الأرضية.</span> <span class="s">لاحظ كلمة «حوالي»، فهي مقصودة، لأن التقدير يتغير قليلًا بحسب طريقة القياس.</span> <span class="s">لكن الأهم أن تعرف معنى هذا الرقم.</span> <span class="s">سبعون بالمئة تعني أن الماء هو الغلاف الظاهر للأرض، لا اليابس.</span> <span class="s">ولهذا سماه الكتاب الغلاف المائي، وجعله أول ما يميز الأرض عن بقية كواكب النظام الشمسي.</span> <span class="s">ولماذا يهمك هذا الرقم؟</span> <span class="s">لأن كل حديث عن الجفاف وعن الماء العذب يبدأ منه: أكثر من ثلثي السطح ماء، ومع ذلك توجد بلاد تعطش.</span> <span class="s">فالمشكلة ليست في كمية الماء الموجودة، بل في نوعه ومكانه، وهذا ما سنجيبه في المقطع التالي.</span> <span class="s">وهنا الخطأ الشائع: كثير من الطلاب يخلط بين نسبة الماء من سطح الأرض ونسبة الماء من حجم الأرض، أو يظن أن سبعين بالمئة معناها أن الماء يشكل سبعين بالمئة من كتلة الكوكب.</span> <span class="s">لا.</span> <span class="s">الرقم يتحدث عن المساحة السطحية فقط، أي عن مساحة السطح التي يغطيها الماء.</span> <span class="s">أما كم ماء في داخل الكوكب، فذاك سؤال آخر لا يجيب عنه الدرس، وليس لنا أن نخترع له رقمًا.</span> <span class="s">فاحفظ الرقم مع وحدته: سبعون بالمئة من مساحة السطح.</span></p>
+  <audio preload="none" src="audio/1-1/l02-ghilaf.mp3"></audio>
+</div></div>
 </section>
 
 <!-- ============ 02 الأرقام ============ -->
@@ -632,7 +654,7 @@ body.has-audio{padding-block-end:88px}
   <div class="wrap" style="grid-template-columns:minmax(0,1fr)">
     <div class="col" style="max-width:44rem">
       <div class="part-head">
-        <p class="kicker"><span class="n">02</span><span>نقرأ الأرقام</span><button class="btn listen" type="button" data-play="l03-arqam"><span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="10" height="10"><path d="M5 2.6v10.8L13.6 8z" fill="currentColor"/></svg></span><span>اسمع</span></button></p>
+        <p class="kicker"><span class="n">02</span><span>نقرأ الأرقام</span></p>
         <h2 class="small">من <bdi class="num" dir="ltr">100%</bdi> إلى نصيب كل نوع من الماء</h2>
       </div>
 
@@ -658,7 +680,19 @@ body.has-audio{padding-block-end:88px}
         <button class="btn" data-next type="button">اكشف الخطوة التالية <span class="count" aria-live="polite"><bdi dir="ltr">0/5</bdi></span></button>
       </div>
     </div>
+  <div class="audioblk" data-audio data-dur="109.32" data-times="0.00,4.41,9.54,17.28,28.44,35.62,39.80,44.30,48.90,55.58,61.35,65.34,75.88,76.65,83.07,96.25">
+  <p class="abk">التعليق الصوتي</p>
+  <div class="abhead">
+    <button class="abplay" type="button" data-play aria-pressed="false" aria-label="تشغيل التعليق الصوتي لهذا القسم">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72L19 12z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="abtrack" data-track dir="ltr" role="slider" tabindex="0" aria-label="موضع التشغيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="abfill" data-fill></div></div>
+    <span class="abtime"><bdi dir="ltr" data-time>00:00 / 01:49</bdi></span>
   </div>
+  <p class="abtext"><span class="s">السؤال الثاني: أين يوجد هذا الماء؟</span> <span class="s">وهنا يفعل الكتاب شيئًا ذكيًا، يقسم المئة كلها.</span> <span class="s">سبعة وتسعين بالمئة من ماء الأرض مالح، في المحيطات والبحار والبحيرات الملحية.</span> <span class="s">وواحد بالمئة تقريبًا فقط عذب متاح، في الأنهار والبحيرات والجداول والخزانات والمياه الجوفية الصالحة للاستهلاك البشري.</span> <span class="s">واثنان بالمئة في صورة متجمدة في القمم الجليدية القطبية والأنهار الجليدية.</span> <span class="s">اجمع معي: سبعة وتسعين وواحد واثنين تساوي مئة.</span> <span class="s">إذن الأنصبة تغطي كل الماء، ولم يبق نصيب رابع.</span> <span class="s">ولنقيس على شيء نعرفه: تخيل مئة لتر من ماء الأرض كلها.</span> <span class="s">سبعة وتسعون لترًا مالح لا تشرب، واثنان متجمدان في القطبين، ولتر واحد فقط عذب متاح.</span> <span class="s">هذا اللتر هو الذي نشرب منه ونسقي به.</span> <span class="s">الآن صار الرقم مخيفًا، أليس كذلك؟</span> <span class="s">وهنا خطأ شائع آخر: أن يظن الطالب أن الماء العذب هو الثلاثة بالمئة المتاحة.</span> <span class="s">لا.</span> <span class="s">ثلاثة بالمئة هي المتجمد والعذب معًا، والمتاح فعلًا واحد بالمئة فقط.</span> <span class="s">والكتاب نفسه يقول «تقريبًا» عند الواحد، فاحتفظ بهذه الكلمة، لأنها تعني أن التوزيع الدقيق قد يتغير قليلًا، وأن الأنصبة تقديرية وليست قياسًا نهائيًا.</span> <span class="s">ولاحظ أيضًا أن الماء المالح غير صالح للاستهلاك البشري ولا للري مباشرة بسبب محتواه العالي من الأملاح، وهذه هي المشكلة العملية التي تبني عليها الوحدة.</span></p>
+  <audio preload="none" src="audio/1-1/l03-arqam.mp3"></audio>
+</div></div>
 </section>
 
 <!-- ============ 03 دورة الماء ============ -->
@@ -666,7 +700,7 @@ body.has-audio{padding-block-end:88px}
   <div class="wrap">
     <div class="col">
       <div class="part-head">
-        <p class="kicker"><span class="n">03</span><span>دورة الماء في الطبيعة</span><button class="btn listen" type="button" data-play="l04-dawra"><span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="10" height="10"><path d="M5 2.6v10.8L13.6 8z" fill="currentColor"/></svg></span><span>اسمع</span></button></p>
+        <p class="kicker"><span class="n">03</span><span>دورة الماء في الطبيعة</span></p>
         <h2 class="small">نظام مغلق «تقريبًا»</h2>
       </div>
 
@@ -768,7 +802,19 @@ body.has-audio{padding-block-end:88px}
         <span class="s">المصدر: الكتاب، ص 5–6 — أُعيد رسمه هنا خطًا بخط. ونص الكتاب ص 6 يشير إلى الشكل بصيغة «(الشكل 1 - 2)» بينما عنوان الشكل «شكل (2-1)»؛ نُقل الاثنان كما هما.</span>
       </figcaption>
     </figure>
+  <div class="audioblk" data-audio data-dur="98.24" data-times="0.00,3.80,19.15,32.88,41.26,52.27,64.49,77.26,86.11">
+  <p class="abk">التعليق الصوتي</p>
+  <div class="abhead">
+    <button class="abplay" type="button" data-play aria-pressed="false" aria-label="تشغيل التعليق الصوتي لهذا القسم">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72L19 12z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="abtrack" data-track dir="ltr" role="slider" tabindex="0" aria-label="موضع التشغيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="abfill" data-fill></div></div>
+    <span class="abtime"><bdi dir="ltr" data-time>00:00 / 01:38</bdi></span>
   </div>
+  <p class="abtext"><span class="s">السؤال الثالث: كيف يتحرك الماء؟</span> <span class="s">الماء على سطح الأرض أو بالقرب منه في تغير مستمر بين الحالات الثلاث: الصلبة والسائلة والغازية، ضمن نطاق درجات الحرارة المعروف على سطح الأرض.</span> <span class="s">ويتحرك من مكان إلى آخر في مسارات كثيرة، وهذه المسارات معًا تكوّن نظامًا مغلقًا تقريبًا، عليه يطلق دورة الماء في الطبيعة، أو الدورة الهيدرولوجية.</span> <span class="s">وكلمة مغلق هنا تعني أن الماء لا يخرج من النظام ولا يدخل إليه بكميات تُذكر، بل يدور.</span> <span class="s">ولهذا وصف الكتاب الدورة بأنها تعبر عن الحركة المستمرة للماء حول الكرة الأرضية.</span> <span class="s">ولاحظ النتيجة التي يذكرها في آخر الفقرة: هذه الدورة نظام قادر على تغيير سطح الأرض فيزيائيًا وكيميائيًا وبيولوجيًا.</span> <span class="s">أي أن الماء ليس ضيفًا على الأرض، بل فاعل يشكلها: يحفر الوادي فيزيائيًا، ويذيب الصخور كيميائيًا، ويحمل الحياة ويغيرها بيولوجيًا.</span> <span class="s">وهنا سؤال يستحق التفكير: إن كان النظام مغلقًا، فلماذا يقول الكتاب «تقريبًا»؟</span> <span class="s">لأن الإغلاق التام لا يوجد في الطبيعة، وحتى لو تسربت كميات صغيرة جدًا، تبقى الدورة هي التفسير.</span></p>
+  <audio preload="none" src="audio/1-1/l04-dawra.mp3"></audio>
+</div></div>
 </section>
 
 <!-- ============ 04 العمليات ============ -->
@@ -776,7 +822,7 @@ body.has-audio{padding-block-end:88px}
   <div class="wrap" style="grid-template-columns:minmax(0,1fr)">
     <div class="col" style="max-width:44rem">
       <div class="part-head">
-        <p class="kicker"><span class="n">04</span><span>عمليات دورة الماء</span><button class="btn listen" type="button" data-play="l05-amaliyyat"><span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="10" height="10"><path d="M5 2.6v10.8L13.6 8z" fill="currentColor"/></svg></span><span>اسمع</span></button></p>
+        <p class="kicker"><span class="n">04</span><span>عمليات دورة الماء</span></p>
         <h2 class="small">أربع عمليات، وماء واحد ينتقل بينها</h2>
       </div>
 
@@ -817,7 +863,19 @@ body.has-audio{padding-block-end:88px}
         </details>
       </div>
     </div>
+  <div class="audioblk" data-audio data-dur="119.88" data-times="0.00,3.25,7.38,13.62,20.99,25.70,38.15,45.08,49.58,54.85,61.64,65.98,76.56,80.26,89.07,92.46,101.88">
+  <p class="abk">التعليق الصوتي</p>
+  <div class="abhead">
+    <button class="abplay" type="button" data-play aria-pressed="false" aria-label="تشغيل التعليق الصوتي لهذا القسم">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72L19 12z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="abtrack" data-track dir="ltr" role="slider" tabindex="0" aria-label="موضع التشغيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="abfill" data-fill></div></div>
+    <span class="abtime"><bdi dir="ltr" data-time>00:00 / 02:00</bdi></span>
   </div>
+  <p class="abtext"><span class="s">ما الذي يحدث داخل الدورة؟</span> <span class="s">أربع عمليات، ثم عمليات بيولوجية.</span> <span class="s">الأولى التبخر: الماء يترك المسطحات المائية ويصير بخارًا.</span> <span class="s">الثانية التكثف: البخار يصعد ويبرد فيتحول إلى قطرات صغيرة تساهم في تكوين السحب.</span> <span class="s">الثالثة الترسيب: سقوط الأمطار أو الثلج وغيرها من الصور.</span> <span class="s">الرابعة التسرب: نزول الماء خلال مسام التربة والصخور الرسوبية لتكوين المياه الجوفية.</span> <span class="s">أما العمليات البيولوجية فهي التنفس والإخراج في النبات والحيوان، والنتح في النبات.</span> <span class="s">دعنا نمشي على مثال واحد من أوله إلى آخره.</span> <span class="s">يوم صيفي، والشمس تضرب سطح البحر، فيتبخر الماء ويصعد بخارًا.</span> <span class="s">يبرد البخار كلما ارتفع، فيتكثف على شكل قطرات دقيقة تكون السحاب.</span> <span class="s">تثقل القطرات فتسقط مطرًا، وهذا هو الترسيب.</span> <span class="s">جزء من المطر ينزل على الجبل فيجري على السطح ويصل إلى النهر، وجزء ينزل فيتسرب بين حبيبات التربة والصخر ويخزن هناك ماءً جوفيًا.</span> <span class="s">ثم يعود البحر ليتبخر من جديد.</span> <span class="s">والآن انتبه إلى العلاقة بينها، لأن هذا هو جوهر الدرس: كل عملية تسلّم الماء للتي بعدها.</span> <span class="s">فإذا تعطلت حلقة واحدة، اختل ما بعدها.</span> <span class="s">ولهذا كان سؤال التدريب عن العملية التي لو توقفت لاضطرب التوازن: الجواب هو التبخر، لأنه بوابة الماء إلى الجو.</span> <span class="s">والخطأ الشائع هنا أن يعد الطالب هذه العمليات أربعًا فقط، وينسى العمليات البيولوجية التي يذكرها الكتاب صراحة في الفقرة نفسها.</span></p>
+  <audio preload="none" src="audio/1-1/l05-amaliyyat.mp3"></audio>
+</div></div>
 </section>
 
 <!-- ============ 05 النتح ============ -->
@@ -825,7 +883,7 @@ body.has-audio{padding-block-end:88px}
   <div class="wrap">
     <div class="col">
       <div class="part-head">
-        <p class="kicker"><span class="n">05</span><span>النتح</span><button class="btn listen" type="button" data-play="l06-naht"><span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="10" height="10"><path d="M5 2.6v10.8L13.6 8z" fill="currentColor"/></svg></span><span>اسمع</span></button></p>
+        <p class="kicker"><span class="n">05</span><span>النتح</span></p>
         <h2 class="small">كيف يتخلص النبات من الماء الزائد؟</h2>
       </div>
 
@@ -914,7 +972,19 @@ body.has-audio{padding-block-end:88px}
         <span class="s">المصدر: الكتاب، ص 6 — أُعيد رسمه هنا خطًا بخط.</span>
       </figcaption>
     </figure>
+  <div class="audioblk" data-audio data-dur="96.00" data-times="0.00,6.50,14.02,22.76,42.97,53.45,60.66,70.52,76.38,77.83,88.33">
+  <p class="abk">التعليق الصوتي</p>
+  <div class="abhead">
+    <button class="abplay" type="button" data-play aria-pressed="false" aria-label="تشغيل التعليق الصوتي لهذا القسم">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72L19 12z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="abtrack" data-track dir="ltr" role="slider" tabindex="0" aria-label="موضع التشغيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="abfill" data-fill></div></div>
+    <span class="abtime"><bdi dir="ltr" data-time>00:00 / 01:36</bdi></span>
   </div>
+  <p class="abtext"><span class="s">دعنا نتوقف عند النتح، لأن الكتاب يفرد له فقرة كاملة.</span> <span class="s">النتح يخلص النبات من الماء الزائد على هيئة بخار ماء من سطحه المعرض للهواء.</span> <span class="s">ومعظمه يتم عن طريق فتحات ميكروسكوبية في أسطح الأوراق والسِيقان الخضراء تسمى الثغور.</span> <span class="s">ولهذا التخلص فائدتان يذكرهما الكتاب: الأولى أنه يعمل على خفض درجة حرارة جسم النبات، والثانية أنه يخلق قوة تسحب الماء والأملاح خلال نسيج الخشب، فيصعد الماء والأملاح من الجذر إلى الأجزاء العليا.</span> <span class="s">تخيل نباتًا واقفًا في الشمس ساعات طويلة: لو لم يكن هناك تبريد بالتبخير، لارتفعت حرارته وضرّ ذلك بأنسجته.</span> <span class="s">ولو لم تكن هناك قوة سحب، لظل الماء والأملاح في الجذر ولم يصعد إلى الأوراق.</span> <span class="s">ولو غطيت نباتًا بكيس شفاف في يوم مشمس لوجدت قطرات ماء على الكيس من الداخل، وهذا ما يخرج من الثغور.</span> <span class="s">وهنا خطأ شائع: أن يظن الطالب أن النتح عملية ضارة أو هدر للماء.</span> <span class="s">لا.</span> <span class="s">هو عملية لازمة، وهي جزء من دورة الماء، ويضيف بخارًا إلى الجو، وهو ما يسأل عنه تدريب كامل في آخر الدرس.</span> <span class="s">وانظر إلى الشكل: ثلاث خطوات مرقمة، من الجذر إلى الساق إلى سطح الورقة.</span></p>
+  <audio preload="none" src="audio/1-1/l06-naht.mp3"></audio>
+</div></div>
 </section>
 
 <!-- ============ 06 الإخراج ============ -->
@@ -922,7 +992,7 @@ body.has-audio{padding-block-end:88px}
   <div class="wrap" style="grid-template-columns:minmax(0,1fr)">
     <div class="col" style="max-width:44rem">
       <div class="part-head">
-        <p class="kicker"><span class="n">06</span><span>الإخراج</span><button class="btn listen" type="button" data-play="l07-ikhraj"><span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="10" height="10"><path d="M5 2.6v10.8L13.6 8z" fill="currentColor"/></svg></span><span>اسمع</span></button></p>
+        <p class="kicker"><span class="n">06</span><span>الإخراج</span></p>
         <h2 class="small">الفضلات الناتجة عن التمثيل الغذائي</h2>
       </div>
 
@@ -938,7 +1008,19 @@ body.has-audio{padding-block-end:88px}
         الذي يبني به الكتاب بقية الدورة. أما الأمونيا واليوريا وحمض البوليك فهي فضلات نيتروجينية يذكرها النص ولا يتابع مصيرها هنا.</p>
       </div>
     </div>
+  <div class="audioblk" data-audio data-dur="65.40" data-times="0.00,3.26,15.64,27.16,38.79,46.58,49.63,55.14,60.38">
+  <p class="abk">التعليق الصوتي</p>
+  <div class="abhead">
+    <button class="abplay" type="button" data-play aria-pressed="false" aria-label="تشغيل التعليق الصوتي لهذا القسم">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72L19 12z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="abtrack" data-track dir="ltr" role="slider" tabindex="0" aria-label="موضع التشغيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="abfill" data-fill></div></div>
+    <span class="abtime"><bdi dir="ltr" data-time>00:00 / 01:05</bdi></span>
   </div>
+  <p class="abtext"><span class="s">وبقيت عملية بيولوجية ثانية: الإخراج.</span> <span class="s">يتخلص الكائن الحي من الفضلات الناتجة عن عمليات التمثيل الغذائي، مثل ثاني أكسيد الكربون وبخار الماء والفضلات النيتروجينية، كالأمونيا واليوريا وحمض البوليك.</span> <span class="s">لاحظ أن الذي يعنينا في دورة الماء من هذه القائمة هو بخار الماء وحده، فهو الذي يعود إلى الجو ويشارك في بناء السحب من جديد.</span> <span class="s">أما الفضلات النيتروجينية فيذكرها الكتاب هنا ولا يتابع مصيرها، وليس مطلوبًا منك أن تخترع لها دورًا في الدورة.</span> <span class="s">وهنا يتكرر الخطأ نفسه: أن تخلط بين كل فضلات الجسم وبين الماء الذي تعيده إلى الجو.</span> <span class="s">فالسؤال عن الماء، لا عن النيتروجين.</span> <span class="s">ولو سئلت: هل الإخراج عملية بيولوجية تساهم في دورة الماء؟</span> <span class="s">فالجواب نعم، بشرط أن تحدد أي جزء منها: بخار الماء.</span> <span class="s">وهذا التحديد هو الفرق بين إجابة كاملة وإجابة ناقصة.</span></p>
+  <audio preload="none" src="audio/1-1/l07-ikhraj.mp3"></audio>
+</div></div>
 </section>
 
 <!-- ============ 07 نشاط بحثي ============ -->
@@ -946,7 +1028,7 @@ body.has-audio{padding-block-end:88px}
   <div class="wrap">
     <div class="col">
       <div class="part-head">
-        <p class="kicker"><span class="n">07</span><span>نشاط بحثي من الكتاب</span><button class="btn listen" type="button" data-play="l08-bahth"><span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="10" height="10"><path d="M5 2.6v10.8L13.6 8z" fill="currentColor"/></svg></span><span>اسمع</span></button></p>
+        <p class="kicker"><span class="n">07</span><span>نشاط بحثي من الكتاب</span></p>
         <h2 class="small">ابحث في المصادر</h2>
       </div>
 
@@ -962,7 +1044,19 @@ body.has-audio{padding-block-end:88px}
         الدرس لا يجيب عن السؤالين؛ هما نشاط بحثي كما في الكتاب ص 6، وتركناهما بلا إجابة حتى لا نضع في فم الكتاب ما لم يقله.
       </p>
     </div>
+  <div class="audioblk" data-audio data-dur="70.44" data-times="0.00,6.24,28.82,38.50,41.10,51.31,59.36">
+  <p class="abk">التعليق الصوتي</p>
+  <div class="abhead">
+    <button class="abplay" type="button" data-play aria-pressed="false" aria-label="تشغيل التعليق الصوتي لهذا القسم">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72L19 12z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="abtrack" data-track dir="ltr" role="slider" tabindex="0" aria-label="موضع التشغيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="abfill" data-fill></div></div>
+    <span class="abtime"><bdi dir="ltr" data-time>00:00 / 01:10</bdi></span>
   </div>
+  <p class="abtext"><span class="s">ثم يترك لك الكتاب نشاطًا بحثيًا، لا إجابة جاهزة له.</span> <span class="s">يطلب منك أن تبحث في المصادر عن الأدوات والقياسات التي يستخدمها علماء الأرصاد الجوية لقياس كميات الأمطار السنوية التي تسقط على منطقة معينة من سطح الأرض، وعن كيفية تنبؤ العلماء بالتغيرات المستقبلية في دورة الماء على الأرض.</span> <span class="s">وهذا النشاط ليس زيادة، بل هو امتداد طبيعي للدرس: عرفنا أن الدورة نظام، فكيف نقيس نظامًا؟</span> <span class="s">وكيف نتنبأ بتغيره؟</span> <span class="s">ولاحظ أن الكتاب لم يذكر اسم أداة واحدة، وهذا مقصود: هو يريد أن تصل إلى الأسماء بنفسك من مصدر موثوق.</span> <span class="s">وهنا يظهر الفرق بين الدرس والمصدر: الدرس يعطيك المفاهيم، والبحث يعطيك الأدوات.</span> <span class="s">فاعتبره واجبًا لا اختيارًا، واكتب فيه بجملك أنت، واذكر المصدر الذي أخذت منه، لأن البحث الذي بلا مصدر لا قيمة له.</span></p>
+  <audio preload="none" src="audio/1-1/l08-bahth.mp3"></audio>
+</div></div>
 </section>
 
 <!-- ============ 08 تدريبات ============ -->
@@ -970,7 +1064,7 @@ body.has-audio{padding-block-end:88px}
   <div class="wrap" style="grid-template-columns:minmax(0,1fr)">
     <div class="col" style="max-width:44rem">
       <div class="part-head">
-        <p class="kicker"><span class="n">08</span><span>تدريبات الكتاب</span><button class="btn listen" type="button" data-play="l09-tadrib"><span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="10" height="10"><path d="M5 2.6v10.8L13.6 8z" fill="currentColor"/></svg></span><span>اسمع</span></button></p>
+        <p class="kicker"><span class="n">08</span><span>تدريبات الكتاب</span></p>
         <h2 class="small">ستة أسئلة من ص 7</h2>
       </div>
       <p style="max-width:var(--measure);color:var(--ink-2);font-size:var(--fs-2)">
@@ -1030,7 +1124,19 @@ body.has-audio{padding-block-end:88px}
         </div>
       </div>
     </div>
+  <div class="audioblk" data-audio data-dur="77.52" data-times="0.00,6.62,17.34,21.38,31.96,38.21,40.62,41.95,45.46,46.61,50.83,58.17,65.60">
+  <p class="abk">التعليق الصوتي</p>
+  <div class="abhead">
+    <button class="abplay" type="button" data-play aria-pressed="false" aria-label="تشغيل التعليق الصوتي لهذا القسم">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72L19 12z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="abtrack" data-track dir="ltr" role="slider" tabindex="0" aria-label="موضع التشغيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="abfill" data-fill></div></div>
+    <span class="abtime"><bdi dir="ltr" data-time>00:00 / 01:18</bdi></span>
   </div>
+  <p class="abtext"><span class="s">وأخيرًا، ستة تدريبات: أربعة اختيار من متعدد وسؤالان مقاليان.</span> <span class="s">الكتاب لا يطبع الإجابات، فهذه حلولنا مبنية على نص الدرس، وستجد الحل الكامل لكل سؤال في ملف بنك الأسئلة.</span> <span class="s">ودعنا نحل واحدًا معًا لنرى الطريقة.</span> <span class="s">السؤال الثاني يقول: نسبة مساحة السطح المغطاة بالمياه في كوكب الأرض، والخيارات: واحد، وثلاثة، وسبعون، وثلاثون.</span> <span class="s">أنت لا تخمن، أنت ترجع إلى النص: «وتغطي المياه حوالي سبعين بالمئة».</span> <span class="s">إذن سبعون.</span> <span class="s">ولماذا ثلاثون؟</span> <span class="s">لأنها نسبة اليابس، وهي الفخ.</span> <span class="s">ولماذا واحد؟</span> <span class="s">لأنها نسبة الماء العذب المتاح، وهي فخ آخر.</span> <span class="s">لاحظ إذن أن كل خيار خاطئ هنا هو رقم صحيح في الدرس، لكنه جواب سؤال آخر.</span> <span class="s">وهكذا تذاكر: ارجع إلى الفقرة، لا إلى الإجابة وحدها.</span> <span class="s">وتذكر الثلاثة التي أكدنا عليها: سبعون بالمئة مساحة سطح، وواحد بالمئة عذب متاح، والدورة نظام مغلق تقريبًا.</span></p>
+  <audio preload="none" src="audio/1-1/l09-tadrib.mp3"></audio>
+</div></div>
 </section>
 
 </main>
@@ -1061,30 +1167,10 @@ body.has-audio{padding-block-end:88px}
     </div>
     <div class="note row">
       <button class="btn" type="button" data-print>طباعة الصفحة</button>
-      <span style="font-size:var(--fs-1)">درس <bdi dir="ltr">1-1</bdi> · الغلاف المائي على كوكب الأرض · صفحة واحدة، والصوت تسعة ملفات محلية تُحمّل عند الضغط على «اسمع».</span>
+      <span style="font-size:var(--fs-1)">درس <bdi dir="ltr">1-1</bdi> · الغلاف المائي على كوكب الأرض · صفحة واحدة، والصوت تسعة ملفات محلية تُحمّل عند الضغط على زر التشغيل.</span>
     </div>
   </div>
 </footer>
-
-
-<div class="audiobar" id="audiobar" hidden>
-  <div class="ab-wrap">
-    <button class="ab-btn" type="button" data-act="toggle" aria-label="إيقاف مؤقت">
-      <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M5 3h2.2v10H5zM8.8 3H11v10H8.8z" fill="currentColor"/></svg>
-    </button>
-    <button class="ab-btn" type="button" data-act="restart" aria-label="من الأول">
-      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8.4 3.2a4.9 4.9 0 1 1-4.7 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M8.6 1.3 5.6 3.2l3 1.9z" fill="currentColor"/></svg>
-    </button>
-    <div class="ab-text">
-      <span class="ab-count" aria-live="polite">المقطع <bdi class="num" dir="ltr">1</bdi> من <bdi class="num" dir="ltr">9</bdi></span>
-      <span class="ab-title">الغلاف المائي على كوكب الأرض</span>
-    </div>
-    <button class="ab-btn" type="button" data-act="close" aria-label="إغلاق المشغّل">
-      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3.6 3.6l8.8 8.8M12.4 3.6l-8.8 8.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-    </button>
-    <div class="ab-progress" aria-hidden="true"><i></i></div>
-  </div>
-</div>
 
 
 <noscript><style>[data-steps] li{display:list-item!important}[data-ans]{display:none}svg .dr{stroke-dashoffset:0}svg .nd,svg .fx{opacity:1;transform:none}</style></noscript>
@@ -1194,78 +1280,105 @@ body.has-audio{padding-block-end:88px}
 </script>
 
 <script>
-(function(){
-  var A=[["l01-open","الغلاف المائي على كوكب الأرض"],
-         ["l02-ghilaf","الكوكب الذي غطّى الماء سطحه"],
-         ["l03-arqam","من 100% إلى نصيب كل نوع من الماء"],
-         ["l04-dawra","نظام مغلق «تقريبًا»"],
-         ["l05-amaliyyat","أربع عمليات، وماء واحد ينتقل بينها"],
-         ["l06-naht","كيف يتخلص النبات من الماء الزائد؟"],
-         ["l07-ikhraj","الفضلات الناتجة عن التمثيل الغذائي"],
-         ["l08-bahth","ابحث في المصادر"],
-         ["l09-tadrib","ستة أسئلة من ص 7"]];
-  var DUR=[71.5,90.5,109.3,98.2,119.9,96,65.4,70.4,77.5];
-  var bar=document.getElementById('audiobar');
-  if(!bar) return;
-  var cnt=bar.querySelector('.ab-count bdi'),
-      ttl=bar.querySelector('.ab-title'),
-      prog=bar.querySelector('.ab-progress i'),
-      tg=bar.querySelector('[data-act="toggle"]'),
-      audio=null, idx=-1;
-  var ICON_PAUSE='<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M5 3h2.2v10H5zM8.8 3H11v10H8.8z" fill="currentColor"/></svg>';
-  var ICON_PLAY='<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M5 2.6v10.8L13.6 8z" fill="currentColor"/></svg>';
-  var secs=[].slice.call(document.querySelectorAll('[data-narr]'));
-
-  function ensure(){
-    if(audio) return audio;
-    audio=new Audio();           /* لا يُنشأ ولا يُطلب أي ملف قبل أول ضغطة */
-    audio.preload='none';
-    audio.addEventListener('ended',function(){ if(idx<A.length-1){ play(idx+1); } else { stop(); } });
-    audio.addEventListener('timeupdate',function(){
-      var d=(audio.duration&&isFinite(audio.duration))?audio.duration:(DUR[idx]||1);
-      prog.style.width=(Math.min(1,(audio.currentTime||0)/d)*100).toFixed(2)+'%';
-    });
-    audio.addEventListener('pause',function(){ if(!audio.ended){ tg.innerHTML=ICON_PLAY; tg.setAttribute('aria-label','تشغيل'); } });
-    audio.addEventListener('play',function(){ tg.innerHTML=ICON_PAUSE; tg.setAttribute('aria-label','إيقاف مؤقت'); });
-    return audio;
+/* التعليق الصوتي: مشغّل لكل قسم، والتظليل مشتقّ من currentTime
+   فلا يفسد عند الإيقاف أو التقديم أو الانتقال بين الأقسام. */
+(function () {
+  'use strict';
+  var apis = [];
+  function fmt(s) {
+    if (!isFinite(s) || s < 0) s = 0;
+    var m = Math.floor(s / 60), x = Math.floor(s % 60);
+    return (m < 10 ? '0' : '') + m + ':' + (x < 10 ? '0' : '') + x;
   }
-  function setActive(i){
-    for(var k=0;k<secs.length;k++){ secs[k].classList.toggle('is-playing', secs[k].getAttribute('data-narr')===A[i][0]); }
-  }
-  function clearActive(){ for(var k=0;k<secs.length;k++) secs[k].classList.remove('is-playing'); }
-  function play(i){
-    if(i<0||i>=A.length) return;
-    var a=ensure(); idx=i;
-    a.src='audio/1-1/'+A[i][0]+'.mp3';
-    bar.hidden=false; document.body.classList.add('has-audio');
-    cnt.textContent=String(i+1); ttl.textContent=A[i][1];
-    prog.style.width='0%'; setActive(i);
-    var p=a.play(); if(p&&p.catch) p.catch(function(){});
-    var s=document.querySelector('[data-narr="'+A[i][0]+'"]');
-    if(s&&s.scrollIntoView){ try{ s.scrollIntoView({block:'nearest',behavior:'smooth'}); }catch(e){ s.scrollIntoView(); } }
-  }
-  function stop(){
-    if(audio){ audio.pause(); audio.removeAttribute('src'); audio.load(); }
-    idx=-1; prog.style.width='0%'; clearActive();
-    bar.hidden=true; document.body.classList.remove('has-audio');
-  }
-  document.addEventListener('click',function(e){
-    var t=e.target, cl=t.closest?t.closest.bind(t):null;
-    var b=cl?cl('[data-play]'):null;
-    if(b){ e.preventDefault();
-      var id=b.getAttribute('data-play'), i=0;
-      for(var k=0;k<A.length;k++) if(A[k][0]===id) i=k;
-      if(audio && idx===i && !audio.paused){ audio.pause(); } else { play(i); }
-      return;
+  function build(box) {
+    var au = box.querySelector('audio');
+    var btn = box.querySelector('[data-play]');
+    var track = box.querySelector('[data-track]');
+    var fill = box.querySelector('[data-fill]');
+    var timeEl = box.querySelector('[data-time]');
+    var spans = Array.prototype.slice.call(box.querySelectorAll('.abtext .s'));
+    var times = (box.getAttribute('data-times') || '').split(',').map(parseFloat);
+    var known = parseFloat(box.getAttribute('data-dur')) || 0;
+    var last = -1;
+    function dur() {
+      var d = au.duration;
+      return (isFinite(d) && d > 0) ? d : known;
     }
-    var act=cl?cl('[data-act]'):null;
-    if(!act) return;
-    var a=act.getAttribute('data-act');
-    if(a==='toggle'){ if(!audio) return; if(audio.paused){ var p1=audio.play(); if(p1&&p1.catch) p1.catch(function(){}); } else { audio.pause(); } }
-    else if(a==='restart'){ if(!audio||idx<0) return; audio.currentTime=0; var p2=audio.play(); if(p2&&p2.catch) p2.catch(function(){}); }
-    else if(a==='close'){ stop(); }
-  });
-  window.__lessonAudio={play:play,stop:stop,current:function(){ return idx; }};
+    function active() {
+      var t = au.currentTime + 0.02, i = 0, k;
+      for (k = 0; k < times.length; k++) { if (t >= times[k]) i = k; else break; }
+      return i;
+    }
+    function paint() {
+      var i = active(), k, d = dur();
+      if (i !== last) {
+        for (k = 0; k < spans.length; k++) spans[k].classList.toggle('on', k === i);
+        last = i;
+      }
+      fill.style.width = (d ? Math.min(100, (au.currentTime / d) * 100) : 0) + '%';
+      timeEl.textContent = fmt(au.currentTime) + ' / ' + fmt(d);
+      track.setAttribute('aria-valuenow', d ? Math.round((au.currentTime / d) * 100) : 0);
+      track.setAttribute('aria-valuetext', fmt(au.currentTime));
+    }
+    function state(p) {
+      box.classList.toggle('playing', p);
+      btn.setAttribute('aria-pressed', p ? 'true' : 'false');
+      btn.setAttribute('aria-label', p ? 'إيقاف مؤقت' : 'تشغيل التعليق الصوتي لهذا القسم');
+    }
+    function setTime(t) {
+      try { au.currentTime = t; } catch (e) {}
+      paint();
+    }
+    var api = { au: au, paint: paint, box: box };
+    btn.addEventListener('click', function () {
+      if (au.paused) {
+        apis.forEach(function (o) { if (o !== api && !o.au.paused) o.au.pause(); });
+        state(true);
+        var pr = au.play();
+        if (pr && pr.catch) pr.catch(function () { state(false); });
+      } else {
+        au.pause();
+        state(false);
+      }
+    });
+    au.addEventListener('play', function () { state(true); });
+    au.addEventListener('pause', function () { state(false); });
+    au.addEventListener('ended', function () { state(false); paint(); });
+    au.addEventListener('timeupdate', paint);
+    au.addEventListener('loadedmetadata', paint);
+    au.addEventListener('durationchange', paint);
+    au.addEventListener('seeked', paint);
+    function seekTo(clientX) {
+      var r = track.getBoundingClientRect();
+      if (!r.width) return;
+      var f = (clientX - r.left) / r.width;
+      f = Math.max(0, Math.min(1, f));
+      setTime(f * dur());
+    }
+    track.addEventListener('pointerdown', function (e) {
+      if (track.setPointerCapture) { try { track.setPointerCapture(e.pointerId); } catch (x) {} }
+      seekTo(e.clientX);
+      var move = function (ev) { seekTo(ev.clientX); };
+      var up = function () {
+        track.removeEventListener('pointermove', move);
+        track.removeEventListener('pointerup', up);
+        track.removeEventListener('pointercancel', up);
+      };
+      track.addEventListener('pointermove', move);
+      track.addEventListener('pointerup', up);
+      track.addEventListener('pointercancel', up);
+    });
+    track.addEventListener('keydown', function (e) {
+      var d = dur(), k = e.key;
+      if (k === 'ArrowRight' || k === 'ArrowUp') { e.preventDefault(); setTime(Math.min(d, au.currentTime + 5)); }
+      else if (k === 'ArrowLeft' || k === 'ArrowDown') { e.preventDefault(); setTime(Math.max(0, au.currentTime - 5)); }
+      else if (k === 'Home') { e.preventDefault(); setTime(0); }
+      else if (k === 'End') { e.preventDefault(); setTime(d); }
+    });
+    paint();
+    apis.push(api);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-audio]'), build);
 })();
 </script>
 
