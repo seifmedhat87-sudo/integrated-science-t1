@@ -506,7 +506,10 @@ table.narr tr:target{background:var(--surface)}
 
 </style>
 
-<style>@media print{@page{size:A4;margin:13mm}h1,h2,h3{break-after:avoid}.item,.comp{break-inside:avoid}}.item .ans{display:block}.item .ans b{margin-inline-end:.35em}.item .q,.item .ans{overflow-wrap:break-word}</style></head>
+<style>@media print{@page{size:A4;margin:13mm}h1,h2,h3{break-after:avoid}.item,.comp{break-inside:avoid}}.item .ans{display:block}.item .ans b{margin-inline-end:.35em}.item .q,.item .ans{overflow-wrap:break-word}</style>
+<link rel="stylesheet" href="bank-quiz.css">
+<noscript><style>.solwrap[hidden]{display:block!important}</style></noscript>
+</head>
 
 <body>
 <div class="wrap doc" style="padding-block:var(--s7)">
@@ -515,188 +518,227 @@ table.narr tr:target{background:var(--surface)}
 <p class="lede">ثمانية أسئلة اختيار من متعدد وسؤال مقالي بثلاثة بنود، منقولة من تدريبات الكتاب في ص 76–77 بترقيمها كما طُبع، وتسعة أسئلة أخرى من عندنا. ولكل سؤال حل خطوة بخطوة يبيّن من أين جاء الجواب، ولماذا سقطت بقية الخيارات، وأين نص الفقرة في الكتاب.</p>
 <div class="src">وسم <span class="tag">من الكتاب</span> معناه سؤال منقول من تدريبات الكتاب، ووسم <span class="tag">مستحدث — مش من الكتاب</span> معناه سؤال من تأليفنا على نمط أسئلة الكتاب. والحلول مبنية على نص ص 68–75 وحده، وما خرج عن النص موسوم «توضيح» أو «غير مذكور» في موضعه.</div>
 <h2>أولًا: أسئلة الكتاب</h2>
-<article class="item" id="ك١">
+<article class="item" id="ك١" data-type="mc" data-answer="ب">
+
 <p class="meta"><span class="id">ك١</span><span class="tag">من الكتاب</span><span class="tag">متوسط</span><span>اختيار من متعدد</span></p>
 <p class="q">على الرغم من ارتفاع نسبة وجود غاز النيتروجين في الهواء الجوي، إلا أن أكاسيده تتواجد فيه بنسبة ضئيلة جدًا، بسبب ...........</p>
-<div class="opts"><span class="row"><span>غاز النيتروجين ينتج من تحلل الحيوان والنبات.</span><span>وجود رابطة ثلاثية قوية بين ذرتي النيتروجين في جزيئه مما يجعله خاملًا بنسبة كبيرة.</span><span>تفاعله مع الأكسجين في درجات الحرارة المنخفضة.</span><span>تفاعله مع الأكسجين أثناء حدوث ظواهر طبيعية مثل الأمطار.</span></span></div>
-<p class="ans"><b>الإجابة:</b> ب) وجود رابطة ثلاثية قوية بين ذرتي النيتروجين في جزيئه مما يجعله خاملًا بنسبة كبيرة</p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">غاز النيتروجين ينتج من تحلل الحيوان والنبات.</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">وجود رابطة ثلاثية قوية بين ذرتي النيتروجين في جزيئه مما يجعله خاملًا بنسبة كبيرة.</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">تفاعله مع الأكسجين في درجات الحرارة المنخفضة.</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">تفاعله مع الأكسجين أثناء حدوث ظواهر طبيعية مثل الأمطار.</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> ب) وجود رابطة ثلاثية قوية بين ذرتي النيتروجين في جزيئه مما يجعله خاملًا بنسبة كبيرة</p>
 <ol class="sol"><li>السؤال يسأل عن سبب ضآلة نسبة الأكاسيد، لا عن مصدر النيتروجين. الخيار (أ) صحيح في نفسه لكنه يفسر المصدر لا الخمول، وهو مذكور في ص 69.</li><li>الفقرة تقول إن النيتروجين «غاز خامل إلى حد كبير لايتفاعل بسهولة مع الغازات والعناصر الأُخرى، ويحتاج تفاعله لظروف خاصة مثل البرق، أو درجات الحرارة المرتفعة».</li><li>فالخمول هو التفسير المباشر، وهو ما يقوله الخيار (ب).</li><li>استبعاد (ج): التفاعل عند درجات منخفضة عكس ما تقوله الفقرة، فالتفاعل يحتاج حرارة مرتفعة أو برقًا.</li><li>استبعاد (د): الأمطار ليست من الظروف التي ذكرها الكتاب لتفاعل النيتروجين.</li></ol>
 <p class="ref"><span>المرجع:</span> سؤال الكتاب رقم ١، ص 76. ونص الفقرة في ص 69.</p>
 
+</div>
 </article>
 
-<article class="item" id="ك٢">
+<article class="item" id="ك٢" data-type="mc" data-answer="ج">
+
 <p class="meta"><span class="id">ك٢</span><span class="tag">من الكتاب</span><span class="tag">سهل</span><span>اختيار من متعدد</span></p>
 <p class="q">أكثر الغازات وجودًا في الغلاف الجوي للأرض ...........</p>
-<div class="opts"><span class="row"><span>الأكسجين</span><span>الأرجون</span><span>النيتروجين</span><span>ثاني أكسيد الكربون</span></span></div>
-<p class="ans"><b>الإجابة:</b> ج) النيتروجين</p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الأكسجين</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الأرجون</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">النيتروجين</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">ثاني أكسيد الكربون</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> ج) النيتروجين</p>
 <ol class="sol"><li>الفقرة تنص أن النيتروجين «يمثل غاز النيتروجين حوالي <bdi class="num" dir="ltr">‎78%‎</bdi> من حجم الغلاف الجوي للأرض» (ص 69).</li><li>والأكسجين «ثاني أكثر الغازات توفرًا» بنحو <bdi class="num" dir="ltr">‎21%‎</bdi>، فهو الثاني لا الأول.</li><li>والأرجون <bdi class="num" dir="ltr">‎0.93%‎</bdi> وثاني أكسيد الكربون <bdi class="num" dir="ltr">‎0.04%‎</bdi>، فكلاهما أقل بكثير.</li><li>ترتيب الحجم: نيتروجين ثم أكسجين ثم أرجون ثم ثاني أكسيد كربون.</li></ol>
 <p class="ref"><span>المرجع:</span> سؤال الكتاب رقم ٢، ص 76. ونص الفقرة في ص 69.</p>
 
+</div>
 </article>
 
-<article class="item" id="ك٣">
+<article class="item" id="ك٣" data-type="mc" data-answer="ج">
+
 <p class="meta"><span class="id">ك٣</span><span class="tag">من الكتاب</span><span class="tag">سهل</span><span>اختيار من متعدد</span></p>
 <p class="q">يمثل غاز الأكسجين حوالي ........... من حجم الهواء الجوي.</p>
-<div class="opts"><span class="row"><span>{{0.04%}}</span><span>{{0.93%}}</span><span>{{21%}}</span><span>{{78%}}</span></span></div>
-<p class="ans"><b>الإجابة:</b> ج) <bdi class="num" dir="ltr">‎21%‎</bdi></p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{0.04%}}</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{0.93%}}</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{21%}}</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{78%}}</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> ج) <bdi class="num" dir="ltr">‎21%‎</bdi></p>
 <ol class="sol"><li>الفقرة: «ثاني أكثر الغازات توفرًا في الغلاف الجوي للأرض حيث يمثل حوالي <bdi class="num" dir="ltr">‎21%‎</bdi> من حجم الغلاف الجوي» (ص 69).</li><li>الخيار <bdi class="num" dir="ltr">‎78%‎</bdi> هو النيتروجين، و<bdi class="num" dir="ltr">‎0.93%‎</bdi> هو الأرجون، و<bdi class="num" dir="ltr">‎0.04%‎</bdi> هو ثاني أكسيد الكربون.</li><li>طريقة الحفظ: الأكسجين خُمس الهواء تقريبًا.</li></ol>
 <p class="ref"><span>المرجع:</span> سؤال الكتاب رقم ٣، ص 76.</p>
 
+</div>
 </article>
 
-<article class="item" id="ك٤">
+<article class="item" id="ك٤" data-type="mc" data-answer="ب">
+
 <p class="meta"><span class="id">ك٤</span><span class="tag">من الكتاب</span><span class="tag">متوسط</span><span>اختيار من متعدد</span></p>
 <p class="q">تقوم طبقة ........... بامتصاص الأشعة فوق البنفسجية قصيرة الطول الموجي.</p>
-<div class="opts"><span class="row"><span>الأرجون</span><span>الأوزون</span><span>النيتروجين</span><span>الأكسجين</span></span></div>
-<p class="ans"><b>الإجابة:</b> ب) الأوزون</p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الأرجون</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الأوزون</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">النيتروجين</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الأكسجين</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> ب) الأوزون</p>
 <ol class="sol"><li>الفقرة: «تمتص جزيئات الأوزون (<bdi class="num" dir="ltr">‎O<sub>3</sub>‎</bdi>) معظم الأشعة فوق البنفسجية (<bdi class="num" dir="ltr">‎UV‎</bdi>) الضارة القادمة من الشمس» (ص 72).</li><li>الطبقة هي «طبقة الأوزون»، وهي داخل الستراتوسفير بين <bdi class="num" dir="ltr">‎20‎</bdi> و<bdi class="num" dir="ltr">‎40 km‎</bdi> تقريبًا.</li><li>الخيارات الثلاثة الأخرى غازات مذكورة في الدرس، لكن الكتاب ينسب الامتصاص إلى الأوزون.</li><li>لاحظ أن السؤال يقول «طبقة» لا «غاز»، والإجابة نفسها لأن الطبقة سُميت باسم الغاز.</li></ol>
 <p class="ref"><span>المرجع:</span> سؤال الكتاب رقم ٤، ص 76.</p>
 
+</div>
 </article>
 
-<article class="item" id="ك٥">
+<article class="item" id="ك٥" data-type="mc" data-answer="ج">
+
 <p class="meta"><span class="id">ك٥</span><span class="tag">من الكتاب</span><span class="tag">متوسط</span><span>اختيار من متعدد</span></p>
 <p class="q">تمتد طبقة الأوزون في الغلاف الجوي من ارتفاع ........... تقريبًا من سطح الأرض.</p>
-<div class="opts"><span class="row"><span>{{10 km – 20 km}}</span><span>{{10 km – 50 km}}</span><span>{{20 km – 40 km}}</span><span>{{20 km – 50 km}}</span></span></div>
-<p class="ans"><b>الإجابة:</b> ج) <bdi class="num" dir="ltr">‎20 km – 40 km‎</bdi></p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{10 km – 20 km}}</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{10 km – 50 km}}</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{20 km – 40 km}}</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{20 km – 50 km}}</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> ج) <bdi class="num" dir="ltr">‎20 km – 40 km‎</bdi></p>
 <ol class="sol"><li>الفقرة تقول: «لا تتغير درجة الحرارة خلال طبقة الستراتوسفير حتى ارتفاع <bdi class="num" dir="ltr">‎20 km‎</bdi>، حيث تبدأ طبقة الأوزون. ترتفع درجة الحرارة كلما ارتفعنا خلال طبقة الأوزون التي تمتد إلى ارتفاع <bdi class="num" dir="ltr">‎40 km‎</bdi> تقريبًا» (ص 71).</li><li>فالبداية <bdi class="num" dir="ltr">‎20 km‎</bdi> والنهاية <bdi class="num" dir="ltr">‎40 km‎</bdi>، وهذا هو الخيار (ج).</li><li>الخيار <bdi class="num" dir="ltr">‎10 km – 50 km‎</bdi> هو مدى الستراتوسفير كله، لا مدى طبقة الأوزون داخلها.</li><li>والخياران الآخران يأخذان طرفًا من مدى الستراتوسفير مع طرف من مدى الأوزون، وليسا في النص.</li><li>تحفظ: في الرسم (شكل <bdi class="num" dir="ltr">‎3-2‎</bdi>) رسمنا الأوزون بين <bdi class="num" dir="ltr">‎20‎</bdi> و<bdi class="num" dir="ltr">‎40 km‎</bdi> كما في هذه الفقرة.</li></ol>
 <p class="ref"><span>المرجع:</span> سؤال الكتاب رقم ٥، ص 76. ونص الفقرة في ص 71.</p>
 
+</div>
 </article>
 
-<article class="item" id="ك٦">
+<article class="item" id="ك٦" data-type="mc" data-answer="ج">
+
 <p class="meta"><span class="id">ك٦</span><span class="tag">من الكتاب</span><span class="tag">متقدم</span><span>اختيار من متعدد</span></p>
 <p class="q">يبلغ سمك طبقة الثرموسفير ........... تقريبًا.</p>
-<div class="opts"><span class="row"><span>{{30 km}}</span><span>{{40 km}}</span><span>{{620 km}}</span><span>{{700 km}}</span></span></div>
-<p class="ans"><b>الإجابة:</b> ج) <bdi class="num" dir="ltr">‎620 km‎</bdi></p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{30 km}}</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{40 km}}</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{620 km}}</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{700 km}}</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> ج) <bdi class="num" dir="ltr">‎620 km‎</bdi></p>
 <ol class="sol"><li>الكتاب: «تمتد طبقة الثرموسفير من <bdi class="num" dir="ltr">‎80 km‎</bdi> فوق سطح الأرض حتى ارتفاع يصل إلى <bdi class="num" dir="ltr">‎700 km‎</bdi>» (ص 72).</li><li>السمك = نهاية الطبقة − بدايتها = <bdi class="num" dir="ltr">‎700 − 80 = 620 km‎</bdi>.</li><li>الخيار <bdi class="num" dir="ltr">‎700 km‎</bdi> هو ارتفاع نهاية الطبقة عن سطح الأرض، لا سمكها.</li><li>والخيار <bdi class="num" dir="ltr">‎30 km‎</bdi> هو سمك الميزوسفير (<bdi class="num" dir="ltr">‎80 − 50‎</bdi>) و<bdi class="num" dir="ltr">‎40 km‎</bdi> هو سمك الستراتوسفير (<bdi class="num" dir="ltr">‎50 − 10‎</bdi>) — وكلاهما محسوب لا منصوص.</li><li>الدرس لا يعطي السمك جاهزًا، فيُحسب من بداية الطبقة ونهايتها.</li></ol>
 <p class="ref"><span>المرجع:</span> سؤال الكتاب رقم ٦، ص 76. ونص الفقرة في ص 72.</p>
 
+</div>
 </article>
 
-<article class="item" id="ك٧">
+<article class="item" id="ك٧" data-type="mc" data-answer="د">
+
 <p class="meta"><span class="id">ك٧</span><span class="tag">من الكتاب</span><span class="tag">متقدم</span><span>اختيار من متعدد</span></p>
 <p class="q">إذا علمت أن درجة حرارة الهواء عند موضع ما على سطح الأرض تساوي <bdi class="num" dir="ltr">‎5 °C‎</bdi> . فما درجة حرارته عند قمة جبل ارتفاعه <bdi class="num" dir="ltr">‎2 km‎</bdi> عن هذا الموضع؟</p>
-<div class="opts"><span class="row"><span>{{0 °C}}</span><span>{{1.5 °C}}</span><span>{{−1.5 °C}}</span><span>{{−8 °C}}</span></span></div>
-<p class="ans"><b>الإجابة:</b> د) <bdi class="num" dir="ltr">‎−8 °C‎</bdi></p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{0 °C}}</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{1.5 °C}}</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{−1.5 °C}}</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">{{−8 °C}}</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> د) <bdi class="num" dir="ltr">‎−8 °C‎</bdi></p>
 <ol class="sol"><li>المعطى: الحرارة عند السطح <bdi class="num" dir="ltr">‎5 °C‎</bdi>، والارتفاع <bdi class="num" dir="ltr">‎2 km‎</bdi>، ومعدل الانخفاض <bdi class="num" dir="ltr">‎6.5 °C‎</bdi> لكل <bdi class="num" dir="ltr">‎1 km‎</bdi> (ص 70).</li><li>الانخفاض الكلي = <bdi class="num" dir="ltr">‎6.5 × 2 = 13 °C‎</bdi>.</li><li>الحرارة عند القمة = <bdi class="num" dir="ltr">‎5 − 13 = −8 °C‎</bdi>.</li><li>استبعاد <bdi class="num" dir="ltr">‎0 °C‎</bdi> و<bdi class="num" dir="ltr">‎1.5 °C‎</bdi>: كلاهما أعلى من المعطى، والحرارة تنخفض مع الارتفاع.</li><li>استبعاد <bdi class="num" dir="ltr">‎−1.5 °C‎</bdi>: ناتج طرح <bdi class="num" dir="ltr">‎6.5‎</bdi> مرة واحدة فقط، وكأن الارتفاع <bdi class="num" dir="ltr">‎1 km‎</bdi>.</li></ol>
 <p class="ref"><span>المرجع:</span> سؤال الكتاب رقم ٧، ص 76. ونص القاعدة في ص 70.</p>
 
+</div>
 </article>
 
-<article class="item" id="ك٨">
+<article class="item" id="ك٨" data-type="mc" data-answer="أ">
+
 <p class="meta"><span class="id">ك٨</span><span class="tag">من الكتاب</span><span class="tag">سهل</span><span>اختيار من متعدد</span></p>
 <p class="q">تُعد طبقة ........... أكثر طبقات الغلاف الجوي انخفاضًا في درجة الحرارة حيث تصل إلى <bdi class="num" dir="ltr">‎-93 °C‎</bdi></p>
-<div class="opts"><span class="row"><span>الميزوسفير</span><span>الأكسوسفير</span><span>الستراتوسفير</span><span>التروبوسفير</span></span></div>
-<p class="ans"><b>الإجابة:</b> أ) الميزوسفير</p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الميزوسفير</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الأكسوسفير</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الستراتوسفير</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">التروبوسفير</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> أ) الميزوسفير</p>
 <ol class="sol"><li>الفقرة: «تمتد طبقة الميزوسفير من ارتفاع <bdi class="num" dir="ltr">‎50 km‎</bdi> إلى <bdi class="num" dir="ltr">‎80 km‎</bdi> فوق سطح الأرض، وتُعد أكثر طبقات الغلاف الجوي انخفاضًا في درجة الحرارة حيث تصل إلى ( <bdi class="num" dir="ltr">‎−93 °C‎</bdi> )» (ص 72).</li><li>التروبوسفير تصل إلى <bdi class="num" dir="ltr">‎−56.5 °C‎</bdi> عند التروبوبوز (شكل <bdi class="num" dir="ltr">‎5-2‎</bdi>)، وهي أقل برودة من الميزوسفير.</li><li>الثرموسفير تصل إلى أكثر من <bdi class="num" dir="ltr">‎2000 °C‎</bdi>، والأكسوسفير لا تعطي الفقرة رقمًا لها.</li><li>فالرقم <bdi class="num" dir="ltr">‎−93 °C‎</bdi> يحدد الميزوسفير وحده.</li></ol>
 <p class="ref"><span>المرجع:</span> سؤال الكتاب رقم ٨، ص 77. ونص الفقرة في ص 72.</p>
 
+</div>
 </article>
 
 <hr class="rule">
 <h2>ثانيًا: سؤال الكتاب المقالي</h2>
-<article class="item" id="ك٩">
+<article class="item" id="ك٩" data-type="open">
+
 <p class="meta"><span class="id">ك٩</span><span class="tag">من الكتاب</span><span class="tag">متوسط</span><span>سؤال مقالي</span></p>
 <p class="q">س٢: علل لما يأتي: (١) نسبة أكاسيد غاز النيتروجين ضئيلة جدًا بالهواء. (٢) أهمية غاز ثاني أكسيد الكربون للنبات. (٣) تنخفض درجة حرارة الهواء مع الارتفاع في طبقة التروبوسفير.</p>
 
-<p class="ans"><b>الإجابة:</b> (١) لأن النيتروجين غاز خامل إلى حد كبير ويحتاج تفاعله لظروف خاصة مثل البرق أو الحرارة المرتفعة. (٢) لأن النباتات تمتصه في البناء الضوئي وتطلق الأكسجين. (٣) لأن الضغط الجوي يتناقص مع الارتفاع فيتمدد الهواء ويحتاج طاقة يستمدها من الطاقة الحركية لجزيئاته.</p>
+<p class="reveal-row"><button type="button" class="btn btn-reveal">أظهر الحل</button></p>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> (١) لأن النيتروجين غاز خامل إلى حد كبير ويحتاج تفاعله لظروف خاصة مثل البرق أو الحرارة المرتفعة. (٢) لأن النباتات تمتصه في البناء الضوئي وتطلق الأكسجين. (٣) لأن الضغط الجوي يتناقص مع الارتفاع فيتمدد الهواء ويحتاج طاقة يستمدها من الطاقة الحركية لجزيئاته.</p>
 <ol class="sol"><li><b>البند (١):</b> «وهو غاز خامل إلى حد كبير لايتفاعل بسهولة... ويحتاج تفاعله لظروف خاصة مثل البرق، أو درجات الحرارة المرتفعة، لذلك نسبة أكاسيده ضئيلة في الهواء الجوي» (ص 69).</li><li><b>البند (٢):</b> «وفي عملية البناء الضوئي تمتص النباتات ثاني أكسيد الكربون من الهواء الجوي وتطلق الأكسجين» (ص 68). وفي ص 69: يمثل <bdi class="num" dir="ltr">‎0.04%‎</bdi> وهو من الغازات الدفيئة.</li><li><b>البند (٣):</b> «ويرجع هذا الانخفاض في درجة الحرارة إلى تناقص الضغط الجوي مع زيادة الارتفاع عن سطح الأرض، مما يؤدي إلى تمدد الهواء مما يحتاج إلى طاقة يستمدها من بعض الطاقة الحركية لجزيئاته» (ص 70).</li><li><b>طريقة الإجابة:</b> «علل» تحتاج سببًا واحدًا صحيحًا لكل بند، والأفضل أن يكون سببًا من نص الكتاب لا من خارجه.</li><li><b>تحفظ:</b> السؤال في الكتاب مرقّم «س٢» رغم أنه السؤال المقالي الأول والوحيد بعد ثمانية أسئلة اختيار. نقلنا ترقيمه كما طُبع.</li></ol>
 <p class="ref"><span>المرجع:</span> أسئلة مقالية، س٢، ص 77 (ثلاثة بنود).</p>
 <p class="note" style="font-size:var(--fs-1)">ترقيم الكتاب: «س٢» بدل «س١». أبقيناه كما هو ولم نصححه.</p>
+</div>
 </article>
 
 <hr class="rule">
 <h2>ثالثًا: أسئلة مستحدثة على الكتاب</h2>
-<article class="item" id="م١">
+<article class="item" id="م١" data-type="mc" data-answer="ب">
+
 <p class="meta"><span class="id">م١</span><span class="tag">مستحدث — مش من الكتاب</span><span class="tag">سهل</span><span>اختيار من متعدد</span></p>
 <p class="q">أي العبارات يصف الغلاف الجوي وصفًا صحيحًا؟</p>
-<div class="opts"><span class="row"><span>غلاف صلب يحيط بالأرض ويحميها من الشهب.</span><span>طبقة من الغازات تحيط بكوكب الأرض وتتكون أساسًا من عدة غازات أهمها النيتروجين والأكسجين وثاني أكسيد الكربون.</span><span>طبقة من بخار الماء وحده تحيط بالأرض.</span><span>فراغ تام بين سطح الأرض والفضاء الخارجي.</span></span></div>
-<p class="ans"><b>الإجابة:</b> ب) طبقة من الغازات تحيط بكوكب الأرض وتتكون أساسًا من عدة غازات أهمها النيتروجين والأكسجين وثاني أكسيد الكربون</p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">غلاف صلب يحيط بالأرض ويحميها من الشهب.</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">طبقة من الغازات تحيط بكوكب الأرض وتتكون أساسًا من عدة غازات أهمها النيتروجين والأكسجين وثاني أكسيد الكربون.</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">طبقة من بخار الماء وحده تحيط بالأرض.</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">فراغ تام بين سطح الأرض والفضاء الخارجي.</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> ب) طبقة من الغازات تحيط بكوكب الأرض وتتكون أساسًا من عدة غازات أهمها النيتروجين والأكسجين وثاني أكسيد الكربون</p>
 <ol class="sol"><li>التعريف في ص 68: «الغلاف الجوي طبقة من الغازات يحيط بكوكب الأرض، ويتكون بشكل أساسي من عدة غازات، أهمها النيتروجين، والأكسجين، وثاني أكسيد الكربون».</li><li>استبعاد (أ): الغلاف غازي لا صلب.</li><li>استبعاد (ج): بخار الماء أحد الغازات الأخرى، وليس الغلاف كله.</li><li>استبعاد (د): الغلاف ليس فراغًا، والفراغ صفة تقترب منها الأكسوسفير وحدها (ص 73).</li></ol>
 <p class="ref"><span>المرجع:</span> ص 68، تعريف الغلاف الجوي.</p>
 
+</div>
 </article>
 
-<article class="item" id="م٢">
+<article class="item" id="م٢" data-type="mc" data-answer="ب">
+
 <p class="meta"><span class="id">م٢</span><span class="tag">مستحدث — مش من الكتاب</span><span class="tag">متوسط</span><span>اختيار من متعدد</span></p>
 <p class="q">أي العبارات يعبّر عن معنى «ديناميكية الغلاف الجوي» كما يقررها الدرس؟</p>
-<div class="opts"><span class="row"><span>أن نسب الغازات ثابتة ولا تتغير إلا بالصناعة.</span><span>أن نسب مكوناته تتغير باستمرار بعمليات طبيعية، وللكائنات الحية دور محوري فيها.</span><span>أن الغلاف الجوي يتحرك حول الأرض فقط بسبب دورانها.</span><span>أن كل غاز في الغلاف الجوي يتكون مرة واحدة ثم يبقى.</span></span></div>
-<p class="ans"><b>الإجابة:</b> ب) أن نسب مكوناته تتغير باستمرار بعمليات طبيعية، وللكائنات الحية دور محوري فيها</p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">أن نسب الغازات ثابتة ولا تتغير إلا بالصناعة.</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">أن نسب مكوناته تتغير باستمرار بعمليات طبيعية، وللكائنات الحية دور محوري فيها.</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">أن الغلاف الجوي يتحرك حول الأرض فقط بسبب دورانها.</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">أن كل غاز في الغلاف الجوي يتكون مرة واحدة ثم يبقى.</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> ب) أن نسب مكوناته تتغير باستمرار بعمليات طبيعية، وللكائنات الحية دور محوري فيها</p>
 <ol class="sol"><li>الفقرة: «نسب مكونات الغلاف الجوي ليست ثابتة، بل تتغير باستمرار من خلال عمليات طبيعية متنوعة. وتلعب الكائنات الحية دورًا محوريًا في هذا التغير» (ص 68).</li><li>والأمثلة في الفقرة: التنفس والبناء الضوئي والثورات البركانية.</li><li>استبعاد (أ) و(د): كلاهما ينفي التغير، والفقرة تثبته.</li><li>استبعاد (ج): دوران الأرض ليس تفسير الديناميكية في النص.</li></ol>
 <p class="ref"><span>المرجع:</span> ص 68، ديناميكية الغلاف الجوي.</p>
 
+</div>
 </article>
 
-<article class="item" id="م٣">
+<article class="item" id="م٣" data-type="mc" data-answer="د">
+
 <p class="meta"><span class="id">م٣</span><span class="tag">مستحدث — مش من الكتاب</span><span class="tag">متوسط</span><span>اختيار من متعدد</span></p>
 <p class="q">أي مما يأتي ليس من الأدوار التي ذكرها الدرس للغلاف الجوي؟</p>
-<div class="opts"><span class="row"><span>الحماية من الإشعاعات الشمسية الضارة والأجسام القادمة من الفضاء.</span><span>المساعدة في الحفاظ على درجة حرارة سطح الكوكب معتدلة.</span><span>المشاركة في دورة الماء في الطبيعة.</span><span>تزويد الكوكب بالأكسجين من داخله.</span></span></div>
-<p class="ans"><b>الإجابة:</b> د) تزويد الكوكب بالأكسجين من داخله</p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الحماية من الإشعاعات الشمسية الضارة والأجسام القادمة من الفضاء.</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">المساعدة في الحفاظ على درجة حرارة سطح الكوكب معتدلة.</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">المشاركة في دورة الماء في الطبيعة.</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">تزويد الكوكب بالأكسجين من داخله.</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> د) تزويد الكوكب بالأكسجين من داخله</p>
 <ol class="sol"><li>الفقرة في ص 69 تذكر ثلاثة أدوار: غطاء عازل يحمي من الإشعاعات والأجسام الفضائية، والاحتفاظ بجزء من الإشعاع الشمسي لحرارة معتدلة، ودورة الماء بالتبخر والتكثف والهطول.</li><li>الخيارات (أ) و(ب) و(ج) هي الثلاثة بنصها.</li><li>أما الأكسجين فينتج بالبناء الضوئي من كائنات حية (ص 69)، ولا يذكره الدرس كدور للغلاف نفسه.</li><li>ملاحظة: السؤال بصيغة النفي، فالمطلوب ما ليس في النص.</li></ol>
 <p class="ref"><span>المرجع:</span> ص 69، أهمية الغلاف الجوي.</p>
 
+</div>
 </article>
 
-<article class="item" id="م٤">
+<article class="item" id="م٤" data-type="mc" data-answer="ب">
+
 <p class="meta"><span class="id">م٤</span><span class="tag">مستحدث — مش من الكتاب</span><span class="tag">متقدم</span><span>اختيار من متعدد</span></p>
 <p class="q">غازان في الغلاف الجوي: الأول كتلته الجزيئية صغيرة والثاني كبيرة، ودرجة حرارتهما واحدة. أي العبارات صحيحة عن سرعتهما الفعالة <bdi class="num" dir="ltr">‎V<sub>rms</sub>‎</bdi>؟</p>
-<div class="opts"><span class="row"><span>سرعة الأول أقل من سرعة الثاني.</span><span>سرعة الأول أكبر من سرعة الثاني.</span><span>السرعتان متساويتان لأن الحرارة واحدة.</span><span>لا يمكن الحكم دون معرفة سرعة الإفلات.</span></span></div>
-<p class="ans"><b>الإجابة:</b> ب) سرعة الأول أكبر من سرعة الثاني</p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">سرعة الأول أقل من سرعة الثاني.</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">سرعة الأول أكبر من سرعة الثاني.</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">السرعتان متساويتان لأن الحرارة واحدة.</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">لا يمكن الحكم دون معرفة سرعة الإفلات.</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> ب) سرعة الأول أكبر من سرعة الثاني</p>
 <ol class="sol"><li>الفقرة: «تكون هذه السرعة الفعالة لجزيئات الغاز <bdi class="num" dir="ltr">‎V<sub>rms</sub>‎</bdi> أكبر كلما كانت كتلة جزيء الغاز أقل، وأيضًا كلما ارتفعت درجة حرارة الغاز» (ص 74).</li><li>الكتلة أقل ← السرعة الفعالة أكبر، ودرجة الحرارة ثابتة فلا أثر لها هنا.</li><li>استبعاد (ج): التساوي في الحرارة لا يعني التساوي في السرعة، لأن الكتلة عامل ثانٍ.</li><li>استبعاد (د): سرعة الإفلات تحدد هل يبقى الغاز أم يفلت، لا قيمة <bdi class="num" dir="ltr">‎V<sub>rms</sub>‎</bdi> نفسها.</li><li>ولهذا يفلت الهيدروجين والهيليوم (كتلة صغيرة) أسهل من النيتروجين والأكسجين.</li></ol>
 <p class="ref"><span>المرجع:</span> ص 74، سرعة الإفلات.</p>
 
+</div>
 </article>
 
-<article class="item" id="م٥">
+<article class="item" id="م٥" data-type="mc" data-answer="أ">
+
 <p class="meta"><span class="id">م٥</span><span class="tag">مستحدث — مش من الكتاب</span><span class="tag">سهل</span><span>اختيار من متعدد</span></p>
 <p class="q">كوكب الأرض يحتفظ بغلافه الجوي لأن ...........</p>
-<div class="opts"><span class="row"><span>سرعة الإفلات من الأرض أكبر من السرعة الفعالة لجزيئات الغازات الموجودة في غلافها.</span><span>سرعة الإفلات من الأرض أقل من السرعة الفعالة لجزيئات الغازات.</span><span>الأرض لا تمتلك سرعة إفلات.</span><span>جزيئات الغازات على الأرض لا تتحرك.</span></span></div>
-<p class="ans"><b>الإجابة:</b> أ) سرعة الإفلات من الأرض أكبر من السرعة الفعالة لجزيئات الغازات الموجودة في غلافها</p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">سرعة الإفلات من الأرض أكبر من السرعة الفعالة لجزيئات الغازات الموجودة في غلافها.</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">سرعة الإفلات من الأرض أقل من السرعة الفعالة لجزيئات الغازات.</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الأرض لا تمتلك سرعة إفلات.</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">جزيئات الغازات على الأرض لا تتحرك.</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> أ) سرعة الإفلات من الأرض أكبر من السرعة الفعالة لجزيئات الغازات الموجودة في غلافها</p>
 <ol class="sol"><li>الشرط في ص 74: إذا كانت <bdi class="num" dir="ltr">‎V<sub>rms</sub> &lt; V<sub>e</sub>‎</bdi> فالجزيئات لا يمكنها الهروب، ويحتفظ الكوكب بالغاز.</li><li>وسرعة الإفلات من الأرض حوالي <bdi class="num" dir="ltr">‎11.2 km/s‎</bdi>، وهي أكبر من السرعة الفعالة لجزيئات الغلاف.</li><li>استبعاد (ب): لو كانت سرعة الإفلات أقل لكانت الجزيئات أفلتت وفقد الكوكب غازه، كما في حالة عطارد.</li><li>استبعاد (د): الفقرة تقول إن الجزيئات تتحرك بسرعات هائلة.</li></ol>
 <p class="ref"><span>المرجع:</span> ص 74–75، سرعة الإفلات.</p>
 
+</div>
 </article>
 
-<article class="item" id="م٦">
+<article class="item" id="م٦" data-type="mc" data-answer="ب">
+
 <p class="meta"><span class="id">م٦</span><span class="tag">مستحدث — مش من الكتاب</span><span class="tag">متقدم</span><span>اختيار من متعدد</span></p>
 <p class="q">غلاف جوي لكوكب ما يحتوي غازًا سرعته الفعالة <bdi class="num" dir="ltr">‎V<sub>rms</sub> = 12 km/s‎</bdi> وسرعة الإفلات من سطح الكوكب <bdi class="num" dir="ltr">‎V<sub>e</sub> = 9 km/s‎</bdi>. ماذا نتوقع؟</p>
-<div class="opts"><span class="row"><span>يبقى الغاز على سطح الكوكب ويتراكم.</span><span>تستطيع جزيئات الغاز الإفلات من جاذبية الكوكب إلى الفضاء.</span><span>لا يمكن الحكم لأن الكتلة غير معروفة.</span><span>يبقى الغاز بشرط ارتفاع درجة الحرارة.</span></span></div>
-<p class="ans"><b>الإجابة:</b> ب) تستطيع جزيئات الغاز الإفلات من جاذبية الكوكب إلى الفضاء</p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">يبقى الغاز على سطح الكوكب ويتراكم.</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">تستطيع جزيئات الغاز الإفلات من جاذبية الكوكب إلى الفضاء.</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">لا يمكن الحكم لأن الكتلة غير معروفة.</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">يبقى الغاز بشرط ارتفاع درجة الحرارة.</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> ب) تستطيع جزيئات الغاز الإفلات من جاذبية الكوكب إلى الفضاء</p>
 <ol class="sol"><li>المعطى: <bdi class="num" dir="ltr">‎V<sub>rms</sub> = 12‎</bdi> و<bdi class="num" dir="ltr">‎V<sub>e</sub> = 9‎</bdi>، إذن <bdi class="num" dir="ltr">‎V<sub>rms</sub> &gt; V<sub>e</sub>‎</bdi>.</li><li>الفقرة: إذا كانت <bdi class="num" dir="ltr">‎V<sub>rms</sub>‎</bdi> تساوي أو أكبر من <bdi class="num" dir="ltr">‎V<sub>e</sub>‎</bdi> «فإن جزيئات الغاز يمكنها الإفلات من جاذبية الكوكب إلى الفضاء» (ص 75).</li><li>النتيجة: يصبح الغاز نادرًا أو غير موجود على سطح الكوكب.</li><li>استبعاد (ج): سرعة الإفلات مقدار ثابت لأي جسم على كوكب معين، فكتلة الجسم لا تغيّر المقارنة (ص 74).</li><li>استبعاد (د): الحرارة تؤثر في <bdi class="num" dir="ltr">‎V<sub>rms</sub>‎</bdi> لا في الشرط نفسه، والشرط محقق بالفعل بالمعطيات.</li></ol>
 <p class="ref"><span>المرجع:</span> ص 74–75، العلاقة بين <bdi class="num" dir="ltr">‎V<sub>rms</sub>‎</bdi> و<bdi class="num" dir="ltr">‎V<sub>e</sub>‎</bdi>.</p>
 
+</div>
 </article>
 
-<article class="item" id="م٧">
+<article class="item" id="م٧" data-type="mc" data-answer="أ">
+
 <p class="meta"><span class="id">م٧</span><span class="tag">مستحدث — مش من الكتاب</span><span class="tag">متقدم</span><span>اختيار من متعدد</span></p>
 <p class="q">أي الطبقتين أسمك، وكم يبلغ سمك كل منهما بحسب أرقام الدرس؟</p>
-<div class="opts"><span class="row"><span>الثرموسفير {{620 km}}، والأكسوسفير {{300 km}}.</span><span>الثرموسفير {{300 km}}، والأكسوسفير {{620 km}}.</span><span>الثرموسفير {{700 km}}، والأكسوسفير {{1000 km}}.</span><span>الطبقتان متساويتان في السمك.</span></span></div>
-<p class="ans"><b>الإجابة:</b> أ) الثرموسفير <bdi class="num" dir="ltr">‎620 km‎</bdi>، والأكسوسفير <bdi class="num" dir="ltr">‎300 km‎</bdi></p>
+<div class="opts"><div class="row" role="group" aria-label="الاختيارات"><button type="button" class="opt" data-k="أ"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الثرموسفير {{620 km}}، والأكسوسفير {{300 km}}.</span></button><button type="button" class="opt" data-k="ب"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الثرموسفير {{300 km}}، والأكسوسفير {{620 km}}.</span></button><button type="button" class="opt" data-k="ج"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الثرموسفير {{700 km}}، والأكسوسفير {{1000 km}}.</span></button><button type="button" class="opt" data-k="د"><span class="mk" aria-hidden="true"><svg class="ic-ok"><use href="#ic-ok"/></svg><svg class="ic-no"><use href="#ic-no"/></svg></span><span class="tx">الطبقتان متساويتان في السمك.</span></button></div></div>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> أ) الثرموسفير <bdi class="num" dir="ltr">‎620 km‎</bdi>، والأكسوسفير <bdi class="num" dir="ltr">‎300 km‎</bdi></p>
 <ol class="sol"><li>الثرموسفير: من <bdi class="num" dir="ltr">‎80 km‎</bdi> إلى <bdi class="num" dir="ltr">‎700 km‎</bdi>، فالسمك <bdi class="num" dir="ltr">‎700 − 80 = 620 km‎</bdi> (ص 72).</li><li>الأكسوسفير: من <bdi class="num" dir="ltr">‎700 km‎</bdi> إلى <bdi class="num" dir="ltr">‎1000 km‎</bdi>، فالسمك <bdi class="num" dir="ltr">‎1000 − 700 = 300 km‎</bdi> (ص 73).</li><li>الخيار <bdi class="num" dir="ltr">‎700‎</bdi> و<bdi class="num" dir="ltr">‎1000‎</bdi> هما ارتفاعات عن سطح الأرض، لا سماكات.</li><li>ملاحظة: الكتاب لا يعطي السمكين جاهزين، فهما محسوبان (توضيح).</li></ol>
 <p class="ref"><span>المرجع:</span> ص 72–73، الثرموسفير والأكسوسفير.</p>
 
+</div>
 </article>
 
-<article class="item" id="م٨">
+<article class="item" id="م٨" data-type="open">
+
 <p class="meta"><span class="id">م٨</span><span class="tag">مستحدث — مش من الكتاب</span><span class="tag">متوسط</span><span>سؤال مقالي</span></p>
 <p class="q">اشرح لماذا يبقى الغاز في الغلاف الجوي لكوكب ما، ولماذا لا يبقى في كوكب آخر، مع ذكر العوامل التي ترفع السرعة الفعالة لجزيئات الغاز.</p>
 
-<p class="ans"><b>الإجابة:</b> يبقى الغاز إذا كانت سرعته الفعالة أقل من سرعة الإفلات من الكوكب، ويفلت إذا ساوت سرعة الإفلات أو زادت عليها. والسرعة الفعالة تزيد كلما قلت كتلة الجزيء وكلما ارتفعت درجة حرارة الغاز.</p>
+<p class="reveal-row"><button type="button" class="btn btn-reveal">أظهر الحل</button></p>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> يبقى الغاز إذا كانت سرعته الفعالة أقل من سرعة الإفلات من الكوكب، ويفلت إذا ساوت سرعة الإفلات أو زادت عليها. والسرعة الفعالة تزيد كلما قلت كتلة الجزيء وكلما ارتفعت درجة حرارة الغاز.</p>
 <ol class="sol"><li><b>الأساس:</b> لكل كوكب سرعة إفلات <bdi class="num" dir="ltr">‎V<sub>e</sub>‎</bdi>، وهي مقدار ثابت لأي جسم على سطحه (ص 74)، وللأرض حوالي <bdi class="num" dir="ltr">‎11.2 km/s‎</bdi>.</li><li><b>شرط البقاء:</b> <bdi class="num" dir="ltr">‎V<sub>rms</sub> &lt; V<sub>e</sub>‎</bdi> ← يحتفظ الكوكب بالغاز (ص 74).</li><li><b>شرط الفقد:</b> <bdi class="num" dir="ltr">‎V<sub>rms</sub> ≥ V<sub>e</sub>‎</bdi> ← تفلت الجزيئات ويصبح الغاز نادرًا أو غير موجود (ص 75).</li><li><b>العوامل:</b> قلة كتلة الجزيء وارتفاع درجة الحرارة ترفعان <bdi class="num" dir="ltr">‎V<sub>rms</sub>‎</bdi> (ص 74).</li><li><b>التطبيق:</b> عطارد لا يمتلك غلافًا غازيًا، فيرتفع إشعاعه نهارًا ويبرد بسرعة ليلًا لعدم وجود غلاف يحتفظ بالإشعاع (ص 74).</li><li><b>لتحصل على الدرجة كاملة:</b> اذكر السرعتين والشرط والعاملين، ثم طبّق على مثال.</li></ol>
 <p class="ref"><span>المرجع:</span> ص 74–75، سرعة الإفلات.</p>
 
+</div>
 </article>
 
-<article class="item" id="م٩">
+<article class="item" id="م٩" data-type="open">
+
 <p class="meta"><span class="id">م٩</span><span class="tag">مستحدث — مش من الكتاب</span><span class="tag">متقدم</span><span>سؤال مقالي</span></p>
 <p class="q">رتب طبقات الغلاف الجوي من سطح الأرض إلى أعلى، واذكر لكل طبقة مداها بالكيلومترات وخاصية واحدة تميزها من الدرس.</p>
 
-<p class="ans"><b>الإجابة:</b> التروبوسفير <bdi class="num" dir="ltr">‎0–10 km‎</bdi> وفيها معظم الظواهر الجوية، ثم الستراتوسفير <bdi class="num" dir="ltr">‎10–50 km‎</bdi> وفيها طبقة الأوزون <bdi class="num" dir="ltr">‎20–40 km‎</bdi>، ثم الميزوسفير <bdi class="num" dir="ltr">‎50–80 km‎</bdi> وهي الأبرد عند <bdi class="num" dir="ltr">‎−93 °C‎</bdi> ويحترق فيها معظم الشهب، ثم الثرموسفير <bdi class="num" dir="ltr">‎80–700 km‎</bdi> وفيها الأيونوسفير <bdi class="num" dir="ltr">‎80–550 km‎</bdi> والشفق القطبي، ثم الأكسوسفير <bdi class="num" dir="ltr">‎700–1000 km‎</bdi> وفيها تدور الأقمار الصناعية.</p>
+<p class="reveal-row"><button type="button" class="btn btn-reveal">أظهر الحل</button></p>
+<div class="solwrap" hidden><p class="ans"><b>الإجابة:</b> التروبوسفير <bdi class="num" dir="ltr">‎0–10 km‎</bdi> وفيها معظم الظواهر الجوية، ثم الستراتوسفير <bdi class="num" dir="ltr">‎10–50 km‎</bdi> وفيها طبقة الأوزون <bdi class="num" dir="ltr">‎20–40 km‎</bdi>، ثم الميزوسفير <bdi class="num" dir="ltr">‎50–80 km‎</bdi> وهي الأبرد عند <bdi class="num" dir="ltr">‎−93 °C‎</bdi> ويحترق فيها معظم الشهب، ثم الثرموسفير <bdi class="num" dir="ltr">‎80–700 km‎</bdi> وفيها الأيونوسفير <bdi class="num" dir="ltr">‎80–550 km‎</bdi> والشفق القطبي، ثم الأكسوسفير <bdi class="num" dir="ltr">‎700–1000 km‎</bdi> وفيها تدور الأقمار الصناعية.</p>
 <ol class="sol"><li><b>الترتيب:</b> تروبوسفير، ستراتوسفير، ميزوسفير، ثرموسفير، أكسوسفير — «يُقسم الغلاف الجوي إلى عدة طبقات لكل منها خصائصها، وترتيبها بدءًا من سطح الأرض» (ص 70).</li><li><b>التروبوسفير:</b> «تمتد في المتوسط إلى ارتفاع حوالي <bdi class="num" dir="ltr">‎10Km‎</bdi>» (ص 70)، وفيها السحب والأمطار والرياح.</li><li><b>الستراتوسفير:</b> «من <bdi class="num" dir="ltr">‎10 km‎</bdi> إلى ارتفاع يصل <bdi class="num" dir="ltr">‎50 km‎</bdi>» (ص 71)، وحركة الهواء فيها أفقية.</li><li><b>الميزوسفير:</b> «من <bdi class="num" dir="ltr">‎50 km‎</bdi> إلى <bdi class="num" dir="ltr">‎80 km‎</bdi>» وهي الأبرد (<bdi class="num" dir="ltr">‎−93 °C‎</bdi>) (ص 72).</li><li><b>الثرموسفير:</b> «من <bdi class="num" dir="ltr">‎80 km‎</bdi> حتى <bdi class="num" dir="ltr">‎700 km‎</bdi>» وتصل إلى أكثر من <bdi class="num" dir="ltr">‎2000 °C‎</bdi> (ص 72). والأيونوسفير «من <bdi class="num" dir="ltr">‎80 km‎</bdi> إلى <bdi class="num" dir="ltr">‎550 km‎</bdi>» داخلها (ص 72).</li><li><b>الأكسوسفير:</b> «من <bdi class="num" dir="ltr">‎700 km‎</bdi> إلى <bdi class="num" dir="ltr">‎1000 km‎</bdi>» (ص 73).</li><li><b>تحفظ:</b> حد التروبوسفير مذكور <bdi class="num" dir="ltr">‎10 km‎</bdi> في فقرتها و<bdi class="num" dir="ltr">‎11 km‎</bdi> عند التروبوبوز، والاثنان في الكتاب.</li></ol>
 <p class="ref"><span>المرجع:</span> ص 70–73، طبقات الغلاف الجوي.</p>
 
+</div>
 </article>
 
 <hr class="rule">
@@ -709,5 +751,6 @@ table.narr tr:target{background:var(--surface)}
 <li>الكوكب يحتفظ بالغاز إذا كانت {{V<sub>rms</sub> &lt; V<sub>e</sub>}}، ويفقده إذا كانت {{V<sub>rms</sub> ≥ V<sub>e</sub>}}.</li></ul>
 <div class="src" style="margin-block-start:var(--s5)">لا يوجد في هذه الصفحة أي عنصر صوتي ولا أي ملف وسائط؛ هي صفحة أسئلة فقط، تعمل من أي مكان بلا طلب شبكة خارجي. وفيها ترقيمان من الكتاب نقلناهما كما هما: المقالي «س٢» رغم أنه الأول، وخطوات النشاط تبدأ من «٦».</div>
 </div>
+<script src="bank-quiz.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,112 @@
+/* ============================================================
+   بنك أسئلة تفاعلي — التنسيق المشترك لكل صفحات البنوك
+   يعتمد على متغيرات كل صفحة: --paper --surface --ink --ink-2
+   --accent --warn --rule --fs-1..--fs-3 --s1..--s6 --r --d1 --e1 --d2 --e2
+   يُحمَّل بعد تنسيق الصفحة نفسها، فيغلب عليه بالترتيب.
+   ============================================================ */
+
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- شريط النتيجة الثابت ---------- */
+.qbar{position:sticky;inset-block-start:0;z-index:60;
+  background:color-mix(in srgb,var(--paper,#F4EEE3) 96%,transparent);
+  backdrop-filter:saturate(120%) blur(4px);
+  border-block-end:1px solid var(--rule,#D3C7B1)}
+.qbar .wrap{max-width:56rem}
+.qbar-in{display:flex;align-items:center;gap:var(--s3,16px);min-height:52px;padding-block:6px}
+.qbar-count{font-size:var(--fs-1,1rem);color:var(--ink-2,#4B5556);white-space:nowrap}
+.qbar-count b{font-family:var(--font-head,serif);font-weight:700;font-size:var(--fs-2,1.125rem);
+  color:var(--ink,#12191A);font-variant-numeric:tabular-nums}
+.qbar-score{display:flex;align-items:center;gap:var(--s3,16px);margin-inline-start:auto;
+  font-size:var(--fs-1,1rem);white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+.chip b{font-weight:700;font-size:var(--fs-2,1.125rem)}
+.chip.ok{color:var(--accent,#0E5B5E)}
+.chip.no{color:var(--warn,#9A3A1D)}
+.chip .dot-ic{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;
+  background:currentColor;flex:0 0 auto}
+.chip .dot-ic svg{width:11px;height:11px;display:block;color:var(--paper,#F4EEE3)}
+.qbar .btn{margin:0;min-height:36px;padding-inline:var(--s3,16px);font-size:var(--fs-1,1rem);
+  border-color:var(--rule,#D3C7B1);flex:0 0 auto}
+.qbar-track{height:3px;background:transparent}
+.qbar-track i{display:block;height:100%;width:0;background:var(--accent,#0E5B5E);
+  transition:width var(--d2,200ms) var(--e2,ease)}
+
+@media (max-width:520px){
+  .qbar-in{gap:var(--s2,8px)}
+  .qbar-count,.qbar-score,.chip{font-size:12px}
+  .qbar-count b,.chip b{font-size:13px}
+  .qbar .btn{min-height:34px;padding-inline:10px;font-size:12px}
+}
+
+/* ---------- الاختيارات كأزرار ---------- */
+article.item[data-type="mc"] .opts .row{display:grid;gap:6px;margin-block-start:var(--s2,8px)}
+.opt{display:flex;align-items:flex-start;gap:10px;width:100%;
+  text-align:start;background:transparent;color:var(--ink-2,#4B5556);
+  border:1px solid transparent;border-radius:var(--r,2px);
+  padding:7px 8px;min-height:44px;cursor:pointer;
+  font-family:var(--font-body,sans-serif);font-size:var(--fs-2,1.125rem);line-height:1.75;
+  transition:background var(--d1,120ms) var(--e1,ease),
+             border-color var(--d1,120ms) var(--e1,ease),
+             color var(--d1,120ms) var(--e1,ease)}
+.opt:hover:not([disabled]){background:var(--surface,#E9DFCB);color:var(--ink,#12191A);
+  border-color:var(--rule,#D3C7B1)}
+.opt:focus-visible{outline:2px solid var(--accent,#0E5B5E);outline-offset:2px}
+.opt .mk{flex:0 0 auto;width:22px;height:22px;border:1px solid var(--rule,#D3C7B1);
+  border-radius:50%;display:grid;place-items:center;margin-block-start:4px;
+  background:transparent;color:var(--paper,#F4EEE3)}
+.opt .mk svg{width:12px;height:12px;display:none}
+.opt .tx{flex:1 1 auto;min-width:0}
+.opt[disabled]{cursor:default}
+.opt[data-state="ok"]{color:var(--ink,#12191A);border-color:var(--accent,#0E5B5E);
+  background:color-mix(in srgb,var(--accent,#0E5B5E) 9%,transparent)}
+.opt[data-state="ok"] .mk{border-color:var(--accent,#0E5B5E);background:var(--accent,#0E5B5E)}
+.opt[data-state="ok"] .mk svg.ic-ok{display:block}
+.opt[data-state="no"]{color:var(--ink,#12191A);border-color:var(--warn,#9A3A1D);
+  background:color-mix(in srgb,var(--warn,#9A3A1D) 9%,transparent)}
+.opt[data-state="no"] .mk{border-color:var(--warn,#9A3A1D);background:var(--warn,#9A3A1D)}
+.opt[data-state="no"] .mk svg.ic-no{display:block}
+
+/* ---------- زر إظهار الحل ---------- */
+.btn-reveal{margin-block-start:var(--s2,8px)}
+.btn[hidden]{display:none}
+
+/* ---------- الحل المخفي قبل الإجابة ---------- */
+.solwrap[hidden]{display:none!important}
+.solwrap{animation:qSolIn var(--d2,200ms) var(--e2,ease) both}
+@keyframes qSolIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* ---------- ملخص النتيجة ---------- */
+.qsum{margin-block:var(--s6,48px) 0;padding:var(--s4,24px);max-width:var(--measure,34rem);
+  border:1px solid var(--accent,#0E5B5E);border-radius:var(--r,2px);
+  background:color-mix(in srgb,var(--accent,#0E5B5E) 7%,transparent);
+  display:grid;gap:var(--s2,8px)}
+.qsum[hidden]{display:none}
+.qsum h2{font-size:var(--fs-3,1.375rem);line-height:1.6;margin-block-end:var(--s1,4px)}
+.qsum .line{font-size:var(--fs-2,1.125rem);color:var(--ink-2,#4B5556);
+  font-variant-numeric:tabular-nums}
+.qsum .line b{color:var(--ink,#12191A);font-weight:700}
+.qsum .verdict{font-size:var(--fs-1,1rem);color:var(--ink-2,#4B5556);
+  margin-block-start:var(--s1,4px)}
+.qsum .btn{margin-block-start:var(--s2,8px);justify-self:start}
+
+/* ---------- الطباعة: ورقة مراجعة كاملة ---------- */
+@media print{
+  .qbar,.qbar-track,.btn,.btn-reveal,.qsum,.opt .mk,.sr-only,.sprite{display:none!important}
+  .solwrap[hidden]{display:block!important}
+  .solwrap{animation:none!important}
+  article.item[data-type="mc"] .opts .row{display:block;gap:0;margin-block-start:var(--s1,4px)}
+  .opt{display:block;padding:0;min-height:0;border:0!important;background:none!important;
+    color:var(--ink-2,#4B5556)!important;font-size:var(--fs-2,1.125rem)}
+  .opt .tx{display:inline}
+  .item{break-inside:auto}
+  .item .q{break-after:avoid}
+  .item .meta{break-after:avoid}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .qbar-track i{transition:none}
+  .solwrap{animation:none}
+}
