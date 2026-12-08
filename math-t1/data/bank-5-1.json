@@ -1,0 +1,739 @@
+{
+ "lesson": "5-1",
+ "title": "بنك أسئلة الدرس ٥-١",
+ "count": 31,
+ "questions": [
+  {
+   "id": "q01",
+   "text": "أي العبارات الآتية متباينة تربيعية في متجهول واحد؟",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> − ٣س < ٤</span>",
+    "<span class='math'>٢س + ٥ < ٠</span>",
+    "<span class='math'>س + ص < ٣</span>",
+    "<span class='math'>٥ < ٧</span>"
+   ],
+   "answer": 0,
+   "level": "تذكّر",
+   "skill": "تعريف المتباينة التربيعية",
+   "bookRef": "ص ٢٧",
+   "hint": "لازم فيها س² ومتغير واحد.",
+   "solution": [
+    "س² − ٣س < ٤ فيها س² ومتغير واحد س."
+   ],
+   "why": [
+    "٢س + ٥ < ٠ من الدرجة الأولى.",
+    "س + ص فيها متغيرين.",
+    "٥ < ٧ متباينة عددية."
+   ]
+  },
+  {
+   "id": "q02",
+   "text": "مجموعة حل <span class='math'>س<sup>٢</sup> < ٩</span> هي:",
+   "choices": [
+    "<span class='math'>]−٣، ٣[</span>",
+    "<span class='math'>]−∞، ٣[</span>",
+    "<span class='math'>]٣، ∞[</span>",
+    "<span class='math'>ح</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "متباينة بسيطة",
+   "bookRef": "ص ٢٩",
+   "hint": "س² − ٩ < ٠.",
+   "solution": [
+    "(س − ٣)(س + ٣) < ٠",
+    "فمجموعة الحل ]−٣، ٣[."
+   ],
+   "why": [
+    "نسيت الجذر السالب.",
+    "الفترة غلط.",
+    "الدالة سالبة بين الجذرين فقط."
+   ]
+  },
+  {
+   "id": "q03",
+   "text": "مجموعة حل <span class='math'>س<sup>٢</sup> − ١ < ٠</span> هي:",
+   "choices": [
+    "<span class='math'>]−١، ١[</span>",
+    "<span class='math'>]−∞، ١[</span>",
+    "<span class='math'>]١، ∞[</span>",
+    "<span class='math'>∅</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "متباينة بسيطة",
+   "bookRef": "ص ٢٩",
+   "hint": "(س − ١)(س + ١) < ٠.",
+   "solution": [
+    "مجموعة الحل ]−١، ١[."
+   ],
+   "why": [
+    "الفترة غلط.",
+    "الفترة غلط.",
+    "في حلول."
+   ]
+  },
+  {
+   "id": "q04",
+   "text": "مجموعة حل <span class='math'>(س − ٢)(س − ٥) < ٠</span> هي:",
+   "choices": [
+    "<span class='math'>]٢، ٥[</span>",
+    "<span class='math'>]−∞، ٢[ ∪ ]٥، ∞[</span>",
+    "<span class='math'>]−٥، −٢[</span>",
+    "<span class='math'>ح</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "من التحليل",
+   "bookRef": "ص ٢٩",
+   "hint": "الإشارة سالبة بين الجذرين.",
+   "solution": [
+    "الجذران ٢ و ٥، والدالة سالبة بينهما."
+   ],
+   "why": [
+    "دي إشارة الأكبر من.",
+    "الجذور بإشارة غلط.",
+    "الدالة موجبة خارج الجذرين."
+   ]
+  },
+  {
+   "id": "q05",
+   "text": "مجموعة حل <span class='math'>س<sup>٢</sup> + ٥ < ١</span> هي:",
+   "choices": [
+    "<span class='math'>∅</span>",
+    "<span class='math'>ح</span>",
+    "<span class='math'>]−٢، ٢[</span>",
+    "<span class='math'>]−∞، −٢[</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "مجموعة خالية",
+   "bookRef": "ص ٢٩",
+   "hint": "س² < −٤.",
+   "solution": [
+    "س² + ٥ < ١ يعني س² < −٤",
+    "ومربع العدد لا يكون سالبًا، فمجموعة الحل ∅."
+   ],
+   "why": [
+    "مفيش قيمة تحقق.",
+    "الفترة غلط.",
+    "الفترة غلط."
+   ]
+  },
+  {
+   "id": "q06",
+   "text": "مجموعة حل <span class='math'>(س − ٢)<sup>٢</sup> < −٥</span> هي:",
+   "choices": [
+    "<span class='math'>∅</span>",
+    "<span class='math'>ح</span>",
+    "<span class='math'>{٢}</span>",
+    "<span class='math'>]−٥، ٢[</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "مجموعة خالية",
+   "bookRef": "ص ٢٩",
+   "hint": "المربع لا يكون سالبًا.",
+   "solution": [
+    "المربع ≥ ٠ دائمًا",
+    "فلا يمكن أن يكون أصغر من −٥."
+   ],
+   "why": [
+    "مستحيل.",
+    "المربع يساوي صفرًا عند ٢ فقط.",
+    "الفترة غلط."
+   ]
+  },
+  {
+   "id": "q07",
+   "text": "مجموعة حل <span class='math'>س<sup>٢</sup> ≥ ٦س − ٩</span> هي:",
+   "choices": [
+    "<span class='math'>ح</span>",
+    "<span class='math'>{٣}</span>",
+    "<span class='math'>]−∞، ٣[ ∪ ]٣، ∞[</span>",
+    "<span class='math'>∅</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "مربع كامل",
+   "bookRef": "ص ٢٩",
+   "hint": "انقل كل الحدود.",
+   "solution": [
+    "س² − ٦س + ٩ = (س − ٣)² ≥ ٠",
+    "وده صحيح لكل س، فمجموعة الحل ح."
+   ],
+   "why": [
+    "لأن المتباينة ≥ مش ≤.",
+    "ده لو المطلوب > ٠.",
+    "في حلول."
+   ]
+  },
+  {
+   "id": "q08",
+   "text": "مجموعة حل <span class='math'>س<sup>٢</sup> − ٤س + ٤ ≥ ٠</span> هي:",
+   "choices": [
+    "<span class='math'>ح</span>",
+    "<span class='math'>{٢}</span>",
+    "<span class='math'>]−∞، ٢[</span>",
+    "<span class='math'>∅</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "مربع كامل",
+   "bookRef": "ص ٢٩",
+   "hint": "(س − ٢)² ≥ ٠.",
+   "solution": [
+    "المربع ≥ ٠ لكل س، فمجموعة الحل ح."
+   ],
+   "why": [
+    "ده لو المتباينة ≤ ٠.",
+    "الفترة غلط.",
+    "في حلول."
+   ]
+  },
+  {
+   "id": "q09",
+   "text": "مجموعة حل <span class='math'>٧ + س<sup>٢</sup> − ٤س < ٠</span> هي:",
+   "choices": [
+    "<span class='math'>∅</span>",
+    "<span class='math'>ح</span>",
+    "<span class='math'>]٢، ٧[</span>",
+    "<span class='math'>]−∞، ٢[</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "مميز سالب",
+   "bookRef": "ص ٢٩",
+   "hint": "المميز = ١٦ − ٢٨.",
+   "solution": [
+    "المميز = −١٢ < ٠ و أ = ١ > ٠",
+    "فالدالة موجبة دائمًا، والمطلوب أصغر من صفر، فمجموعة الحل ∅."
+   ],
+   "why": [
+    "مفيش قيمة تحقق.",
+    "الفترة غلط.",
+    "الفترة غلط."
+   ]
+  },
+  {
+   "id": "q10",
+   "text": "مجموعة حل <span class='math'>٣س<sup>٢</sup> < ١١س + ٤</span> هي:",
+   "choices": [
+    "<span class='math'>]−١/٣، ٤[</span>",
+    "<span class='math'>]−∞، −١/٣[ ∪ ]٤، ∞[</span>",
+    "<span class='math'>]−٤، ١/٣[</span>",
+    "<span class='math'>ح</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "من التحليل",
+   "bookRef": "ص ٢٩",
+   "hint": "٣س² − ١١س − ٤ < ٠.",
+   "solution": [
+    "(٣س + ١)(س − ٤) < ٠",
+    "فمجموعة الحل ]−١/٣، ٤[."
+   ],
+   "why": [
+    "دي إشارة الأكبر من.",
+    "الجذور بإشارة غلط.",
+    "في جذور حقيقية."
+   ]
+  },
+  {
+   "id": "q11",
+   "text": "مجموعة حل <span class='math'>٢س − س<sup>٢</sup> < ٠</span> هي:",
+   "choices": [
+    "<span class='math'>]−∞، ٠[ ∪ ]٢، ∞[</span>",
+    "<span class='math'>]٠، ٢[</span>",
+    "<span class='math'>ح</span>",
+    "<span class='math'>∅</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "من التحليل",
+   "bookRef": "ص ٢٩",
+   "hint": "س(٢ − س) < ٠.",
+   "solution": [
+    "س(٢ − س) < ٠ يعني الجذرين ٠ و ٢",
+    "والإشارة سالبة خارج الجذرين: ]−∞، ٠[ ∪ ]٢، ∞[."
+   ],
+   "why": [
+    "دي إشارة الأصغر من لو كانت الدالة موجبة المعامل.",
+    "في جذور حقيقية.",
+    "في حلول."
+   ]
+  },
+  {
+   "id": "q12",
+   "text": "أول خطوة في حل متباينة تربيعية هي:",
+   "choices": [
+    "كتابة الدالة التربيعية المرتبطة وإيجاد جذورها",
+    "القسمة على معامل س²",
+    "الضرب في −١",
+    "كتابة مجموعة الحل مباشرة"
+   ],
+   "answer": 0,
+   "level": "فهم",
+   "skill": "خطوات الحل",
+   "bookRef": "ص ٢٨",
+   "hint": "زي خطوات الدرس.",
+   "solution": [
+    "الخطوة الأولى هي الدالة المرتبطة وجذورها."
+   ],
+   "why": [
+    "القسمة مش خطوة أولى.",
+    "الضرب في −١ بيقلب الإشارة.",
+    "مجموعة الحل بتيجي في الآخر."
+   ]
+  },
+  {
+   "id": "q13",
+   "text": "إذا كانت الدالة التربيعية موجبة لكل س ∈ ح والمطلوب <span class='math'>د(س) < ٠</span> فمجموعة الحل:",
+   "choices": [
+    "<span class='math'>∅</span>",
+    "<span class='math'>ح</span>",
+    "<span class='math'>{٠}</span>",
+    "<span class='math'>]−∞، ٠[</span>"
+   ],
+   "answer": 0,
+   "level": "فهم",
+   "skill": "مجموعة خالية",
+   "bookRef": "ص ٢٨",
+   "hint": "مفيش قيمة تحقق.",
+   "solution": [
+    "الدالة موجبة دائمًا فمستحيل تكون سالبة.",
+    "فمجموعة الحل ∅."
+   ],
+   "why": [
+    "مستحيل.",
+    "{٠} قيمة واحدة.",
+    "الفترة غلط."
+   ]
+  },
+  {
+   "id": "q14",
+   "text": "حل <span class='math'>س<sup>٢</sup> − ٣س − ١٠ < ٠</span>:",
+   "choices": [
+    "<span class='math'>]−٢، ٥[</span>",
+    "<span class='math'>]−∞، −٢[ ∪ ]٥، ∞[</span>",
+    "<span class='math'>]−٥، ٢[</span>",
+    "<span class='math'>∅</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "من التحليل",
+   "bookRef": "ص ٢٩",
+   "hint": "(س − ٥)(س + ٢) < ٠.",
+   "solution": [
+    "الجذران ٥ و −٢",
+    "والدالة سالبة بينهما."
+   ],
+   "why": [
+    "دي إشارة الأكبر من.",
+    "الجذور بإشارة غلط.",
+    "في حلول."
+   ]
+  },
+  {
+   "id": "q15",
+   "text": "حل <span class='math'>س<sup>٢</sup> + ٢س + ٥ > ٠</span>:",
+   "choices": [
+    "<span class='math'>ح</span>",
+    "<span class='math'>∅</span>",
+    "<span class='math'>]−١، ٥[</span>",
+    "<span class='math'>]−∞، −١[</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "مميز سالب",
+   "bookRef": "ص ٢٨",
+   "hint": "المميز = ٤ − ٢٠.",
+   "solution": [
+    "المميز = −١٦ < ٠ و أ > ٠",
+    "فالدالة موجبة دائمًا، ومجموعة الحل ح."
+   ],
+   "why": [
+    "مفيش حالة تحققها؟ لأ، كل القيم.",
+    "الفترة غلط.",
+    "الفترة غلط."
+   ]
+  },
+  {
+   "id": "q16",
+   "text": "إذا كان المميز = ٠ والدالة موجبة والمطلوب <span class='math'>د(س) ≤ ٠</span> فمجموعة الحل:",
+   "choices": [
+    "<span class='math'>{الجذر}</span>",
+    "<span class='math'>ح</span>",
+    "<span class='math'>∅</span>",
+    "<span class='math'>]−∞، الجذر]</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "المميز الصفري",
+   "bookRef": "ص ٢٨",
+   "hint": "المربع = ٠ عند الجذر فقط.",
+   "solution": [
+    "الدالة تساوي صفرًا عند الجذر فقط وموجبة في باقي القيم",
+    "فمجموعة الحل = {الجذر}."
+   ],
+   "why": [
+    "بتساوي صفرًا عند الجذر فقط.",
+    "في باقي القيم موجبة.",
+    "الفترة غلط."
+   ]
+  },
+  {
+   "id": "q17",
+   "text": "أي المتباينات الآتية مجموع حلولها هي <span class='math'>]−٣، ٣[</span>؟",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> < ٩</span>",
+    "<span class='math'>س<sup>٢</sup> > ٩</span>",
+    "<span class='math'>س<sup>٢</sup> ≤ ٩</span>",
+    "<span class='math'>س<sup>٢</sup> ≥ ٩</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "مقارنة",
+   "bookRef": "ص ٢٩",
+   "hint": "جذور ±٣.",
+   "solution": [
+    "س² < ٩ تعني (س−٣)(س+٣) < ٠ فالحل ]−٣، ٣[."
+   ],
+   "why": [
+    "الحل خارج الجذرين.",
+    "الحل ]−٣، ٣[ بالقوسين المغلقين.",
+    "الحل خارج الجذرين."
+   ]
+  },
+  {
+   "id": "q18",
+   "text": "القوس المناسب مع <span class='math'>≤</span> هو:",
+   "choices": [
+    "مغلق",
+    "مفتوح",
+    "مغلق في اليمين فقط",
+    "مفتوح في اليسار فقط"
+   ],
+   "answer": 0,
+   "level": "تذكّر",
+   "skill": "الأقواس",
+   "bookRef": "ص ٢٨",
+   "hint": "القيمة نفسها محسوبة.",
+   "solution": [
+    "≤ تعني أن الطرف داخل مجموعة الحل فالقوس مغلق."
+   ],
+   "why": [
+    "المفتوح مع < و >.",
+    "القوس المغلق في الطرفين.",
+    "القوس المفتوح في الطرفين."
+   ]
+  },
+  {
+   "id": "q19",
+   "text": "إذا كانت <span class='math'>د(س) = س<sup>٢</sup> − ٤</span> فالفترة التي فيها <span class='math'>د(س) < ٠</span> هي:",
+   "choices": [
+    "<span class='math'>]−٢، ٢[</span>",
+    "<span class='math'>]−∞، −٢[</span>",
+    "<span class='math'>]٢، ∞[</span>",
+    "<span class='math'>ح</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "من الرسم",
+   "bookRef": "ص ٢٧",
+   "hint": "بين الجذرين.",
+   "solution": [
+    "الجذران ±٢ والدالة سالبة بينهما."
+   ],
+   "why": [
+    "خارج الجذرين موجبة.",
+    "خارج الجذرين موجبة.",
+    "في منطقة سالبة."
+   ]
+  },
+  {
+   "id": "q20",
+   "text": "مجموعة حل <span class='math'>س<sup>٢</sup> + ١ > ٠</span> هي:",
+   "choices": [
+    "<span class='math'>ح</span>",
+    "<span class='math'>∅</span>",
+    "<span class='math'>]−١، ١[</span>",
+    "<span class='math'>]١، ∞[</span>"
+   ],
+   "answer": 0,
+   "level": "فهم",
+   "skill": "متباينة دائمًا صحيحة",
+   "bookRef": "ص ٢٨",
+   "hint": "س² + ١ > ٠ دائمًا.",
+   "solution": [
+    "س² ≥ ٠ فس² + ١ > ٠ لكل س.",
+    "فمجموعة الحل ح."
+   ],
+   "why": [
+    "في قيم تحقق.",
+    "الفترة غلط.",
+    "الفترة غلط."
+   ]
+  },
+  {
+   "id": "q21",
+   "text": "حل <span class='math'>(س − ٤)<sup>٢</sup> > ٠</span>:",
+   "choices": [
+    "<span class='math'>ح − {٤}</span>",
+    "<span class='math'>ح</span>",
+    "<span class='math'>{٤}</span>",
+    "<span class='math'>∅</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "مربع كامل",
+   "bookRef": "ص ٢٨",
+   "hint": "المربع = ٠ عند ٤ فقط.",
+   "solution": [
+    "المربع موجب لكل س ≠ ٤ ويساوي صفرًا عند ٤",
+    "فمجموعة الحل ح − {٤}."
+   ],
+   "why": [
+    "بتساوي صفرًا عند ٤.",
+    "{٤} بتخلي المربع = ٠.",
+    "في قيم كتير تحقق."
+   ]
+  },
+  {
+   "id": "q22",
+   "text": "متباينة حلها <span class='math'>]−∞، ١[ ∪ ]٤، ∞[</span> هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> − ٥س + ٤ > ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٥س + ٤ < ٠</span>",
+    "<span class='math'>−س<sup>٢</sup> + ٥س − ٤ > ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + ٥س + ٤ < ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "من الحل للمتباينة",
+   "bookRef": "ص ٢٩",
+   "hint": "الجذران ١ و ٤.",
+   "solution": [
+    "س² − ٥س + ٤ = (س − ١)(س − ٤)",
+    "موجبة خارج الجذرين."
+   ],
+   "why": [
+    "دي إشارة الأصغر من.",
+    "معامل س تربيع سالب فالحل بين الجذرين.",
+    "الجذور بإشارة غلط."
+   ]
+  },
+  {
+   "id": "q23",
+   "text": "أصغر قيمة صحيحة تحقق <span class='math'>س<sup>٢</sup> > ٤</span> هي:",
+   "choices": [
+    "<span class='math'>٣</span>",
+    "<span class='math'>٢</span>",
+    "<span class='math'>−٢</span>",
+    "<span class='math'>٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "قيم صحيحة",
+   "bookRef": "ص ٢٩",
+   "hint": "الحل خارج ]−٢، ٢[.",
+   "solution": [
+    "الحل ]−∞، −٢[ ∪ ]٢، ∞[",
+    "أصغر قيمة صحيحة موجبة هي ٣."
+   ],
+   "why": [
+    "٢ مش محققة لأن ٤ > ٤ غلط.",
+    "−٢ مش محققة.",
+    "٠ مش محققة."
+   ]
+  },
+  {
+   "id": "q24",
+   "text": "حل <span class='math'>س<sup>٢</sup> ≤ ٢٥</span>:",
+   "choices": [
+    "<span class='math'>[−٥، ٥]</span>",
+    "<span class='math'>]−٥، ٥[</span>",
+    "<span class='math'>[٠، ٥]</span>",
+    "<span class='math'>]−∞، ٥]</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "متباينة بسيطة",
+   "bookRef": "ص ٢٩",
+   "hint": "القوس مغلق.",
+   "solution": [
+    "س² − ٢٥ ≤ ٠",
+    "فمجموعة الحل [−٥، ٥]."
+   ],
+   "why": [
+    "القوس مغلق مع ≤.",
+    "الفترة غلط.",
+    "الفترة غلط."
+   ]
+  },
+  {
+   "id": "q25",
+   "text": "مجموعة حل <span class='math'>−س<sup>٢</sup> + ٤ < ٠</span> هي:",
+   "choices": [
+    "<span class='math'>]−∞، −٢[ ∪ ]٢، ∞[</span>",
+    "<span class='math'>]−٢، ٢[</span>",
+    "<span class='math'>ح</span>",
+    "<span class='math'>∅</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "معامل سالب",
+   "bookRef": "ص ٢٨",
+   "hint": "اضرب في −١ واقلب الإشارة.",
+   "solution": [
+    "−س² + ٤ < ٠ تعني س² > ٤",
+    "فمجموعة الحل ]−∞، −٢[ ∪ ]٢، ∞[."
+   ],
+   "why": [
+    "دي إشارة الأصغر من.",
+    "في حلول.",
+    "في حلول."
+   ]
+  },
+  {
+   "id": "q26",
+   "text": "في حل متباينة، لو ضربنا الطرفين في عدد سالب:",
+   "choices": [
+    "تنقلب إشارة المتباينة",
+    "تفضل زي ما هي",
+    "تصبح المعادلة صحيحة",
+    "مش ينفع نضرب"
+   ],
+   "answer": 0,
+   "level": "فهم",
+   "skill": "خصائص المتباينات",
+   "bookRef": "ص ٢٨",
+   "hint": "قاعدة أساسية.",
+   "solution": [
+    "الضرب في عدد سالب بيقلب إشارة المتباينة."
+   ],
+   "why": [
+    "لازم تنقلب.",
+    "دي متباينة مش معادلة.",
+    "ينفع بس مع قلب الإشارة."
+   ]
+  },
+  {
+   "id": "q27",
+   "text": "حل <span class='math'>س<sup>٢</sup> − ٢س − ٣ ≤ ٠</span>:",
+   "choices": [
+    "<span class='math'>[−١، ٣]</span>",
+    "<span class='math'>]−١، ٣[</span>",
+    "<span class='math'>]−∞، −١] ∪ [٣، ∞[</span>",
+    "<span class='math'>∅</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "قوس مغلق",
+   "bookRef": "ص ٢٩",
+   "hint": "الجذران −١ و ٣.",
+   "solution": [
+    "(س − ٣)(س + ١) ≤ ٠",
+    "فمجموعة الحل [−١، ٣]."
+   ],
+   "why": [
+    "القوس مغلق مع ≤.",
+    "دي إشارة الأكبر من.",
+    "في حلول."
+   ]
+  },
+  {
+   "id": "q28",
+   "text": "إذا كانت مجموعة حل متباينة تربيعية هي <span class='math'>ح</span>، فده معناه:",
+   "choices": [
+    "المتباينة صحيحة لكل قيمة حقيقية لـ س",
+    "المتباينة ليس لها حل",
+    "الحل قيمة واحدة",
+    "الحل فترتين"
+   ],
+   "answer": 0,
+   "level": "فهم",
+   "skill": "معنى ح",
+   "bookRef": "ص ٢٨",
+   "hint": "كل الأعداد.",
+   "solution": [
+    "ح تعني أن كل الأعداد الحقيقية تحقق المتباينة."
+   ],
+   "why": [
+    "∅ هي اللي معناها مفيش حل.",
+    "القيمة الواحدة تُكتب {س}.",
+    "الفترتين تُكتب بـ ∪."
+   ]
+  },
+  {
+   "id": "q29",
+   "text": "حل <span class='math'>س(س − ٦) < ٠</span>:",
+   "choices": [
+    "<span class='math'>]٠، ٦[</span>",
+    "<span class='math'>]−∞، ٠[ ∪ ]٦، ∞[</span>",
+    "<span class='math'>]−٦، ٠[</span>",
+    "<span class='math'>ح</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "من التحليل",
+   "bookRef": "ص ٢٩",
+   "hint": "الجذران ٠ و ٦.",
+   "solution": [
+    "الجذران ٠ و ٦ والدالة سالبة بينهما."
+   ],
+   "why": [
+    "دي إشارة الأكبر من.",
+    "الجذور بإشارة غلط.",
+    "في جذور حقيقية."
+   ]
+  },
+  {
+   "id": "q30",
+   "text": "أي متباينة حلها <span class='math'>∅</span>؟",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> + ٩ < ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٩ < ٠</span>",
+    "<span class='math'>س<sup>٢</sup> > ٠</span>",
+    "<span class='math'>س<sup>٢</sup> ≤ ٩</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "مقارنة",
+   "bookRef": "ص ٢٩",
+   "hint": "س² + ٩ دائمًا موجب.",
+   "solution": [
+    "س² + ٩ ≥ ٩ > ٠ لكل س",
+    "فلا يمكن أن يكون أصغر من صفر."
+   ],
+   "why": [
+    "حلها ]−٣، ٣[.",
+    "حلها ح − {٠}.",
+    "حلها [−٣، ٣]."
+   ]
+  },
+  {
+   "id": "q31",
+   "text": "حل <span class='math'>س<sup>٢</sup> − ٩ > ٠</span>:",
+   "choices": [
+    "<span class='math'>]−∞، −٣[ ∪ ]٣، ∞[</span>",
+    "<span class='math'>]−٣، ٣[</span>",
+    "<span class='math'>]٣، ∞[</span>",
+    "<span class='math'>[−٣، ٣]</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "من التحليل",
+   "bookRef": "ص ٢٩",
+   "hint": "خارج الجذرين.",
+   "solution": [
+    "الجذران ±٣ والدالة موجبة خارجهما."
+   ],
+   "why": [
+    "دي إشارة الأصغر من.",
+    "نسيت الجذر السالب.",
+    "القوس والمتباينة غلط."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+/* ==========================================================================
+   math-t1 — pages.css
+   صفحات: البداية، الفهرس، مكتبة الرسومات.
+   ========================================================================== */
+
+/* ---------- صفحة البداية ---------- */
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: 26px;
+  align-items: center;
+  padding: 34px 0 10px;
+}
+.home-hero h1 { margin-bottom: 12px; }
+.home-hero .lead { max-width: 46ch; }
+.hh-art {
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-lg);
+  padding: 14px;
+}
+.hero-svg { width: 100%; height: auto; }
+
+.home-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin: 30px 0 10px;
+}
+.feat { padding: 18px; }
+.feat-icon {
+  display: inline-grid; place-items: center;
+  width: 42px; height: 42px;
+  border-radius: 12px;
+  background: var(--primary-soft);
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.feat h3 { font-size: 16.5px; margin: 0 0 4px; }
+
+/* ---------- صفحة الفهرس ---------- */
+.lib-summary { margin-top: 26px; }
+.lib-summary h1 { font-size: clamp(22px, 3.6vw, 30px); }
+
+.unit-block { margin-top: 30px; }
+.unit-head {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--line);
+}
+.unit-head h2 { margin: 0; font-size: clamp(19px, 3vw, 23px); }
+.unit-no {
+  width: 38px; height: 38px; flex: 0 0 38px;
+  display: grid; place-items: center;
+  border-radius: 12px;
+  background: linear-gradient(150deg, var(--primary), var(--accent));
+  color: #fff;
+  font-family: var(--font-head); font-weight: 700;
+}
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+.lesson-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  border-radius: var(--r);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--ink);
+  text-decoration: none;
+  clip-path: polygon(16px 0, 100% 0, 100% 100%, 0 100%, 0 16px);
+  transition: transform .14s, box-shadow .14s, border-color .14s;
+}
+.lesson-card.is-built:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--primary) 45%, var(--line));
+  box-shadow: var(--shadow-lg);
+  text-decoration: none;
+}
+.lesson-card h3 { font-size: 16.5px; margin: 0; line-height: 1.5; }
+.lc-id {
+  font-family: var(--font-num);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: .02em;
+}
+.lc-en {
+  direction: ltr; text-align: right;
+  font-size: 12px; color: var(--ink-3); font-style: italic;
+}
+.lc-foot { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.lesson-card.is-soon {
+  background: var(--surface-2);
+  box-shadow: none;
+  border-style: dashed;
+  color: var(--ink-2);
+}
+.lesson-card.is-soon h3 { color: var(--ink-2); }
+
+/* ---------- مكتبة الرسومات ---------- */
+.figs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+  margin: 22px 0 40px;
+}
+
+/* ---------- كارت الطباعة ---------- */
+#print-card { display: none; }
+
+@media print {
+  body.print-card .site-header,
+  body.print-card .site-footer,
+  body.print-card .lesson-shell,
+  body.print-card .player-dock,
+  body.print-card .focus-timer,
+  body.print-card .wrap > .lesson-hero { display: none !important; }
+  body.print-card #print-card {
+    display: block !important;
+    color: #000;
+  }
+  body.print-card #print-card .law-sheet { border: 0; padding: 0; }
+  body.print-card #print-card .law-sheet li { font-size: 13pt; }
+}
+
+@media (max-width: 860px) {
+  .home-hero { grid-template-columns: 1fr; padding-top: 22px; }
+  .hh-art { order: -1; max-width: 420px; margin-inline: auto; }
+  .figs-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .lesson-grid { grid-template-columns: 1fr; }
+  .unit-head { flex-wrap: wrap; }
+}

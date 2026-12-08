@@ -1,0 +1,755 @@
+{
+ "id": "1-1",
+ "unit": 1,
+ "unitTitle": "الجبر والعلاقات والدوال",
+ "title": "مقدمة عن الأعداد المركبة",
+ "titleEn": "Complex Numbers",
+ "bookPages": "٤ – ٩",
+ "minutes": 30,
+ "objectives": [
+  "تفهم ليه محتاجين مجموعة أعداد جديدة بعد الأعداد الحقيقية.",
+  "تعرف العدد التخيلي ت وخواصه، وتحسب قوى ت بسهولة.",
+  "تكتب العدد المركب وتحدد جزأه الحقيقي والتخيلي.",
+  "تحل معادلة مربعها عدد سالب، وتستخدم تساوي عددين مركبين.",
+  "تجمع وتضرب وتقسم الأعداد المركبة، وتستخدم العدد المترافق."
+ ],
+ "narration": [
+  {
+   "n": "n1",
+   "title": "ليه محتاجين أعداد جديدة؟",
+   "audio": "audio/1-1/n1.mp3",
+   "dur": "33.52"
+  },
+  {
+   "n": "n2",
+   "title": "توسّع نظم الأعداد والمعادلة س² + ١ = ٠",
+   "audio": "audio/1-1/n2.mp3",
+   "dur": "44.00"
+  },
+  {
+   "n": "n3",
+   "title": "لمحة تاريخية: الجبر والخوارزمي",
+   "audio": "audio/1-1/n3.mp3",
+   "dur": "36.64"
+  },
+  {
+   "n": "n4",
+   "title": "العدد التخيلي ت",
+   "audio": "audio/1-1/n4.mp3",
+   "dur": "36.20"
+  },
+  {
+   "n": "n5",
+   "title": "قوى العدد ت",
+   "audio": "audio/1-1/n5.mp3",
+   "dur": "39.68"
+  },
+  {
+   "n": "n6",
+   "title": "القاعدة العامة لقوى ت",
+   "audio": "audio/1-1/n6.mp3",
+   "dur": "42.28"
+  },
+  {
+   "n": "n7",
+   "title": "العدد المركب وجزآه",
+   "audio": "audio/1-1/n7.mp3",
+   "dur": "40.12"
+  },
+  {
+   "n": "n8",
+   "title": "حل معادلة جذرها سالب",
+   "audio": "audio/1-1/n8.mp3",
+   "dur": "45.00"
+  },
+  {
+   "n": "n9",
+   "title": "تساوي عددين مركبين",
+   "audio": "audio/1-1/n9.mp3",
+   "dur": "26.60"
+  },
+  {
+   "n": "n10",
+   "title": "العمليات على الأعداد المركبة",
+   "audio": "audio/1-1/n10.mp3",
+   "dur": "34.64"
+  },
+  {
+   "n": "n11",
+   "title": "العددان المترافقان",
+   "audio": "audio/1-1/n11.mp3",
+   "dur": "34.52"
+  },
+  {
+   "n": "n12",
+   "title": "قسمة الأعداد المركبة",
+   "audio": "audio/1-1/n12.mp3",
+   "dur": "35.00"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "قبل ما نبدأ: ليه محتاجين أعداد جديدة؟",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n1",
+     "html": "<p>إحنا بنوسّع مجموعات الأعداد كل ما نحتاج حلول لمعادلات جديدة. بدأنا بالأعداد الطبيعية <span class='math'>ط = {٠، ١، ٢، ٣، …}</span> اللي بنعدّ بيها، وبعدين ضفنا الأعداد السالبة فبقى عندنا الأعداد الصحيحة <span class='math'>ص</span>، ثم الكسور فبقى عندنا الأعداد النسبية <span class='math'>ن</span>، ثم الأعداد غير النسبية زي <span class='math'>√٢</span> و <span class='math'>π</span>، وكل دول مع بعض بيكوّنوا الأعداد الحقيقية <span class='math'>ح</span>.</p><p>كل نظام جديد بيطلع لما النظام اللي قبله يعجز عن حل معادلة. والسؤال هنا: هل <span class='math'>ح</span> كفاية؟</p>"
+    },
+    {
+     "type": "para",
+     "narr": "n2",
+     "html": "<p>سبق أن درستَ نظمًا مختلفة للأعداد، وهي نظام الأعداد الطبيعية «ط» ونظام الأعداد الصحيحة «ص» ونظام الأعداد النسبية «ن» وغير النسبية، وأخيرًا نظام الأعداد الحقيقية «ح». ورأينا أن أي نظام ينشأ كتوسّع للنظام الذي يسبقه لحل معادلات جديدة لم تكن قابلة للحل في النظام السابق.</p><p>وإذا تأملنا المعادلة <span class='math'>س<sup>٢</sup> + ١ = ٠</span> نجد أنها غير قابلة للحل في <span class='math'>ح</span>، إذ لا يوجد عدد حقيقي مربعه يساوي <span class='math'>(−١)</span> يحقق المعادلة؛ لذا كان من الضروري التفكير في مجموعة جديدة من الأعداد لحل هذا النوع من المعادلات، وتسمى <b>مجموعة الأعداد المركبة</b>.</p>"
+    },
+    {
+     "type": "figure",
+     "src": "images/1-1/parabola.png",
+     "alt": "منحنى الدالة ص = س تربيع + ١ لا يقطع محور السينات",
+     "caption": "منحنى الدالة ص = س<sup>٢</sup> + ١ لا يقطع محور السينات؛ وبذلك لا يكون للمعادلة س<sup>٢</sup> + ١ = ٠ حلول حقيقية.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٤"
+    },
+    {
+     "type": "callout",
+     "variant": "history",
+     "narr": "n3",
+     "title": "لمحة تاريخية: كلمة «الجبر»",
+     "html": "<p>«الجبر» كلمة عربية استخدمها <b>محمد بن موسى الخوارزمي</b> (القرن التاسع الميلادي) في عصره الخليفة العباسي المأمون، في كتابه «الجبر والمقابلة»، ووضع فيه طرقًا لحل المعادلات، وبذلك يُعدّ الخوارزمي مؤسس علم الجبر بعد أن كان الجبر جزءًا من الحساب.</p><p>وقد تُرجم الكتاب إلى اللغات الأوروبية بعنوان «الجبر» (algebra)، ومنها أُخذت الكلمة. والجذر هو الذي نرمز له حاليًا بالرمز <span class='math'>√</span>. ومن أشهر من عمل في حل معادلات الدرجة الثالثة <b>عمر الخيام</b>.</p><p>وقد وصل علم الجبر حاليًا إلى درجة كبيرة من التطور مع كيانات رياضية جديدة مثل: المجموعات، والمصفوفات، والمتجهات وغيرها.</p>"
+    },
+    {
+     "type": "figure",
+     "src": "images/1-1/unit-map.png",
+     "alt": "مخطط تنظيمي للوحدة الأولى: الجبر والعلاقات والدوال",
+     "caption": "مخطط تنظيمي للوحدة الأولى يبين كيف تتفرع دروسها من فكرة الدالة والمعادلة.",
+     "source": "كتاب الرياضيات — ص ٣"
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "دروس الوحدة الأولى وأدواتها",
+     "html": "<p><b>الدرس (١-١):</b> مقدمة عن الأعداد المركبة · <b>الدرس (٢-١):</b> تحديد نوع جذري المعادلة التربيعية · <b>الدرس (٣-١):</b> العلاقة بين جذري معادلة الدرجة الثانية ومعاملات حدودها · <b>الدرس (٤-١):</b> إشارة الدالة · <b>الدرس (٥-١):</b> متباينات الدرجة الثانية في مجهول واحد.</p><p class='small muted mb-0'>الأدوات المستخدمة في الوحدة: آلة حاسبة علمية، ورق مربعات، حاسب آلي، برامج حاسوب رسومية.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "العدد التخيلي ت",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n4",
+     "html": "<p>يُعرَّف <b>العدد التخيلي ت</b> بأنه العدد الذي مربعه يساوي <span class='math'>(−١)</span>، أي أن <span class='math'>ت<sup>٢</sup> = −١</span>، وله الخاصية <span class='math'><span class='surd'><span class='rad'>√</span><span class='under'>−أ</span></span> = ت<span class='surd'><span class='rad'>√</span><span class='under'>أ</span></span></span> لكل <span class='math'>أ ∈ ح<sup>+</sup></span>.</p><p>وتُسمى الأعداد التي على الصورة <span class='math'>٢ت</span>، <span class='math'>−٥ت</span>، <span class='math'>٣<span class='surd'><span class='rad'>√</span><span class='under'>٦</span></span>ت</span> بالأعداد التخيلية. بذلك نكتب:</p>"
+    },
+    {
+     "type": "math",
+     "html": "<span class='eq-line'><span class='surd'><span class='rad'>√</span><span class='under'>−٤</span></span> = <span class='surd'><span class='rad'>√</span><span class='under'>٤</span></span> ت = ٢ت</span><span class='eq-line'><span class='surd'><span class='rad'>√</span><span class='under'>−٦</span></span> = <span class='surd'><span class='rad'>√</span><span class='under'>٦</span></span> ت</span><span class='eq-line'><span class='surd'><span class='rad'>√</span><span class='under'>−٩</span></span> = ٣ت &nbsp;،&nbsp; <span class='surd'><span class='rad'>√</span><span class='under'>−٢٥</span></span> = ٥ت</span>",
+     "caption": "أمثلة على كتابة الجذر التربيعي لعدد سالب بدلالة ت."
+    },
+    {
+     "type": "callout",
+     "variant": "tip",
+     "title": "الرمز",
+     "html": "<p>يُرمز للعدد التخيلي بالرمز <span class='math'>ت</span>، ويُكتب الجزء التخيلي في العدد المركب على الصورة <span class='math'>ب ت</span>. وخد بالك: <span class='math'>ت</span> هنا رمز، مش متغير بنحسبه.</p>"
+    },
+    {
+     "type": "activity",
+     "title": "جرّب بنفسك",
+     "items": [
+      "اكتب في أبسط صورة: <span class='math'><span class='surd'><span class='rad'>√</span><span class='under'>−١٦</span></span></span>",
+      "اكتب في أبسط صورة: <span class='math'><span class='surd'><span class='rad'>√</span><span class='under'>−٤٩</span></span></span>",
+      "اكتب في أبسط صورة: <span class='math'><span class='surd'><span class='rad'>√</span><span class='under'>−٧</span></span></span>"
+     ],
+     "note": "الإجابات: ٤ت ، ٧ت ، √٧ ت."
+    },
+    {
+     "type": "callout",
+     "variant": "warn",
+     "title": "تفكير ناقد",
+     "html": "<p>إذا كان أ، ب عددين حقيقيين سالبين، فهل من الممكن أن يكون <span class='math'><span class='surd'><span class='rad'>√</span><span class='under'>أ</span></span> × <span class='surd'><span class='rad'>√</span><span class='under'>ب</span></span> = <span class='surd'><span class='rad'>√</span><span class='under'>أب</span></span></span>؟ فسّر ذلك بمثال عددي.</p><p class='small mb-0'><b>الإجابة:</b> لا. مثال: <span class='math'><span class='surd'><span class='rad'>√</span><span class='under'>−٤</span></span> × <span class='surd'><span class='rad'>√</span><span class='under'>−٩</span></span> = ٢ت × ٣ت = ٦ت<sup>٢</sup> = −٦</span>، بينما <span class='math'><span class='surd'><span class='rad'>√</span><span class='under'>(−٤)(−٩)</span></span> = <span class='surd'><span class='rad'>√</span><span class='under'>٣٦</span></span> = ٦</span>. الخاصية دي بتشتغل مع الأعداد الموجبة بس.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "قوى العدد ت",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n5",
+     "html": "<p>العدد <span class='math'>ت</span> يحقق قوانين الأسس التي سبق لك دراستها، ويمكن التعبير عن القوى المختلفة للعدد <span class='math'>ت</span> كالآتي:</p>"
+    },
+    {
+     "type": "table",
+     "head": [
+      "القوة",
+      "التبسيط",
+      "الناتج"
+     ],
+     "rows": [
+      [
+       "<span class='math'>ت<sup>١</sup></span>",
+       "—",
+       "<span class='math'>ت</span>"
+      ],
+      [
+       "<span class='math'>ت<sup>٢</sup></span>",
+       "—",
+       "<span class='math'>−١</span>"
+      ],
+      [
+       "<span class='math'>ت<sup>٣</sup></span>",
+       "<span class='math'>ت<sup>٢</sup> × ت</span>",
+       "<span class='math'>−١ × ت = −ت</span>"
+      ],
+      [
+       "<span class='math'>ت<sup>٤</sup></span>",
+       "<span class='math'>ت<sup>٢</sup> × ت<sup>٢</sup></span>",
+       "<span class='math'>−١ × −١ = ١</span>"
+      ],
+      [
+       "<span class='math'>ت<sup>٥</sup></span>",
+       "<span class='math'>ت<sup>٤</sup> × ت</span>",
+       "<span class='math'>١ × ت = ت</span>"
+      ]
+     ],
+     "caption": "لاحظ إن القوى بتتكرر كل ٤: ت ، −١ ، −ت ، ١."
+    },
+    {
+     "type": "callout",
+     "variant": "book",
+     "narr": "n6",
+     "title": "وبوجه عام",
+     "html": "<p class='math' style='font-size:1.12em'>ت<sup>٤ن</sup> = ١ &nbsp;،&nbsp; ت<sup>٤ن+١</sup> = ت &nbsp;،&nbsp; ت<sup>٤ن+٢</sup> = −١ &nbsp;،&nbsp; ت<sup>٤ن+٣</sup> = −ت &nbsp; حيث ن ∈ ص</p><p class='small mb-0'>الطريقة العملية: اقسم الأس على ٤ وخد الباقي — باقي ٠ يعني ١، باقي ١ يعني ت، باقي ٢ يعني −١، باقي ٣ يعني −ت.</p>"
+    },
+    {
+     "type": "figpanel",
+     "fig": "powersCycle",
+     "title": "دورة قوى ت على دائرة الوحدة",
+     "hint": "دوس «الخطوة اللي بعدها»"
+    },
+    {
+     "type": "example",
+     "no": 1,
+     "title": "أوجد كلا مما يأتي في أبسط صورة",
+     "source": "الكتاب ص ٥",
+     "html": "<p class='math'>أ) ت<sup>٢٠</sup> &nbsp;&nbsp; ب) ت<sup>٤٣</sup> &nbsp;&nbsp; جـ) −ت<sup>٦١</sup> &nbsp;&nbsp; د) ت<sup>٤ن+١٩</sup> حيث ن ∈ ص</p>",
+     "steps": [
+      {
+       "math": "ت<sup>٢٠</sup> = (ت<sup>٤</sup>)<sup>٥</sup> = ١<sup>٥</sup> = ١",
+       "note": "٢٠ = ٤ × ٥، فالباقي صفر."
+      },
+      {
+       "math": "ت<sup>٤٣</sup> = (ت<sup>٤</sup>)<sup>١٠</sup> × ت<sup>٣</sup> = ١ × (−ت) = −ت",
+       "note": "٤٣ = ٤ × ١٠ + ٣، والباقي ٣ معناه −ت."
+      },
+      {
+       "math": "−ت<sup>٦١</sup> = −[(ت<sup>٤</sup>)<sup>١٥</sup> × ت] = −(١ × ت) = −ت",
+       "note": "٦١ = ٤ × ١٥ + ١، والإشارة السالبة برّه القوس."
+      },
+      {
+       "math": "ت<sup>٤ن+١٩</sup> = ت<sup>٤ن</sup> × ت<sup>١٩</sup> = ١ × ت<sup>١٩</sup> = (ت<sup>٤</sup>)<sup>٤</sup> × ت<sup>٣</sup> = ١ × (−ت) = −ت",
+       "note": "١٩ = ٤ × ٤ + ٣."
+      }
+     ],
+     "answer": "١ &nbsp;،&nbsp; −ت &nbsp;،&nbsp; −ت &nbsp;،&nbsp; −ت"
+    },
+    {
+     "type": "activity",
+     "title": "دورك أن تحل",
+     "items": [
+      "<span class='math'>ت<sup>٢٤</sup></span>",
+      "<span class='math'>ت<sup>٧٣</sup></span>",
+      "<span class='math'>ت<sup>٤٣</sup></span>",
+      "<span class='math'>ت<sup>٥١</sup></span>",
+      "<span class='math'>ت<sup>٩٩</sup></span>",
+      "<span class='math'>ت<sup>٤٢</sup></span>"
+     ],
+     "note": "الإجابات: ١ ، ت ، −ت ، −ت ، −ت ، −١."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "العدد المركب وجزآه",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n7",
+     "html": "<p>إذا كان أ، ب عددين حقيقيين فإن العدد <span class='math'>ع = أ + ب ت</span> يسمى <b>عددًا مركبًا</b>، وتسمى <span class='math'>أ</span> بالجزء الحقيقي للعدد المركب <span class='math'>ع</span>، وتسمى <span class='math'>ب ت</span> بالجزء التخيلي للعدد المركب <span class='math'>ع</span>.</p><p>وإذا كانت <span class='math'>ب = ٠</span> فإن العدد <span class='math'>ع = أ</span> يكون حقيقيًا، وإذا كانت <span class='math'>أ = ٠</span> فإن العدد <span class='math'>ع = ب ت</span> يكون تخيليًا حيث <span class='math'>ب ≠ صفر</span>.</p>"
+    },
+    {
+     "type": "figure",
+     "src": "images/1-1/complex-number-parts.png",
+     "alt": "العدد المركب أ + ب ت وجزآه الحقيقي والتخيلي",
+     "caption": "العدد المركب <span class='math'>أ + ب ت</span>: الجزء الحقيقي هو <span class='math'>أ</span>، والجزء التخيلي هو <span class='math'>ب ت</span>.",
+     "source": "الكتاب ص ٥"
+    },
+    {
+     "type": "figure",
+     "src": "images/1-1/number-sets-tree.png",
+     "alt": "شجرة مجموعات الأعداد من الطبيعية إلى المركبة",
+     "caption": "الشكل التالي يبين مجموعات الأعداد التي تُشكّل جزءًا من نظام الأعداد المركبة.",
+     "source": "الكتاب ص ٥"
+    },
+    {
+     "type": "figpanel",
+     "fig": "complexPlane",
+     "title": "تمثيل العدد المركب على المستوى",
+     "hint": "حرّك أ و ب وشوف النقطة"
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "ملاحظة",
+     "html": "<p>كل عدد حقيقي هو حالة خاصة من العدد المركب (لما <span class='math'>ب = ٠</span>)، وكل عدد تخيلي هو حالة خاصة كذلك (لما <span class='math'>أ = ٠</span>). يعني <span class='math'>ح ⊂ ع</span>.</p>"
+    },
+    {
+     "type": "terms",
+     "items": [
+      {
+       "ar": "عدد تخيلي",
+       "en": "Imaginary Number",
+       "def": "عدد على الصورة ب ت حيث ب ≠ ٠."
+      },
+      {
+       "ar": "عدد مركب",
+       "en": "Complex Number",
+       "def": "عدد على الصورة أ + ب ت حيث أ، ب حقيقيان."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "حل معادلة جذرها سالب",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n8",
+     "html": "<p>أول استخدام عملي للعدد <span class='math'>ت</span>: لما يكون مربع المجهول عددًا سالبًا. الخطوات ثابتة: اعزل <span class='math'>س<sup>٢</sup></span>، خد الجذر التربيعي، وبدّل الإشارة السالبة بـ <span class='math'>ت</span>.</p>"
+    },
+    {
+     "type": "example",
+     "no": 2,
+     "title": "حل المعادلة",
+     "source": "الكتاب ص ٦",
+     "html": "<p class='math'>٩س<sup>٢</sup> + ١٢٥ = ٦١</p>",
+     "steps": [
+      {
+       "math": "٩س<sup>٢</sup> = ٦١ − ١٢٥ = −٦٤",
+       "note": "بإضافة (−١٢٥) إلى طرفي المعادلة."
+      },
+      {
+       "math": "س<sup>٢</sup> = −<span class='frac'><span class='num'>٦٤</span><span class='den'>٩</span></span>",
+       "note": "بقسمة طرفي المعادلة على ٩."
+      },
+      {
+       "math": "س = ±<span class='surd'><span class='rad'>√</span><span class='under'><span class='frac tight'><span class='num'>٦٤</span><span class='den'>٩</span></span></span></span> × ت = ±<span class='frac'><span class='num'>٨</span><span class='den'>٣</span></span> ت",
+       "note": "بأخذ الجذر التربيعي وتعريف العدد المركب."
+      }
+     ],
+     "answer": "س = ±<span class='frac'><span class='num'>٨</span><span class='den'>٣</span></span> ت"
+    },
+    {
+     "type": "activity",
+     "title": "دورك أن تحل",
+     "items": [
+      "<span class='math'>٣س<sup>٢</sup> + ٢٧ = ٠</span>",
+      "<span class='math'>٥س<sup>٢</sup> + ٢٤٥ = ٠</span>",
+      "<span class='math'>٤س<sup>٢</sup> + ١٠٠ = ٧٥</span>"
+     ],
+     "note": "الإجابات: س = ±٣ت ، س = ±٧ت ، س = ±<span class='frac'><span class='num'>٥</span><span class='den'>٢</span></span>ت."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "تساوي عددين مركبين",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n9",
+     "html": "<p>يتساوى العددان المركبان إذا وفقط إذا تساوى الجزءان الحقيقيان وتساوى الجزءان التخيليان، والعكس صحيح.</p><p>إذا كان: <span class='math'>أ + ب ت = جـ + د ت</span> فإن: <span class='math'>أ = جـ</span> ، <span class='math'>ب = د</span>.</p>"
+    },
+    {
+     "type": "example",
+     "no": 3,
+     "title": "أوجد قيمتي س، ص اللتين تحققان المعادلة",
+     "source": "الكتاب ص ٦",
+     "html": "<p class='math'>٢س − ص + (س − ٢ص)ت = ٥ + ت</p><p class='small muted mb-0'>حيث س، ص ∈ ح، و ت<sup>٢</sup> = −١.</p>",
+     "steps": [
+      {
+       "math": "٢س − ص = ٥",
+       "note": "بمساواة الجزأين الحقيقيين أحدهما بالآخر."
+      },
+      {
+       "math": "س − ٢ص = ١",
+       "note": "بمساواة الجزأين التخيليين أحدهما بالآخر."
+      },
+      {
+       "math": "س = ٣ ، ص = ١",
+       "note": "بحل المعادلتين معًا: من الثانية س = ١ + ٢ص، وبالتعويض ٢(١ + ٢ص) − ص = ٥ ⟹ ٣ص = ٣."
+      }
+     ],
+     "answer": "س = ٣ ، ص = ١"
+    },
+    {
+     "type": "activity",
+     "title": "دورك أن تحل",
+     "items": [
+      "<span class='math'>(٢س + ١) + ٤ص ت = ٥ − ١٢ ت</span>",
+      "<span class='math'>٢س − ٣ + (٣ص + ١)ت = ٧ + ١٠ ت</span>"
+     ],
+     "note": "الإجابات: (أ) س = ٢، ص = −٣ &nbsp;·&nbsp; (ب) س = ٥، ص = ٣."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "العمليات على الأعداد المركبة",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n10",
+     "html": "<p>يمكن استخدام خواص الإبدال والتجميع والتوزيع عند جمع أو ضرب الأعداد المركبة، كما توضح ذلك الأمثلة التالية. القاعدة الحاكمة: عامل <span class='math'>ت</span> كأنه رمز، وأي <span class='math'>ت<sup>٢</sup></span> تبدّله بـ <span class='math'>−١</span> في الآخر.</p>"
+    },
+    {
+     "type": "example",
+     "no": 4,
+     "title": "أوجد في أبسط صورة ناتج كل مما يأتي",
+     "source": "الكتاب ص ٧",
+     "html": "<p class='math'>أ) (٧ − ٤ت) + (٢ + ت) &nbsp;&nbsp;&nbsp; ب) (٢ + ٣ت)(٣ − ٤ت)</p>",
+     "steps": [
+      {
+       "math": "(٧ − ٤ت) + (٢ + ت) = (٧ + ٢) + (−٤ + ١)ت",
+       "note": "(أ) باستخدام خاصيتي الإبدال والتجميع."
+      },
+      {
+       "math": "= ٩ − ٣ت",
+       "note": "(أ) بالتبسيط."
+      },
+      {
+       "math": "(٢ + ٣ت)(٣ − ٤ت) = ٢(٣ − ٤ت) + ٣ت(٣ − ٤ت)",
+       "note": "(ب) باستخدام خاصية التوزيع."
+      },
+      {
+       "math": "= ٦ − ٨ت + ٩ت − ١٢ت<sup>٢</sup>",
+       "note": "(ب) بفك الأقواس."
+      },
+      {
+       "math": "= ٦ − ٨ت + ٩ت + ١٢",
+       "note": "(ب) حيث ت<sup>٢</sup> = −١."
+      },
+      {
+       "math": "= ١٨ + ت",
+       "note": "(ب) بالتبسيط: (٦ + ١٢) + (−٨ + ٩)ت."
+      }
+     ],
+     "answer": "أ) ٩ − ٣ت &nbsp;&nbsp; ب) ١٨ + ت"
+    },
+    {
+     "type": "activity",
+     "title": "دورك أن تحل",
+     "items": [
+      "<span class='math'>(١٢ − ٥ت) − (٧ − ٩ت)</span>",
+      "<span class='math'>(٣ − ٤ت)(٤ + ٣ت)</span>",
+      "<span class='math'>(٥ − ٦ت)(٣ + ٢ت)</span>"
+     ],
+     "note": "الإجابات: ٥ + ٤ت &nbsp;·&nbsp; ٢٤ − ٧ت &nbsp;·&nbsp; ٢٧ − ٨ت."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "العددان المترافقان",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n11",
+     "html": "<p>العددان المركبان <span class='math'>أ + ب ت</span> ، <span class='math'>أ − ب ت</span> يسميان بالعددين المترافقين، فمثلًا <span class='math'>٤ − ٣ت</span> ، <span class='math'>٤ + ٣ت</span> عددان مترافقان، حيث:</p><p class='math'>(١) (٤ − ٣ت)(٤ + ٣ت) = (٤)<sup>٢</sup> − (٣ت)<sup>٢</sup> = ١٦ − ٩ت<sup>٢</sup> = ١٦ − ٩(−١) = ٢٥ &nbsp; (الناتج عدد حقيقي)</p><p class='math'>(٢) (٤ − ٣ت) + (٤ + ٣ت) = ٨ &nbsp; (الناتج عدد حقيقي)</p>"
+    },
+    {
+     "type": "figpanel",
+     "fig": "conjugate",
+     "title": "العدد ومترافقه على المستوى",
+     "hint": "غيّر أ و ب"
+    },
+    {
+     "type": "callout",
+     "variant": "tip",
+     "title": "قاعدة سريعة",
+     "html": "<p><span class='math'>(أ + ب ت)(أ − ب ت) = أ<sup>٢</sup> + ب<sup>٢</sup></span> — يعني مجموع مربعين، مش الفرق بينهم. ده أكتر خطأ بيتكرر.</p>"
+    },
+    {
+     "type": "callout",
+     "variant": "warn",
+     "title": "تفكير ناقد",
+     "html": "<p>هل بالضرورة أن يكون مجموع العددين المترافقين عددًا حقيقيًا دائمًا؟ وهل بالضرورة أن يكون حاصل ضربهما عددًا حقيقيًا دائمًا؟ فسّر ذلك.</p><p class='small mb-0'><b>الإجابة:</b> نعم في الحالتين. المجموع <span class='math'>(أ + ب ت) + (أ − ب ت) = ٢أ</span>، والضرب <span class='math'>أ<sup>٢</sup> + ب<sup>٢</sup></span>، وكلاهما عدد حقيقي لأن أ، ب حقيقيان.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "قسمة الأعداد المركبة",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n12",
+     "html": "<p>القسمة على عدد مركب معناها: نخلص من <span class='math'>ت</span> في المقام. والطريقة واحدة دايمًا: اضرب البسط والمقام في <b>مرافق المقام</b>، فيتحول المقام إلى عدد حقيقي.</p>"
+    },
+    {
+     "type": "example",
+     "no": 5,
+     "title": "أوجد قيمتي س، ص اللتين تحققان المعادلة",
+     "source": "الكتاب ص ٨",
+     "html": "<p class='math'><span class='frac'><span class='num'>(٢ + ت)(٢ − ت)</span><span class='den'>٣ + ٤ت</span></span> = س + ت ص</p>",
+     "steps": [
+      {
+       "math": "<span class='frac'><span class='num'>٤ − ت<sup>٢</sup></span><span class='den'>٣ + ٤ت</span></span> = س + ت ص",
+       "note": "بفك الأقواس في البسط."
+      },
+      {
+       "math": "= <span class='frac'><span class='num'>٤ + ١</span><span class='den'>٣ + ٤ت</span></span> × <span class='frac'><span class='num'>٣ − ٤ت</span><span class='den'>٣ − ٤ت</span></span> = س + ت ص",
+       "note": "بضرب البسط والمقام في مرافق المقام (٣ − ٤ت)."
+      },
+      {
+       "math": "= <span class='frac'><span class='num'>٥(٣ − ٤ت)</span><span class='den'>٢٥</span></span> = س + ت ص",
+       "note": "بالتبسيط: المقام ٣<sup>٢</sup> + ٤<sup>٢</sup> = ٢٥."
+      },
+      {
+       "math": "<span class='frac'><span class='num'>٣</span><span class='den'>٥</span></span> − <span class='frac'><span class='num'>٤</span><span class='den'>٥</span></span> ت = س + ت ص",
+       "note": "بقسمة البسط على ٥."
+      },
+      {
+       "math": "س = <span class='frac'><span class='num'>٣</span><span class='den'>٥</span></span> ، ص = −<span class='frac'><span class='num'>٤</span><span class='den'>٥</span></span>",
+       "note": "بتطبيق تساوي عددين مركبين."
+      }
+     ],
+     "answer": "س = <span class='frac'><span class='num'>٣</span><span class='den'>٥</span></span> ، ص = −<span class='frac'><span class='num'>٤</span><span class='den'>٥</span></span>"
+    },
+    {
+     "type": "activity",
+     "title": "دورك أن تحل",
+     "items": [
+      "<span class='math'><span class='frac'><span class='num'>٤ − ٦ت</span><span class='den'>٢ت</span></span></span>",
+      "<span class='math'><span class='frac'><span class='num'>٢٦</span><span class='den'>٣ − ٤ت</span></span></span>",
+      "<span class='math'><span class='frac'><span class='num'>٢ − ت</span><span class='den'>٣ − ت</span></span></span>",
+      "<span class='math'><span class='frac'><span class='num'>٥ − ٢ت</span><span class='den'>٣ + ٤ت</span></span></span>"
+     ],
+     "note": "الإجابات: −٣ − ٢ت &nbsp;·&nbsp; <span class='frac'><span class='num'>٧٨</span><span class='den'>٢٥</span></span> + <span class='frac'><span class='num'>١٠٤</span><span class='den'>٢٥</span></span>ت &nbsp;·&nbsp; <span class='frac'><span class='num'>٧</span><span class='den'>١٠</span></span> − <span class='frac'><span class='num'>١</span><span class='den'>١٠</span></span>ت &nbsp;·&nbsp; <span class='frac'><span class='num'>٧</span><span class='den'>٢٥</span></span> − <span class='frac'><span class='num'>٢٦</span><span class='den'>٢٥</span></span>ت."
+    },
+    {
+     "type": "example",
+     "no": 6,
+     "title": "تطبيق: شدة التيار الكهربي",
+     "source": "الكتاب ص ٨",
+     "html": "<p>أوجد شدة التيار الكهربي الكلي المار في مقاومتين متصلتين على التوازي في دائرة كهربية مغلقة، إذا كانت شدة التيار في المقاومة الأولى <span class='math'>٥ − ٣ت</span> أمبير وفي المقاومة الثانية <span class='math'>٢ + ت</span> أمبير (علمًا بأن شدة التيار الكلية تساوي مجموع شدتي التيار المار في المقاومتين).</p>",
+     "steps": [
+      {
+       "math": "شدة التيار الكلية = (٥ − ٣ت) + (٢ + ت)",
+       "note": "لأن شدة التيار الكلية = مجموع شدتي التيار في المقاومتين."
+      },
+      {
+       "math": "= (٥ + ٢) + (−٣ + ١)ت",
+       "note": "بجمع الأجزاء الحقيقية والأجزاء التخيلية."
+      },
+      {
+       "math": "= ٧ − ٢ت أمبير",
+       "note": "بالتبسيط."
+      }
+     ],
+     "answer": "٧ − ٢ت أمبير"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "تطبيقات من الحياة",
+   "blocks": [
+    {
+     "type": "callout",
+     "variant": "tip",
+     "title": "فين بنشوف الأعداد المركبة في الواقع؟",
+     "html": "<ul><li><b>الكهرباء والتيار المتردد:</b> المقاومة والمفاعلة الحثية والسعوية بتتجمع في عدد مركب اسمه «المعاوقة»، والجمع والطرح اللي عملناه في مثال ٦ هو نفس الحساب اللي بيستخدمه مهندس الكهرباء.</li><li><b>الإشارات والاتصالات:</b> الموجات بتتوصف بعدد مركب فيه مقدار (السعة) وزاوية (الطور)، وضرب الأعداد المركبة بيلف الموجة.</li><li><b>الرسومات الحاسوبية:</b> تدوير أي شكل على الشاشة بيتنفذ بضرب إحداثياته في عدد مركب على دائرة الوحدة.</li><li><b>هندسة الطيران والسيارات:</b> اتزان الأجسام واهتزازاتها بيتحل بجذور معادلات، ولو الجذور مركبة معناها إن الحركة بتتهدأ بالتدريج.</li></ul>"
+    },
+    {
+     "type": "para",
+     "html": "<p>يعني اللي بتتعلمه دلوقتي مش لعبة رموز: العدد المركب هو اللغة اللي بتوصف بيها أي حاجة ليها <b>مقدار واتجاه</b> في نفس الوقت.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "خلاصة الدرس وأخطاء شائعة",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<figure class='figure'><svg viewBox='0 0 360 190' role='img' aria-label='خريطة صغيرة للدرس'><defs><marker id='ar' markerWidth='8' markerHeight='8' refX='6' refY='3' orient='auto'><path d='M0 0 L6 3 L0 6 z' fill='var(--accent)'/></marker></defs><g font-family='var(--font-body)' font-size='11'><rect x='230' y='14' width='112' height='34' rx='10' fill='var(--primary-soft)' stroke='var(--primary)'/><text x='286' y='35' text-anchor='middle' fill='var(--ink)'>العدد التخيلي ت</text><rect x='230' y='78' width='112' height='34' rx='10' fill='var(--primary-soft)' stroke='var(--primary)'/><text x='286' y='99' text-anchor='middle' fill='var(--ink)'>العدد المركب أ+بت</text><rect x='230' y='142' width='112' height='34' rx='10' fill='var(--accent-soft)' stroke='var(--accent)'/><text x='286' y='163' text-anchor='middle' fill='var(--ink)'>العمليات والقسمة</text><rect x='18' y='78' width='112' height='34' rx='10' fill='var(--surface-2)' stroke='var(--line-strong)'/><text x='74' y='99' text-anchor='middle' fill='var(--ink)'>المعادلات</text><line x1='286' y1='48' x2='286' y2='76' stroke='var(--accent)' stroke-width='2' marker-end='url(#ar)'/><line x1='286' y1='112' x2='286' y2='140' stroke='var(--accent)' stroke-width='2' marker-end='url(#ar)'/><line x1='228' y1='95' x2='134' y2='95' stroke='var(--accent)' stroke-width='2' marker-end='url(#ar)'/></g></svg><figcaption>مسار الدرس: ت يبني العدد المركب، والعدد المركب بيدخل في المعادلات والعمليات.</figcaption></figure>"
+    },
+    {
+     "type": "callout",
+     "variant": "warn",
+     "title": "أخطاء شائعة خد بالك منها",
+     "html": "<ul><li><span class='math'>ت<sup>٢</sup> = −١</span> مش <span class='math'>١</span>. أي <span class='math'>ت<sup>٢</sup></span> في الناتج لازم تتحول فورًا.</li><li><span class='math'><span class='surd'><span class='rad'>√</span><span class='under'>أ</span></span> × <span class='surd'><span class='rad'>√</span><span class='under'>ب</span></span> ≠ <span class='surd'><span class='rad'>√</span><span class='under'>أب</span></span></span> لو أ أو ب سالبين.</li><li><span class='math'>(أ + ب ت)(أ − ب ت) = أ<sup>٢</sup> + ب<sup>٢</sup></span> (جمع) مش فرق.</li><li>في القسمة لازم تضرب <b>البسط والمقام</b> في المرافق، مش المقام بس.</li><li>في تساوي عددين مركبين: الجزء الحقيقي بيتساوى مع الحقيقي، والتخيلي مع التخيلي.</li></ul>"
+    },
+    {
+     "type": "mount",
+     "mount": "progress"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "تمارين الكتاب (١-١)",
+   "blocks": [
+    {
+     "type": "para",
+     "html": "<p>التمارين دي من صفحة ٩ في الكتاب. حلّها بعد ما تخلص الدرس، وأي سؤال تغلط فيه بيرجعلك تاني في لوحة التقدم لحد ما تعدّيه.</p>"
+    },
+    {
+     "type": "activity",
+     "title": "١) ضع كلاً مما يأتي في أبسط صورة:",
+     "items": [
+      "أ) <span class='math'>ت<sup>٦٦</sup></span>",
+      "ب) <span class='math'>ت<sup>−٤٥</sup></span>",
+      "جـ) <span class='math'>ت<sup>٤ن+٢</sup></span>",
+      "د) <span class='math'>ت<sup>٤ن−١</sup></span>"
+     ]
+    },
+    {
+     "type": "activity",
+     "title": "٢) بسط كلاً مما يأتي:",
+     "items": [
+      "أ) <span class='math'><span class='surd'><span class='rad'>√</span><span class='under'>−١٨</span></span> × <span class='surd'><span class='rad'>√</span><span class='under'>−١٢</span></span></span>",
+      "ب) <span class='math'>٣ت(−٢ت)</span>",
+      "جـ) <span class='math'>(−٤ت)(−٦ت)</span>",
+      "د) <span class='math'>(−٢ت)<sup>٢</sup>(−٣ت)<sup>٢</sup></span>"
+     ]
+    },
+    {
+     "type": "activity",
+     "title": "٣) أوجد ناتج كلاً مما يأتي في أبسط صورة:",
+     "items": [
+      "أ) <span class='math'>(٣ + ٢ت) + (٥ − ٢ت)</span>",
+      "ب) <span class='math'>(−٢٦ − ٤ت) − (٢٠ − ٩ت)</span>",
+      "جـ) <span class='math'>(٢٠ + ٢٥ت) − (٩ − ٢٠ت)</span>"
+     ]
+    },
+    {
+     "type": "activity",
+     "title": "٤) ضع كلاً مما يأتي على صورة أ + ب ت:",
+     "items": [
+      "أ) <span class='math'>(٢ + ٣ت) − (١ − ٢ت)</span>"
+     ]
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "ملاحظة",
+     "html": "<p class='mb-0'>البند (ب) غير واضح في النسخة الممسوحة من الكتاب، فمش منقول هنا.</p>"
+    },
+    {
+     "type": "activity",
+     "title": "٥) ضع كلاً مما يأتي على صورة أ + ب ت:",
+     "items": [
+      "أ) <span class='math'><span class='frac'><span class='num'>٢</span><span class='den'>١ + ت</span></span></span>",
+      "ب) <span class='math'><span class='frac'><span class='num'>ت + ٤</span><span class='den'>ت</span></span></span>",
+      "جـ) <span class='math'><span class='frac'><span class='num'>٢ − ٣ت</span><span class='den'>٣ + ت</span></span></span>",
+      "د) <span class='math'><span class='frac'><span class='num'>(٢ + ت)(٣ − ت)</span><span class='den'>٣ − ٤ت</span></span></span>"
+     ]
+    },
+    {
+     "type": "activity",
+     "title": "٦) حل كل من المعادلات الآتية:",
+     "items": [
+      "أ) <span class='math'>٣س<sup>٢</sup> + ١٢ = ٠</span>",
+      "ب) <span class='math'>٤ص<sup>٢</sup> + ٢٠ = ٠</span>",
+      "جـ) <span class='math'>٤ع<sup>٢</sup> + ٧٢ = ٠</span>",
+      "د) <span class='math'><span class='frac'><span class='num'>٣</span><span class='den'>٥</span></span>ص<sup>٢</sup> + ١٥ = ٠</span>"
+     ]
+    },
+    {
+     "type": "example",
+     "no": 7,
+     "title": "اكتشف الخطأ",
+     "source": "الكتاب ص ٩",
+     "html": "<p>أوجد أبسط صورة للمقدار:</p><p class='math'>(٢ + ٣ت)<sup>٢</sup>(٢ − ٣ت)</p><p><strong>حل أحمد:</strong></p><p class='math'>(٢ + ٣ت)<sup>٢</sup>(٢ − ٣ت)<br>= (٢ + ٣ت)(٢ + ٣ت)(٢ − ٣ت)<br>= (٢ + ٣ت)(٤ − ٩ت<sup>٢</sup>)<br>= (٢ + ٣ت)(٤ + ٩)<br>= (٢ + ٣ت)(١٣)<br>= ٢٦ + ٣٩ت</p><p><strong>حل كريم:</strong></p><p class='math'>(٢ + ٣ت)<sup>٢</sup>(٢ − ٣ت) = (٤ + ٩ت<sup>٢</sup>)(٢ − ٣ت)<br>= (٤ − ٩)(٢ − ٣ت)<br>= −٥(٢ − ٣ت)<br>= −١٠ + ١٥ت</p><p><strong>أي الحلين صحيح؟ ولماذا؟</strong></p>",
+     "steps": [
+      {
+       "math": "(٢ + ٣ت)<sup>٢</sup> = ٤ + ١٢ت + ٩ت<sup>٢</sup> = ٤ + ١٢ت − ٩ = −٥ + ١٢ت",
+       "note": "مربع الحدين: الحد الأوسط ١٢ت هو اللي كريم نسيه."
+      },
+      {
+       "math": "(−٥ + ١٢ت)(٢ − ٣ت) = −١٠ + ١٥ت + ٢٤ت − ٣٦ت<sup>٢</sup>",
+       "note": "اضرب كل حد في كل حد."
+      },
+      {
+       "math": "= −١٠ + ٣٩ت + ٣٦ = ٢٦ + ٣٩ت",
+       "note": "لأن −٣٦ت<sup>٢</sup> = +٣٦."
+      },
+      {
+       "math": "إذن حل أحمد صح والناتج ٢٦ + ٣٩ت",
+       "note": "أحمد جمّع (٢ + ٣ت)(٢ − ٣ت) = ١٣ الأول، وكريم اعتبر (٢ + ٣ت)² = ٤ + ٩ت² ونسي ١٢ت."
+      }
+     ],
+     "badge": "تمرين ٧"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "أدوات الدرس: اختبر نفسك وذاكر",
+   "blocks": [
+    {
+     "type": "mount",
+     "mount": "quiz",
+     "mode": "quick",
+     "count": "10",
+     "title": "اختبار سريع (١٠ أسئلة عشوائية)"
+    },
+    {
+     "type": "mount",
+     "mount": "quiz",
+     "mode": "unit",
+     "count": "99",
+     "title": "اختبار شامل على الدرس كله"
+    },
+    {
+     "type": "mount",
+     "mount": "flashcards"
+    },
+    {
+     "type": "mount",
+     "mount": "lawsheet"
+    },
+    {
+     "type": "mount",
+     "mount": "calc-quadratic"
+    },
+    {
+     "type": "mount",
+     "mount": "calc-trig"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "تحقق من فهمك",
+   "blocks": [
+    {
+     "type": "activity",
+     "title": "أسئلة الكتاب",
+     "items": [
+      "أوجد في أبسط صورة: <span class='math'>(١ − ت)<sup>١٠</sup></span>",
+      "أوجد في أبسط صورة: <span class='math'>ت<sup>٣٤</sup> + ت<sup>١٨</sup></span>",
+      "حل المعادلة: <span class='math'>س<sup>٢</sup> + ٤٩ = ٠</span>",
+      "أوجد قيمتي س، ص: <span class='math'>٣س + (٢ص − ١)ت = ٦ + ٥ت</span>",
+      "أوجد في أبسط صورة: <span class='math'><span class='frac'><span class='num'>٣ + ٢ت</span><span class='den'>١ − ت</span></span></span>"
+     ],
+     "note": "الإجابات: −٣٢ت &nbsp;·&nbsp; −٢ &nbsp;·&nbsp; س = ±٧ت &nbsp;·&nbsp; س = ٢، ص = ٣ &nbsp;·&nbsp; <span class='frac'><span class='num'>١</span><span class='den'>٢</span></span> + <span class='frac'><span class='num'>٥</span><span class='den'>٢</span></span>ت."
+    }
+   ]
+  }
+ ]
+}

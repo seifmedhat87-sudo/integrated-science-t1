@@ -1,0 +1,832 @@
+{
+ "lesson": "4-4",
+ "title": "بنك أسئلة الدرس ٤-٤ — الزوايا المتنسبة",
+ "count": 34,
+ "questions": [
+  {
+   "id": "q01",
+   "text": "ما قيمة <span class='math'>جا(١٨٠° <bdi dir='ltr'>− θ</bdi>)</span> ؟",
+   "choices": [
+    "جا<bdi dir='ltr'>θ</bdi>",
+    "−جا<bdi dir='ltr'>θ</bdi>",
+    "جتا<bdi dir='ltr'>θ</bdi>",
+    "−جتا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "answer": 0,
+   "level": "تذكّر",
+   "skill": "قواعد ١٨٠° <bdi dir='ltr'>− θ</bdi>",
+   "bookRef": "ص ١٠٣",
+   "hint": "جا بتعتمد على الإحداثي الصادي، والانعكاس حول محور الصادات ما بيغيّرهوش.",
+   "solution": [
+    "صورة النقطة بالانعكاس حول محور الصادات هي (−س، ص).",
+    "الإحداثي الصادي زي ما هو، إذن جا ما بتتغيرش.",
+    "جا(١٨٠° <bdi dir='ltr'>− θ</bdi>) = جا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "why": [
+    "−جا<bdi dir='ltr'>θ</bdi> هي بتاعة ١٨٠° <bdi dir='ltr'>+ θ</bdi>.",
+    "جتا<bdi dir='ltr'>θ</bdi> بتظهر لما نستخدم ٩٠°، مش ١٨٠°.",
+    "−جتا<bdi dir='ltr'>θ</bdi> هي بتاعة ١٨٠° <bdi dir='ltr'>+ θ</bdi> للجتا."
+   ]
+  },
+  {
+   "id": "q02",
+   "text": "ما قيمة <span class='math'>جتا(١٨٠° <bdi dir='ltr'>+ θ</bdi>)</span> ؟",
+   "choices": [
+    "جتا<bdi dir='ltr'>θ</bdi>",
+    "−جتا<bdi dir='ltr'>θ</bdi>",
+    "جا<bdi dir='ltr'>θ</bdi>",
+    "−جا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "answer": 1,
+   "level": "تذكّر",
+   "skill": "قواعد ١٨٠° <bdi dir='ltr'>+ θ</bdi>",
+   "bookRef": "ص ١٠٤",
+   "hint": "الانعكاس حول نقطة الأصل بيغيّر إشارة الاتنين س و ص.",
+   "solution": [
+    "صورة النقطة حول نقطة الأصل هي (−س، −ص).",
+    "الإحداثي السيني اتغيرت إشارته، إذن جتا بتتغير.",
+    "جتا(١٨٠° <bdi dir='ltr'>+ θ</bdi>) = −جتا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "why": [
+    "جتا<bdi dir='ltr'>θ</bdi> هي بتاعة ٣٦٠° <bdi dir='ltr'>− θ</bdi>.",
+    "جا<bdi dir='ltr'>θ</bdi> و −جا<bdi dir='ltr'>θ</bdi> مش هي القواعد هنا خالص.",
+    "الإشارة الموجبة غلط لأن س بقت سالبة."
+   ]
+  },
+  {
+   "id": "q03",
+   "text": "ما قيمة <span class='math'>ظا(٣٦٠° <bdi dir='ltr'>− θ</bdi>)</span> ؟",
+   "choices": [
+    "ظا<bdi dir='ltr'>θ</bdi>",
+    "−ظا<bdi dir='ltr'>θ</bdi>",
+    "ظتا<bdi dir='ltr'>θ</bdi>",
+    "−ظتا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "answer": 1,
+   "level": "تذكّر",
+   "skill": "قواعد ٣٦٠° <bdi dir='ltr'>− θ</bdi>",
+   "bookRef": "ص ١٠٤",
+   "hint": "ظا = ص ÷ س، والصادي بس اللي بيتغير هنا.",
+   "solution": [
+    "صورة النقطة هي (س، −ص).",
+    "ظا = (−ص) ÷ س = −ظا<bdi dir='ltr'>θ</bdi>.",
+    "ظا(٣٦٠° <bdi dir='ltr'>− θ</bdi>) = −ظا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "why": [
+    "ظا<bdi dir='ltr'>θ</bdi> موجبة غلط لأن ص بقت سالبة.",
+    "ظتا<bdi dir='ltr'>θ</bdi> بتظهر مع ٩٠° و ٢٧٠° بس.",
+    "−ظتا<bdi dir='ltr'>θ</bdi> مش من قواعد ٣٦٠° <bdi dir='ltr'>− θ</bdi>."
+   ]
+  },
+  {
+   "id": "q04",
+   "text": "ما قيمة <span class='math'>قتا(٩٠° <bdi dir='ltr'>+ θ</bdi>)</span> ؟",
+   "choices": [
+    "قا<bdi dir='ltr'>θ</bdi>",
+    "−قا<bdi dir='ltr'>θ</bdi>",
+    "قتا<bdi dir='ltr'>θ</bdi>",
+    "−قتا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "answer": 0,
+   "level": "فهم",
+   "skill": "قواعد ٩٠° <bdi dir='ltr'>+ θ</bdi>",
+   "bookRef": "ص ١٠٦",
+   "hint": "٩٠° فردي، فالدالة بتتحول لمتتامتها، والقتا متتامة القا.",
+   "solution": [
+    "في ٩٠° <bdi dir='ltr'>+ θ</bdi> بنحوّل كل دالة لمتتامتها.",
+    "قتا ↔ قا، وبتفضل موجبة.",
+    "قتا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = قا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "why": [
+    "−قا<bdi dir='ltr'>θ</bdi> هي بتاعة ٢٧٠° <bdi dir='ltr'>+ θ</bdi>.",
+    "قتا<bdi dir='ltr'>θ</bdi> بترجع في ٣٦٠° <bdi dir='ltr'>− θ</bdi>.",
+    "−قتا<bdi dir='ltr'>θ</bdi> بترجع في ١٨٠° <bdi dir='ltr'>+ θ</bdi>."
+   ]
+  },
+  {
+   "id": "q05",
+   "text": "ما قيمة <span class='math'>ظتا(٢٧٠° <bdi dir='ltr'>− θ</bdi>)</span> ؟",
+   "choices": [
+    "ظا<bdi dir='ltr'>θ</bdi>",
+    "−ظا<bdi dir='ltr'>θ</bdi>",
+    "ظتا<bdi dir='ltr'>θ</bdi>",
+    "−ظتا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "answer": 0,
+   "level": "فهم",
+   "skill": "قواعد ٢٧٠° <bdi dir='ltr'>− θ</bdi>",
+   "bookRef": "ص ١٠٧",
+   "hint": "٢٧٠° فردي، فظتا بتتحول لظا، وشوف الإشارة من الربع.",
+   "solution": [
+    "ظتا(٢٧٠° <bdi dir='ltr'>− θ</bdi>) = ظا<bdi dir='ltr'>θ</bdi> من الجدول.",
+    "الزاوية ٢٧٠° <bdi dir='ltr'>− θ</bdi> بتبقى في الربع التالت لو <bdi dir='ltr'>θ</bdi> حادة، وظا موجبة هناك.",
+    "الناتج ظا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "why": [
+    "−ظا<bdi dir='ltr'>θ</bdi> إشارتها غلط.",
+    "ظتا<bdi dir='ltr'>θ</bdi> ما بتفضلش في حالة ٢٧٠°.",
+    "−ظتا<bdi dir='ltr'>θ</bdi> كأنك ما حوّلتش الدالة."
+   ]
+  },
+  {
+   "id": "q06",
+   "text": "قيمة <span class='math'>جا ١٥٠°</span> تساوي:",
+   "choices": [
+    "١/٢",
+    "−١/٢",
+    "<bdi dir='ltr'>√٣/٢</bdi>",
+    "<bdi dir='ltr'>−√٣/٢</bdi>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "زوايا كبيرة",
+   "bookRef": "ص ١١٠ سؤال ٢٤",
+   "hint": "١٥٠° = ١٨٠° − ٣٠°.",
+   "solution": [
+    "١٥٠° = ١٨٠° − ٣٠°.",
+    "جا(١٨٠° − ٣٠°) = جا ٣٠° = ١/٢."
+   ],
+   "why": [
+    "−١/٢ غلط لأن جا في الربع التاني موجبة.",
+    "<bdi dir='ltr'>√٣/٢</bdi> هي جا ٦٠°.",
+    "<bdi dir='ltr'>−√٣/٢</bdi> هي جا ٢٤٠°."
+   ]
+  },
+  {
+   "id": "q07",
+   "text": "قيمة <span class='math'>جتا ٢١٠°</span> تساوي:",
+   "choices": [
+    "<bdi dir='ltr'>−√٣/٢</bdi>",
+    "<bdi dir='ltr'>√٣/٢</bdi>",
+    "−١/٢",
+    "١/٢"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "زوايا كبيرة",
+   "bookRef": "ص ١٠٤",
+   "hint": "٢١٠° = ١٨٠° + ٣٠°.",
+   "solution": [
+    "٢١٠° = ١٨٠° + ٣٠°.",
+    "جتا(١٨٠° + ٣٠°) = −جتا ٣٠° = <bdi dir='ltr'>−√٣/٢</bdi>."
+   ],
+   "why": [
+    "<bdi dir='ltr'>√٣/٢</bdi> غلط لأن جتا في الربع التالت سالبة.",
+    "−١/٢ هي جتا ١٢٠°.",
+    "١/٢ هي جتا ٦٠°."
+   ]
+  },
+  {
+   "id": "q08",
+   "text": "قيمة <span class='math'>ظا ٣١٥°</span> تساوي:",
+   "choices": [
+    "−١",
+    "١",
+    "<bdi dir='ltr'>−√٣</bdi>",
+    "<bdi dir='ltr'>√٣/٣</bdi>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "زوايا كبيرة",
+   "bookRef": "ص ١٠٤",
+   "hint": "٣١٥° = ٣٦٠° − ٤٥°.",
+   "solution": [
+    "٣١٥° = ٣٦٠° − ٤٥°.",
+    "ظا(٣٦٠° − ٤٥°) = −ظا ٤٥° = −١."
+   ],
+   "why": [
+    "١ غلط لأن ظا في الربع الرابع سالبة.",
+    "<bdi dir='ltr'>−√٣</bdi> هي ظا ٣٠٠°.",
+    "<bdi dir='ltr'>√٣/٣</bdi> هي ظا ٣٠°."
+   ]
+  },
+  {
+   "id": "q09",
+   "text": "قيمة <span class='math'>قتا ٢٢٥°</span> تساوي:",
+   "choices": [
+    "<bdi dir='ltr'>−√٢</bdi>",
+    "<bdi dir='ltr'>√٢</bdi>",
+    "<bdi dir='ltr'>−√٢/٢</bdi>",
+    "−٢"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "زوايا كبيرة",
+   "bookRef": "ص ١١٠ سؤال ٢٤",
+   "hint": "جا ٢٢٥° = <bdi dir='ltr'>−√٢/٢</bdi>، والقتا مقلوب الجا.",
+   "solution": [
+    "٢٢٥° = ١٨٠° + ٤٥°، فـ جا ٢٢٥° = −جا ٤٥° = <bdi dir='ltr'>−√٢/٢</bdi>.",
+    "قتا ٢٢٥° = ١ ÷ (<bdi dir='ltr'>−√٢/٢</bdi>) = <bdi dir='ltr'>−√٢</bdi>."
+   ],
+   "why": [
+    "<bdi dir='ltr'>√٢</bdi> إشارتها غلط، جا في الربع التالت سالبة.",
+    "<bdi dir='ltr'>−√٢/٢</bdi> هي قيمة الجا نفسها مش القتا.",
+    "−٢ هي قتا ٣٣٠°."
+   ]
+  },
+  {
+   "id": "q10",
+   "text": "قيمة <span class='math'>قا ٣٠٠°</span> تساوي:",
+   "choices": [
+    "٢",
+    "−٢",
+    "١/٢",
+    "−١/٢"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "زوايا كبيرة",
+   "bookRef": "ص ١١٠ سؤال ٢٤",
+   "hint": "جتا ٣٠٠° = جتا(٣٦٠° − ٦٠°) = ١/٢.",
+   "solution": [
+    "٣٠٠° = ٣٦٠° − ٦٠°.",
+    "جتا ٣٠٠° = جتا ٦٠° = ١/٢.",
+    "قا ٣٠٠° = ١ ÷ (١/٢) = ٢."
+   ],
+   "why": [
+    "−٢ غلط لأن جتا في الربع الرابع موجبة.",
+    "١/٢ هي قيمة الجتا مش القا.",
+    "−١/٢ هي جتا ١٢٠°."
+   ]
+  },
+  {
+   "id": "q11",
+   "text": "قيمة <span class='math'>ظا ٧٨٠°</span> تساوي:",
+   "choices": [
+    "<bdi dir='ltr'>√٣</bdi>",
+    "<bdi dir='ltr'>−√٣</bdi>",
+    "١/<bdi dir='ltr'>√٣</bdi>",
+    "−١/<bdi dir='ltr'>√٣</bdi>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "زوايا أكبر من ٣٦٠°",
+   "bookRef": "ص ١١٠ سؤال ٢٤",
+   "hint": "اطرح ٢ × ٣٦٠° الأول.",
+   "solution": [
+    "٧٨٠° − ٢ × ٣٦٠° = ٦٠°.",
+    "ظا ٧٨٠° = ظا ٦٠° = <bdi dir='ltr'>√٣</bdi>."
+   ],
+   "why": [
+    "<bdi dir='ltr'>−√٣</bdi> إشارتها غلط، ٦٠° في الربع الأول.",
+    "١/<bdi dir='ltr'>√٣</bdi> هي ظتا ٦٠°.",
+    "−١/<bdi dir='ltr'>√٣</bdi> هي ظا ٣٣٠°."
+   ]
+  },
+  {
+   "id": "q12",
+   "text": "قيمة <span class='math'>جا <bdi dir='ltr'>٧π/٤</bdi></span> تساوي:",
+   "choices": [
+    "<bdi dir='ltr'>−√٢/٢</bdi>",
+    "<bdi dir='ltr'>√٢/٢</bdi>",
+    "<bdi dir='ltr'>−√٣/٢</bdi>",
+    "١/٢"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "القياس الدائري",
+   "bookRef": "ص ١١٠ سؤال ٢٤",
+   "hint": "<bdi dir='ltr'>٧π/٤ = ٣١٥</bdi>° = ٣٦٠° − ٤٥°.",
+   "solution": [
+    "<bdi dir='ltr'>٧π/٤</bdi> يعادل ٣١٥°.",
+    "جا(٣٦٠° − ٤٥°) = −جا ٤٥° = <bdi dir='ltr'>−√٢/٢</bdi>."
+   ],
+   "why": [
+    "<bdi dir='ltr'>√٢/٢</bdi> إشارتها غلط، الزاوية في الربع الرابع.",
+    "<bdi dir='ltr'>−√٣/٢</bdi> هي جا ٣٠٠°.",
+    "١/٢ هي جا ٣٠°."
+   ]
+  },
+  {
+   "id": "q13",
+   "text": "قيمة <span class='math'>قتا ١١<bdi dir='ltr'>π/٦</bdi></span> تساوي:",
+   "choices": [
+    "−٢",
+    "٢",
+    "<bdi dir='ltr'>−√٢</bdi>",
+    "−١/٢"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "القياس الدائري",
+   "bookRef": "ص ١١٠ سؤال ٢٤",
+   "hint": "١١<bdi dir='ltr'>π/٦ = ٣٣٠</bdi>°، وجا ٣٣٠° = −١/٢.",
+   "solution": [
+    "١١<bdi dir='ltr'>π/٦</bdi> يعادل ٣٣٠° = ٣٦٠° − ٣٠°.",
+    "جا ٣٣٠° = −جا ٣٠° = −١/٢.",
+    "قتا ٣٣٠° = ١ ÷ (−١/٢) = −٢."
+   ],
+   "why": [
+    "٢ إشارتها غلط.",
+    "<bdi dir='ltr'>−√٢</bdi> هي قتا ٢٢٥°.",
+    "−١/٢ هي قيمة الجا نفسها."
+   ]
+  },
+  {
+   "id": "q14",
+   "text": "قيمة <span class='math'>ظتا(<bdi dir='ltr'>−٢π/٣</bdi>)</span> تساوي:",
+   "choices": [
+    "١/<bdi dir='ltr'>√٣</bdi>",
+    "−١/<bdi dir='ltr'>√٣</bdi>",
+    "<bdi dir='ltr'>√٣</bdi>",
+    "<bdi dir='ltr'>−√٣</bdi>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "زوايا سالبة",
+   "bookRef": "ص ١١٠ سؤال ٢٤",
+   "hint": "<bdi dir='ltr'>−٢π/٣</bdi> = −١٢٠°، و ظتا = جتا ÷ جا.",
+   "solution": [
+    "−١٢٠° في الربع التالت: جتا = −١/٢ و جا = <bdi dir='ltr'>−√٣/٢</bdi>.",
+    "ظتا = (−١/٢) ÷ (<bdi dir='ltr'>−√٣/٢</bdi>) = ١/<bdi dir='ltr'>√٣</bdi>."
+   ],
+   "why": [
+    "−١/<bdi dir='ltr'>√٣</bdi> إشارتها غلط، الاتنين سالبين فالناتج موجب.",
+    "<bdi dir='ltr'>√٣</bdi> هي ظا ٦٠° مش ظتا ١٢٠°.",
+    "<bdi dir='ltr'>−√٣</bdi> إشارتها وقيمتها غلط."
+   ]
+  },
+  {
+   "id": "q15",
+   "text": "قيمة <span class='math'>جتا(<bdi dir='ltr'>−٧π/٤</bdi>)</span> تساوي:",
+   "choices": [
+    "<bdi dir='ltr'>√٢/٢</bdi>",
+    "<bdi dir='ltr'>−√٢/٢</bdi>",
+    "−١/٢",
+    "<bdi dir='ltr'>√٣/٢</bdi>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "زوايا سالبة",
+   "bookRef": "ص ١١٠ سؤال ٢٤",
+   "hint": "جتا للزاوية السالبة = جتا للزاوية الموجبة.",
+   "solution": [
+    "<bdi dir='ltr'>−٧π/٤</bdi> ≡ <bdi dir='ltr'>π/٤</bdi> لأن الفرق <bdi dir='ltr'>٢π</bdi>.",
+    "جتا(<bdi dir='ltr'>−٧π/٤</bdi>) = جتا(<bdi dir='ltr'>π/٤</bdi>) = <bdi dir='ltr'>√٢/٢</bdi>."
+   ],
+   "why": [
+    "<bdi dir='ltr'>−√٢/٢</bdi> غلط لأن جتا زوجية: جتا(<bdi dir='ltr'>−θ</bdi>) = جتا<bdi dir='ltr'>θ</bdi>.",
+    "−١/٢ هي جتا ١٢٠°.",
+    "<bdi dir='ltr'>√٣/٢</bdi> هي جتا ٣٠°."
+   ]
+  },
+  {
+   "id": "q16",
+   "text": "إذا كان <span class='math'>جا<bdi dir='ltr'>θ = ٣</bdi>/٥</span> و <bdi dir='ltr'>θ</bdi> في الربع الأول، فإن <span class='math'>جتا(١٨٠° <bdi dir='ltr'>− θ</bdi>)</span> تساوي:",
+   "choices": [
+    "−٤/٥",
+    "٤/٥",
+    "−٣/٥",
+    "٣/٥"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "تطبيق القواعد مع نسبة معلومة",
+   "bookRef": "ص ١٠٣",
+   "hint": "جتا(١٨٠° <bdi dir='ltr'>− θ</bdi>) = −جتا<bdi dir='ltr'>θ</bdi>، وجتا<bdi dir='ltr'>θ = ٤</bdi>/٥ في الربع الأول.",
+   "solution": [
+    "جتا<bdi dir='ltr'>θ = ٤</bdi>/٥ لأن جا<bdi dir='ltr'>θ = ٣</bdi>/٥ في الربع الأول.",
+    "جتا(١٨٠° <bdi dir='ltr'>− θ</bdi>) = −جتا<bdi dir='ltr'>θ</bdi> = −٤/٥."
+   ],
+   "why": [
+    "٤/٥ غلط لأن القاعدة فيها إشارة سالبة.",
+    "−٣/٥ هي −جا<bdi dir='ltr'>θ</bdi>.",
+    "٣/٥ هي جا<bdi dir='ltr'>θ</bdi> نفسها."
+   ]
+  },
+  {
+   "id": "q17",
+   "text": "إذا كان <span class='math'>ظا<bdi dir='ltr'>θ</bdi> = −٣/٤</span> و <bdi dir='ltr'>θ</bdi> في الربع الرابع، فإن <span class='math'>جا(٩٠° <bdi dir='ltr'>+ θ</bdi>)</span> تساوي:",
+   "choices": [
+    "٤/٥",
+    "−٤/٥",
+    "٣/٥",
+    "−٣/٥"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "قواعد ٩٠° <bdi dir='ltr'>+ θ</bdi>",
+   "bookRef": "ص ١٠٦",
+   "hint": "جا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = جتا<bdi dir='ltr'>θ</bdi>، وفي الربع الرابع جتا موجبة.",
+   "solution": [
+    "ظا<bdi dir='ltr'>θ</bdi> = −٣/٤ يعني المقابل ٣ والمجاور ٤، والوتر ٥.",
+    "في الربع الرابع جتا موجبة، فـ جتا<bdi dir='ltr'>θ = ٤</bdi>/٥.",
+    "جا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = جتا<bdi dir='ltr'>θ = ٤</bdi>/٥."
+   ],
+   "why": [
+    "−٤/٥ غلط لأن جتا موجبة في الربع الرابع.",
+    "٣/٥ هي |جا<bdi dir='ltr'>θ</bdi>| مش جتا<bdi dir='ltr'>θ</bdi>.",
+    "−٣/٥ إشارتها وقيمتها غلط."
+   ]
+  },
+  {
+   "id": "q18",
+   "text": "إذا كانت <span class='math'>ظا(١٨٠° <bdi dir='ltr'>+ θ</bdi>) = ١</span> حيث <bdi dir='ltr'>θ</bdi> قياس أصغر زاوية موجبة، فإن قياس <bdi dir='ltr'>θ</bdi> يساوي:",
+   "choices": [
+    "٤٥°",
+    "٣٠°",
+    "٦٠°",
+    "١٣٥°"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "حل معادلة بسيطة",
+   "bookRef": "ص ١١٠ سؤال ١٨",
+   "hint": "ظا(١٨٠° <bdi dir='ltr'>+ θ</bdi>) = ظا<bdi dir='ltr'>θ</bdi>.",
+   "solution": [
+    "ظا(١٨٠° <bdi dir='ltr'>+ θ</bdi>) = ظا<bdi dir='ltr'>θ = ١</bdi>.",
+    "ظا ٤٥° = ١، فأصغر زاوية موجبة هي ٤٥°."
+   ],
+   "why": [
+    "٣٠° ظاها ١/<bdi dir='ltr'>√٣</bdi>.",
+    "٦٠° ظاها <bdi dir='ltr'>√٣</bdi>.",
+    "١٣٥° ظاها −١."
+   ]
+  },
+  {
+   "id": "q19",
+   "text": "إذا كان <span class='math'>جتا <bdi dir='ltr'>٢θ</bdi> = جا <bdi dir='ltr'>θ</bdi></span> حيث <bdi dir='ltr'>θ</bdi> ∈ ]٠، <bdi dir='ltr'>π/٢</bdi>[، فإن <span class='math'>جا <bdi dir='ltr'>٢θ</bdi></span> تساوي:",
+   "choices": [
+    "<bdi dir='ltr'>√٣/٢</bdi>",
+    "١",
+    "١/٢",
+    "<bdi dir='ltr'>−√٣/٢</bdi>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "معادلة متنسبة",
+   "bookRef": "ص ١١٠ سؤال ١٩",
+   "hint": "جتا<bdi dir='ltr'>٢θ</bdi> = جا(٩٠° − <bdi dir='ltr'>٢θ</bdi>)، فساوي الزاويتين.",
+   "solution": [
+    "جتا <bdi dir='ltr'>٢θ</bdi> = جا(٩٠° − <bdi dir='ltr'>٢θ</bdi>) = جا <bdi dir='ltr'>θ</bdi>.",
+    "٩٠° − <bdi dir='ltr'>٢θ = θ</bdi> ⟹ <bdi dir='ltr'>θ = ٣٠</bdi>°.",
+    "جا <bdi dir='ltr'>٢θ</bdi> = جا ٦٠° = <bdi dir='ltr'>√٣/٢</bdi>."
+   ],
+   "why": [
+    "١ هي جا ٩٠°، وده لو <bdi dir='ltr'>θ = ٤٥</bdi>°.",
+    "١/٢ هي جا ٣٠° مش جا ٦٠°.",
+    "<bdi dir='ltr'>−√٣/٢</bdi> إشارتها غلط، <bdi dir='ltr'>θ</bdi> في الربع الأول."
+   ]
+  },
+  {
+   "id": "q20",
+   "text": "إذا كان <span class='math'>جا α = جتا β</span> حيث α، β زاويتان حادتان، فإن <span class='math'>ظا(α + β)</span> تساوي:",
+   "choices": [
+    "غير معروف",
+    "١",
+    "<bdi dir='ltr'>√٣</bdi>",
+    "١/<bdi dir='ltr'>√٣</bdi>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "زاويتان متتامتان",
+   "bookRef": "ص ١١٠ سؤال ٢٠",
+   "hint": "جاα = جتاβ معناها α + β = ٩٠°، وظا ٩٠° غير معرّفة.",
+   "solution": [
+    "جاα = جتاβ معناها α = ٩٠° − β، أي α + β = ٩٠°.",
+    "ظا ٩٠° غير معروفة لأن جتا ٩٠° = ٠."
+   ],
+   "why": [
+    "١ هي ظا ٤٥°، وده لو α = β.",
+    "<bdi dir='ltr'>√٣</bdi> هي ظا ٦٠°.",
+    "١/<bdi dir='ltr'>√٣</bdi> هي ظا ٣٠°."
+   ]
+  },
+  {
+   "id": "q21",
+   "text": "إذا كان <span class='math'>جا <bdi dir='ltr'>٢θ</bdi> = جتا <bdi dir='ltr'>٤θ</bdi></span> حيث <bdi dir='ltr'>θ</bdi> زاوية حادة موجبة، فإن <span class='math'>ظا(٩٠° − <bdi dir='ltr'>٣θ</bdi>)</span> تساوي:",
+   "choices": [
+    "١",
+    "−١",
+    "١/<bdi dir='ltr'>√٣</bdi>",
+    "<bdi dir='ltr'>√٣</bdi>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "معادلة متنسبة + قاعدة",
+   "bookRef": "ص ١١٠ سؤال ٢١",
+   "hint": "جتا<bdi dir='ltr'>٤θ</bdi> = جا(٩٠° − <bdi dir='ltr'>٤θ</bdi>)، وبعدين ظا(٩٠° − <bdi dir='ltr'>٣θ</bdi>) = ظتا <bdi dir='ltr'>٣θ</bdi>.",
+   "solution": [
+    "جا <bdi dir='ltr'>٢θ</bdi> = جا(٩٠° − <bdi dir='ltr'>٤θ</bdi>) ⟹ <bdi dir='ltr'>٢θ = ٩٠</bdi>° − <bdi dir='ltr'>٤θ</bdi> ⟹ <bdi dir='ltr'>θ = ١٥</bdi>°.",
+    "ظا(٩٠° − <bdi dir='ltr'>٣θ</bdi>) = ظتا <bdi dir='ltr'>٣θ</bdi> = ظتا ٤٥° = ١."
+   ],
+   "why": [
+    "−١ إشارتها غلط.",
+    "١/<bdi dir='ltr'>√٣</bdi> هي ظا ٣٠°.",
+    "<bdi dir='ltr'>√٣</bdi> هي ظا ٦٠°."
+   ]
+  },
+  {
+   "id": "q22",
+   "text": "إذا كان <span class='math'>جتا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = ١/٢</span> حيث <bdi dir='ltr'>θ</bdi> أصغر زاوية موجبة، فإن قياس <bdi dir='ltr'>θ</bdi> يساوي:",
+   "choices": [
+    "٢١٠°",
+    "١٥٠°",
+    "٢٤٠°",
+    "٣٣٠°"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "قواعد ٩٠° <bdi dir='ltr'>+ θ</bdi>",
+   "bookRef": "ص ١١٠ سؤال ٢٢",
+   "hint": "جتا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = −جا<bdi dir='ltr'>θ</bdi>.",
+   "solution": [
+    "جتا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = −جا<bdi dir='ltr'>θ = ١</bdi>/٢ ⟹ جا<bdi dir='ltr'>θ</bdi> = −١/٢.",
+    "أصغر زاوية موجبة جاها −١/٢ هي ٢١٠°."
+   ],
+   "why": [
+    "١٥٠° جاها ١/٢ موجب.",
+    "٢٤٠° جاها <bdi dir='ltr'>−√٣/٢</bdi>.",
+    "٣٣٠° جاها −١/٢ كمان لكنها أكبر من ٢١٠°."
+   ]
+  },
+  {
+   "id": "q23",
+   "text": "أكمل: <span class='math'>جا ٢٥° = جتا ........°</span>",
+   "choices": [
+    "٦٥",
+    "٢٥",
+    "٥٥",
+    "١٥٥"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "الزوايا المتتامة",
+   "bookRef": "ص ١١٠ سؤال ٩",
+   "hint": "جا<bdi dir='ltr'>θ</bdi> = جتا(٩٠° <bdi dir='ltr'>− θ</bdi>).",
+   "solution": [
+    "جا ٢٥° = جتا(٩٠° − ٢٥°) = جتا ٦٥°."
+   ],
+   "why": [
+    "٢٥ غلط، جا ٢٥ ≠ جتا ٢٥.",
+    "٥٥ مجموعها مع ٢٥ = ٨٠ مش ٩٠.",
+    "١٥٥ مجموعها ١٨٠ مش ٩٠."
+   ]
+  },
+  {
+   "id": "q24",
+   "text": "أكمل: <span class='math'>ظا ٤٢° = ظتا ........°</span>",
+   "choices": [
+    "٤٨",
+    "٤٢",
+    "٥٨",
+    "١٣٨"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "الزوايا المتتامة",
+   "bookRef": "ص ١١٠ سؤال ١١",
+   "hint": "ظا<bdi dir='ltr'>θ</bdi> = ظتا(٩٠° <bdi dir='ltr'>− θ</bdi>).",
+   "solution": [
+    "ظا ٤٢° = ظتا(٩٠° − ٤٢°) = ظتا ٤٨°."
+   ],
+   "why": [
+    "٤٢ غلط، ظا ٤٢ = ١/ظتا ٤٢ بس مفيش تساوي.",
+    "٥٨ مجموعها ١٠٠.",
+    "١٣٨ مجموعها ١٨٠."
+   ]
+  },
+  {
+   "id": "q25",
+   "text": "إذا كان <span class='math'>قا <bdi dir='ltr'>θ</bdi> = قا(٩٠° <bdi dir='ltr'>− θ</bdi>)</span>، فإن <span class='math'>ظا <bdi dir='ltr'>θ</bdi></span> تساوي:",
+   "choices": [
+    "١",
+    "<bdi dir='ltr'>√٣</bdi>",
+    "١/<bdi dir='ltr'>√٣</bdi>",
+    "غير معروفة"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "معادلة متنسبة",
+   "bookRef": "ص ١١٠ سؤال ١٥",
+   "hint": "قا دالة زوجية في مداها، فتساوي القيم يعني تساوي الزوايا الحادة.",
+   "solution": [
+    "قا <bdi dir='ltr'>θ</bdi> = قا(٩٠° <bdi dir='ltr'>− θ</bdi>) ⟹ <bdi dir='ltr'>θ = ٩٠</bdi>° <bdi dir='ltr'>− θ</bdi> ⟹ <bdi dir='ltr'>θ = ٤٥</bdi>°.",
+    "ظا ٤٥° = ١."
+   ],
+   "why": [
+    "<bdi dir='ltr'>√٣</bdi> هي ظا ٦٠°.",
+    "١/<bdi dir='ltr'>√٣</bdi> هي ظا ٣٠°.",
+    "القيمة معروفة، فـ «غير معروفة» غلط."
+   ]
+  },
+  {
+   "id": "q26",
+   "text": "إذا كان <span class='math'>جا <bdi dir='ltr'>θ</bdi> = جتا <bdi dir='ltr'>٤θ</bdi></span> حيث <bdi dir='ltr'>θ</bdi> زاوية حادة موجبة، فإن <bdi dir='ltr'>θ</bdi> = ........",
+   "choices": [
+    "١٨°",
+    "٣٦°",
+    "٢٢٫٥°",
+    "١٥°"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "معادلة متنسبة",
+   "bookRef": "ص ١١٠ سؤال ١٤",
+   "hint": "جتا<bdi dir='ltr'>٤θ</bdi> = جا(٩٠° − <bdi dir='ltr'>٤θ</bdi>).",
+   "solution": [
+    "جا <bdi dir='ltr'>θ</bdi> = جا(٩٠° − <bdi dir='ltr'>٤θ</bdi>) ⟹ <bdi dir='ltr'>θ = ٩٠</bdi>° − <bdi dir='ltr'>٤θ</bdi>.",
+    "<bdi dir='ltr'>٥θ = ٩٠</bdi>° ⟹ <bdi dir='ltr'>θ = ١٨</bdi>°."
+   ],
+   "why": [
+    "٣٦° لو جمعت <bdi dir='ltr'>٤θ</bdi> بس من غير ما تساوي.",
+    "٢٢٫٥° ناتجة عن <bdi dir='ltr'>٤θ = ٩٠</bdi>°.",
+    "١٥° لو كان المعامل ٥ في الطرف الغلط."
+   ]
+  },
+  {
+   "id": "q27",
+   "text": "إذا كان <span class='math'>ظا <bdi dir='ltr'>٢θ</bdi> = ظتا <bdi dir='ltr'>٣θ</bdi></span> حيث <bdi dir='ltr'>θ</bdi> ∈ ]٠، <bdi dir='ltr'>π/٤</bdi>[، فإن ق∠(<bdi dir='ltr'>θ</bdi>) = ........",
+   "choices": [
+    "١٨°",
+    "٩٠°",
+    "٣٦°",
+    "٤٥°"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "معادلة متنسبة",
+   "bookRef": "ص ١١٠ سؤال ١٦",
+   "hint": "ظاα = ظتاβ معناها α + β = ٩٠°.",
+   "solution": [
+    "ظا <bdi dir='ltr'>٢θ</bdi> = ظتا <bdi dir='ltr'>٣θ</bdi> ⟹ <bdi dir='ltr'>٢θ + ٣θ = ٩٠</bdi>°.",
+    "<bdi dir='ltr'>٥θ = ٩٠</bdi>° ⟹ <bdi dir='ltr'>θ = ١٨</bdi>° = <bdi dir='ltr'>π/١٠</bdi>، وهي جوه الفترة."
+   ],
+   "why": [
+    "٩٠° خارج الفترة.",
+    "٣٦° ناتجة عن <bdi dir='ltr'>٢θ + ٣θ = ١٨٠</bdi>°.",
+    "٤٥° ناتجة عن مساواة الزاويتين مش جمعهما."
+   ]
+  },
+  {
+   "id": "q28",
+   "text": "إذا كان <span class='math'>جتا <bdi dir='ltr'>θ</bdi> = جا <bdi dir='ltr'>٢θ</bdi></span> حيث <bdi dir='ltr'>θ</bdi> زاوية حادة موجبة، فإن <span class='math'>جا <bdi dir='ltr'>٣θ</bdi></span> = ........",
+   "choices": [
+    "١",
+    "١/٢",
+    "<bdi dir='ltr'>√٣/٢</bdi>",
+    "٠"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "معادلة متنسبة",
+   "bookRef": "ص ١١٠ سؤال ١٧",
+   "hint": "جا<bdi dir='ltr'>٢θ</bdi> = جتا(٩٠° − <bdi dir='ltr'>٢θ</bdi>).",
+   "solution": [
+    "جتا <bdi dir='ltr'>θ</bdi> = جتا(٩٠° − <bdi dir='ltr'>٢θ</bdi>) ⟹ <bdi dir='ltr'>θ = ٩٠</bdi>° − <bdi dir='ltr'>٢θ</bdi> ⟹ <bdi dir='ltr'>θ = ٣٠</bdi>°.",
+    "جا <bdi dir='ltr'>٣θ</bdi> = جا ٩٠° = ١."
+   ],
+   "why": [
+    "١/٢ هي جا ٣٠°.",
+    "<bdi dir='ltr'>√٣/٢</bdi> هي جا ٦٠°.",
+    "٠ هي جا ٠°."
+   ]
+  },
+  {
+   "id": "q29",
+   "text": "قيمة <span class='math'>جا ١٥٠° جتا(−٣٠٠°) + جتا ٩٣٠° ظتا ٢٤٠°</span> تساوي:",
+   "choices": [
+    "−١/٤",
+    "١/٤",
+    "−١/٢",
+    "١/٢"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "حساب مقدار",
+   "bookRef": "ص ١٠٥ مثال ١",
+   "hint": "حوّل كل زاوية لزاوية حادة، وخد بالك من إشارة كل حد.",
+   "solution": [
+    "جا ١٥٠° = ١/٢، جتا(−٣٠٠°) = جتا ٦٠° = ١/٢.",
+    "جتا ٩٣٠° = جتا ٢١٠° = <bdi dir='ltr'>−√٣/٢</bdi>، وظتا ٢٤٠° = ١/<bdi dir='ltr'>√٣</bdi>.",
+    "المقدار = ١/٤ − ١/٢ = −١/٤."
+   ],
+   "why": [
+    "١/٤ ناتج عن تجاهل الإشارة السالبة للحد التاني.",
+    "−١/٢ ناتجة عن جمع ١/٤ − ٣/٤.",
+    "١/٢ ناتجة عن قلب الإشارة."
+   ]
+  },
+  {
+   "id": "q30",
+   "text": "إذا كان الضلع النهائي لزاوية قياسها <bdi dir='ltr'>θ</bdi> يقطع دائرة الوحدة في النقطة <span class='math'>(−٣/٥، ٤/٥)</span>، فإن <span class='math'>جا(<bdi dir='ltr'>θ + ١٨٠</bdi>°)</span> تساوي:",
+   "choices": [
+    "−٤/٥",
+    "٤/٥",
+    "٣/٥",
+    "−٣/٥"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "قواعد ١٨٠° <bdi dir='ltr'>+ θ</bdi>",
+   "bookRef": "ص ١١١ سؤال ٢٥",
+   "hint": "جا(<bdi dir='ltr'>θ + ١٨٠</bdi>°) = −جا<bdi dir='ltr'>θ</bdi>.",
+   "solution": [
+    "جا<bdi dir='ltr'>θ = ٤</bdi>/٥ من إحداثي النقطة.",
+    "جا(<bdi dir='ltr'>θ + ١٨٠</bdi>°) = −جا<bdi dir='ltr'>θ</bdi> = −٤/٥."
+   ],
+   "why": [
+    "٤/٥ غلط، القاعدة فيها سالب.",
+    "٣/٥ هي |جتا<bdi dir='ltr'>θ</bdi>|.",
+    "−٣/٥ هي −جتا<bdi dir='ltr'>θ</bdi>."
+   ]
+  },
+  {
+   "id": "q31",
+   "text": "بنفس النقطة <span class='math'>(−٣/٥، ٤/٥)</span>، قيمة <span class='math'>جتا(<bdi dir='ltr'>θ − π/٢</bdi>)</span> تساوي:",
+   "choices": [
+    "٤/٥",
+    "−٤/٥",
+    "−٣/٥",
+    "٣/٥"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "قواعد ٩٠° <bdi dir='ltr'>− θ</bdi>",
+   "bookRef": "ص ١١١ سؤال ٢٥",
+   "hint": "جتا(<bdi dir='ltr'>θ − ٩٠</bdi>°) = جتا(٣٦٠° <bdi dir='ltr'>+ θ − ٩٠</bdi>°) = جا<bdi dir='ltr'>θ</bdi>.",
+   "solution": [
+    "<bdi dir='ltr'>θ − π/٢</bdi> تعادل ٢٧٠° <bdi dir='ltr'>+ θ</bdi>.",
+    "جتا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>) = جا<bdi dir='ltr'>θ = ٤</bdi>/٥."
+   ],
+   "why": [
+    "−٤/٥ إشارتها غلط.",
+    "−٣/٥ هي جتا<bdi dir='ltr'>θ</bdi> نفسها.",
+    "٣/٥ إشارتها غلط."
+   ]
+  },
+  {
+   "id": "q32",
+   "text": "بنفس النقطة <span class='math'>(−٣/٥، ٤/٥)</span>، قيمة <span class='math'>ظا(٣٦٠° <bdi dir='ltr'>− θ</bdi>)</span> تساوي:",
+   "choices": [
+    "٤/٣",
+    "−٤/٣",
+    "٣/٤",
+    "−٣/٤"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "قواعد ٣٦٠° <bdi dir='ltr'>− θ</bdi>",
+   "bookRef": "ص ١١١ سؤال ٢٥",
+   "hint": "ظا(٣٦٠° <bdi dir='ltr'>− θ</bdi>) = −ظا<bdi dir='ltr'>θ</bdi>، و ظا<bdi dir='ltr'>θ</bdi> = ص ÷ س.",
+   "solution": [
+    "ظا<bdi dir='ltr'>θ</bdi> = (٤/٥) ÷ (−٣/٥) = −٤/٣.",
+    "ظا(٣٦٠° <bdi dir='ltr'>− θ</bdi>) = −ظا<bdi dir='ltr'>θ = ٤</bdi>/٣."
+   ],
+   "why": [
+    "−٤/٣ هي ظا<bdi dir='ltr'>θ</bdi> نفسها.",
+    "٣/٤ هي ظتا<bdi dir='ltr'>θ</bdi> بإشارة موجبة.",
+    "−٣/٤ هي ظتا<bdi dir='ltr'>θ</bdi>."
+   ]
+  },
+  {
+   "id": "q33",
+   "text": "الحل العام للمعادلة <span class='math'>جا <bdi dir='ltr'>٢θ</bdi> = جتا <bdi dir='ltr'>θ</bdi></span> هو:",
+   "choices": [
+    "<bdi dir='ltr'>θ = π/٦ + ٢π</bdi>ن/٣ أو <bdi dir='ltr'>θ = π/٢ + ٢π</bdi>ن",
+    "<bdi dir='ltr'>θ = π/٣ + ٢π</bdi>ن",
+    "<bdi dir='ltr'>θ = π/٦ + ٢π</bdi>ن",
+    "<bdi dir='ltr'>θ = π/٢ + π</bdi>ن"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "الحل العام",
+   "bookRef": "ص ١٠٩ مثال ٦",
+   "hint": "استخدم جاα = جتاβ ⟹ α = ±β <bdi dir='ltr'>+ π/٢ + ٢π</bdi>ن.",
+   "solution": [
+    "<bdi dir='ltr'>٢θ</bdi> = ±<bdi dir='ltr'>θ + π/٢ + ٢π</bdi>ن.",
+    "الحالة الموجبة: <bdi dir='ltr'>θ = π/٢ + ٢π</bdi>ن.",
+    "الحالة السالبة: <bdi dir='ltr'>٣θ = π/٢ + ٢π</bdi>ن ⟹ <bdi dir='ltr'>θ = π/٦ + ٢π</bdi>ن/٣."
+   ],
+   "why": [
+    "<bdi dir='ltr'>π/٣ + ٢π</bdi>ن مش من حل المعادلة.",
+    "<bdi dir='ltr'>π/٦ + ٢π</bdi>ن نسيت فيه القسمة على ٣.",
+    "<bdi dir='ltr'>π/٢ + π</bdi>ن دورتها <bdi dir='ltr'>π</bdi> مش <bdi dir='ltr'>٢π</bdi>."
+   ]
+  },
+  {
+   "id": "q34",
+   "text": "أي مما يأتي يساوي <span class='math'>جتا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>)</span> ؟",
+   "choices": [
+    "جا<bdi dir='ltr'>θ</bdi>",
+    "−جا<bdi dir='ltr'>θ</bdi>",
+    "جتا<bdi dir='ltr'>θ</bdi>",
+    "−جتا<bdi dir='ltr'>θ</bdi>"
+   ],
+   "answer": 0,
+   "level": "فهم",
+   "skill": "قواعد ٢٧٠° <bdi dir='ltr'>+ θ</bdi>",
+   "bookRef": "ص ١٠٧",
+   "hint": "٢٧٠° فردي، فجتا بتتحول لجا.",
+   "solution": [
+    "جتا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>) = جا<bdi dir='ltr'>θ</bdi>.",
+    "في ٢٧٠° <bdi dir='ltr'>+ θ</bdi> الإشارة موجبة للجا."
+   ],
+   "why": [
+    "−جا<bdi dir='ltr'>θ</bdi> هي بتاعة ٢٧٠° <bdi dir='ltr'>− θ</bdi>.",
+    "جتا<bdi dir='ltr'>θ</bdi> بترجع في ٣٦٠° <bdi dir='ltr'>− θ</bdi>.",
+    "−جتا<bdi dir='ltr'>θ</bdi> هي بتاعة ١٨٠° <bdi dir='ltr'>+ θ</bdi>."
+   ]
+  }
+ ]
+}

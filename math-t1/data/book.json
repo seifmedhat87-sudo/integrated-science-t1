@@ -1,0 +1,185 @@
+{
+ "subject": "الرياضيات",
+ "grade": "الصف الأول الثانوي",
+ "term": "الفصل الدراسي الأول",
+ "site": "math-t1",
+ "units": [
+  {
+   "no": 1,
+   "title": "الجبر والعلاقات والدوال",
+   "lessons": [
+    {
+     "id": "1-1",
+     "title": "مقدمة عن الأعداد المركبة",
+     "titleEn": "Complex Numbers",
+     "page": 4,
+     "file": "lesson-1-1.html",
+     "built": true,
+     "questions": 59
+    },
+    {
+     "id": "2-1",
+     "title": "تحديد نوع جذري المعادلة التربيعية",
+     "titleEn": "Type of the Roots",
+     "page": 10,
+     "file": "lesson-2-1.html",
+     "built": true,
+     "questions": 31
+    },
+    {
+     "id": "3-1",
+     "title": "العلاقة بين جذري معادلة الدرجة الثانية ومعاملات حدودها",
+     "titleEn": "Roots and Coefficients",
+     "page": 14,
+     "file": "lesson-3-1.html",
+     "built": true,
+     "questions": 31
+    },
+    {
+     "id": "4-1",
+     "title": "إشارة الدالة",
+     "titleEn": "Sign of a Function",
+     "page": 20,
+     "file": "lesson-4-1.html",
+     "built": true,
+     "questions": 30
+    },
+    {
+     "id": "5-1",
+     "title": "متباينات الدرجة الثانية في مجهول واحد",
+     "titleEn": "Quadratic Inequalities",
+     "page": 27,
+     "file": "lesson-5-1.html",
+     "built": true,
+     "questions": 31
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "التشابه",
+   "lessons": [
+    {
+     "id": "1-2",
+     "title": "تشابه المضلعات",
+     "titleEn": "Similar Polygons",
+     "page": 32,
+     "file": "lesson-1-2.html",
+     "built": true,
+     "questions": 32
+    },
+    {
+     "id": "2-2",
+     "title": "تشابه المثلثات",
+     "titleEn": "Similar Triangles",
+     "page": 36,
+     "file": "lesson-2-2.html",
+     "built": true,
+     "questions": 32
+    },
+    {
+     "id": "3-2",
+     "title": "العلاقة بين مساحتي سطحين متشابهين",
+     "titleEn": "Areas of Similar Figures",
+     "page": 45,
+     "file": "lesson-3-2.html",
+     "built": true,
+     "questions": 31
+    },
+    {
+     "id": "4-2",
+     "title": "تطبيقات التشابه في الدائرة",
+     "titleEn": "Similarity in a Circle",
+     "page": 53,
+     "file": "lesson-4-2.html",
+     "built": true,
+     "questions": 31
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "نظريات التناسب في المثلث",
+   "lessons": [
+    {
+     "id": "1-3",
+     "title": "المستقيمات المتوازية والأجزاء المتناسبة",
+     "titleEn": "Parallel Lines and Proportional Parts",
+     "page": 62,
+     "file": "lesson-1-3.html",
+     "built": true,
+     "questions": 32
+    },
+    {
+     "id": "2-3",
+     "title": "منصفا الزاوية والأجزاء المتناسبة",
+     "titleEn": "Angle Bisectors",
+     "page": 73,
+     "file": "lesson-2-3.html",
+     "built": true,
+     "questions": 30
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "حساب المثلثات",
+   "lessons": [
+    {
+     "id": "1-4",
+     "title": "الزاوية الموجهة",
+     "titleEn": "Directed Angle",
+     "page": 82,
+     "file": "lesson-1-4.html",
+     "built": true,
+     "questions": 32
+    },
+    {
+     "id": "2-4",
+     "title": "القياس الستيني والقياس الدائري لزاوية",
+     "titleEn": "Degree and Radian Measure",
+     "page": 90,
+     "file": "lesson-2-4.html",
+     "built": true,
+     "questions": 32
+    },
+    {
+     "id": "3-4",
+     "title": "الدوال المثلثية",
+     "titleEn": "Trigonometric Functions",
+     "page": 95,
+     "file": "lesson-3-4.html",
+     "built": true,
+     "questions": 32
+    },
+    {
+     "id": "4-4",
+     "title": "الزوايا المنتسبة",
+     "titleEn": "Related Angles",
+     "page": 103,
+     "file": "lesson-4-4.html",
+     "built": true,
+     "questions": 34
+    },
+    {
+     "id": "5-4",
+     "title": "التمثيل البياني للدوال المثلثية",
+     "titleEn": "Graphs of Trigonometric Functions",
+     "page": 112,
+     "file": "lesson-5-4.html",
+     "built": true,
+     "questions": 34
+    },
+    {
+     "id": "6-4",
+     "title": "إيجاد قياس زاوية بمعلومية إحدى نسبها المثلثية",
+     "titleEn": "Angle from a Trigonometric Ratio",
+     "page": 116,
+     "file": "lesson-6-4.html",
+     "built": true,
+     "questions": 35
+    }
+   ]
+  }
+ ]
+}

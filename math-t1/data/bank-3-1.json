@@ -1,0 +1,742 @@
+{
+ "lesson": "3-1",
+ "title": "بنك أسئلة الدرس ٣-١",
+ "count": 31,
+ "questions": [
+  {
+   "id": "q01",
+   "text": "مجموع جذري المعادلة <span class='math'>أس<sup>٢</sup> + ب س + جـ = ٠</span> يساوي:",
+   "choices": [
+    "<span class='math'>−ب ÷ أ</span>",
+    "<span class='math'>ب ÷ أ</span>",
+    "<span class='math'>جـ ÷ أ</span>",
+    "<span class='math'>−جـ ÷ أ</span>"
+   ],
+   "answer": 0,
+   "level": "تذكّر",
+   "skill": "مجموع الجذرين",
+   "bookRef": "ص ١٤",
+   "hint": "القانون فيه إشارة سالبة.",
+   "solution": [
+    "ل + م = −ب ÷ أ."
+   ],
+   "why": [
+    "الإشارة موجبة غلط.",
+    "جـ ÷ أ حاصل الضرب.",
+    "−جـ ÷ أ مش المجموع."
+   ]
+  },
+  {
+   "id": "q02",
+   "text": "حاصل ضرب جذري المعادلة <span class='math'>أس<sup>٢</sup> + ب س + جـ = ٠</span> يساوي:",
+   "choices": [
+    "<span class='math'>جـ ÷ أ</span>",
+    "<span class='math'>−جـ ÷ أ</span>",
+    "<span class='math'>−ب ÷ أ</span>",
+    "<span class='math'>ب ÷ أ</span>"
+   ],
+   "answer": 0,
+   "level": "تذكّر",
+   "skill": "حاصل الضرب",
+   "bookRef": "ص ١٤",
+   "hint": "حاصل الضرب = جـ ÷ أ.",
+   "solution": [
+    "ل م = جـ ÷ أ."
+   ],
+   "why": [
+    "الإشارة السالبة مش في القانون.",
+    "−ب ÷ أ هو المجموع.",
+    "ب ÷ أ مش من القوانين."
+   ]
+  },
+  {
+   "id": "q03",
+   "text": "معادلة جذراها ل، م هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> − (ل + م)س + ل م = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + (ل + م)س + ل م = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − (ل + م)س − ل م = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + ل م س − (ل + م) = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تذكّر",
+   "skill": "تكوين المعادلة",
+   "bookRef": "ص ١٦",
+   "hint": "إشارة المجموع سالبة وإشارة حاصل الضرب موجبة.",
+   "solution": [
+    "س² − (ل+م)س + ل م = ٠."
+   ],
+   "why": [
+    "إشارة المجموع غلط.",
+    "إشارة حاصل الضرب غلط.",
+    "الحدود مبدّلة."
+   ]
+  },
+  {
+   "id": "q04",
+   "text": "مجموع جذري <span class='math'>٢س<sup>٢</sup> + ٥س − ١٢ = ٠</span> يساوي:",
+   "choices": [
+    "<span class='math'>−٥/٢</span>",
+    "<span class='math'>٥/٢</span>",
+    "<span class='math'>−٦</span>",
+    "<span class='math'>٦</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "حساب المجموع",
+   "bookRef": "ص ١٤",
+   "hint": "−ب ÷ أ.",
+   "solution": [
+    "−٥ ÷ ٢ = −٥/٢."
+   ],
+   "why": [
+    "الإشارة غلط.",
+    "−٦ حاصل الضرب.",
+    "٦ حاصل الضرب بإشارة موجبة."
+   ]
+  },
+  {
+   "id": "q05",
+   "text": "حاصل ضرب جذري <span class='math'>٢س<sup>٢</sup> + ٥س − ١٢ = ٠</span> يساوي:",
+   "choices": [
+    "<span class='math'>−٦</span>",
+    "<span class='math'>٦</span>",
+    "<span class='math'>−٥/٢</span>",
+    "<span class='math'>١٢</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "حساب حاصل الضرب",
+   "bookRef": "ص ١٤",
+   "hint": "جـ ÷ أ.",
+   "solution": [
+    "−١٢ ÷ ٢ = −٦."
+   ],
+   "why": [
+    "الإشارة غلط.",
+    "−٥/٢ هو المجموع.",
+    "١٢ نسيت القسمة على أ."
+   ]
+  },
+  {
+   "id": "q06",
+   "text": "إذا كان مجموع جذري <span class='math'>٢س<sup>٢</sup> + ب س − ٥ = ٠</span> يساوي <span class='math'>−٣/٢</span> فإن <span class='math'>ب</span> =",
+   "choices": [
+    "<span class='math'>٣</span>",
+    "<span class='math'>−٣</span>",
+    "<span class='math'>٥</span>",
+    "<span class='math'>−٥</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "إيجاد معامل",
+   "bookRef": "ص ١٥",
+   "hint": "−ب ÷ ٢ = −٣/٢.",
+   "solution": [
+    "−ب ÷ ٢ = −٣/٢",
+    "إذن ب = ٣."
+   ],
+   "why": [
+    "الإشارة معكوسة.",
+    "٥ هو الحد المطلق.",
+    "−٥ هو الحد المطلق بإشارة سالبة."
+   ]
+  },
+  {
+   "id": "q07",
+   "text": "إذا كان حاصل ضرب جذري <span class='math'>٣س<sup>٢</sup> + ١٠س − جـ = ٠</span> هو <span class='math'>−٨/٣</span> فإن <span class='math'>جـ</span> =",
+   "choices": [
+    "<span class='math'>٨</span>",
+    "<span class='math'>−٨</span>",
+    "<span class='math'>٢٤</span>",
+    "<span class='math'>−٢٤</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "إيجاد معامل",
+   "bookRef": "ص ١٥",
+   "hint": "−جـ ÷ ٣ = −٨/٣.",
+   "solution": [
+    "−جـ ÷ ٣ = −٨/٣",
+    "إذن جـ = ٨."
+   ],
+   "why": [
+    "الإشارة غلط.",
+    "٢٤ ضرب في ٣ بدل القسمة.",
+    "−٢٤ إشارة وقيمة غلط."
+   ]
+  },
+  {
+   "id": "q08",
+   "text": "المعادلة التي جذراها <span class='math'>٤ ، −٣</span> هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> − س − ١٢ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + س − ١٢ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − س + ١٢ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + ٧س − ١٢ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "تكوين المعادلة",
+   "bookRef": "ص ١٦",
+   "hint": "المجموع ١ وحاصل الضرب −١٢.",
+   "solution": [
+    "س² − ١س − ١٢ = ٠."
+   ],
+   "why": [
+    "إشارة المجموع غلط.",
+    "إشارة حاصل الضرب غلط.",
+    "٧ مجموع الجذرين غلط."
+   ]
+  },
+  {
+   "id": "q09",
+   "text": "المعادلة التي جذراها <span class='math'>٣ ، −٥</span> هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> + ٢س − ١٥ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٢س − ١٥ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + ٢س + ١٥ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٨س − ١٥ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "تكوين المعادلة",
+   "bookRef": "ص ١٦",
+   "hint": "المجموع −٢ وحاصل الضرب −١٥.",
+   "solution": [
+    "س² − (−٢)س + (−١٥) = ٠",
+    "س² + ٢س − ١٥ = ٠."
+   ],
+   "why": [
+    "إشارة المجموع غلط.",
+    "إشارة حاصل الضرب غلط.",
+    "−٨ فرق الجذرين."
+   ]
+  },
+  {
+   "id": "q10",
+   "text": "أحد جذري <span class='math'>س<sup>٢</sup> − ٢س + أ = ٠</span> هو <span class='math'>١ + ت</span>؛ الجذر الآخر هو:",
+   "choices": [
+    "<span class='math'>١ − ت</span>",
+    "<span class='math'>−١ + ت</span>",
+    "<span class='math'>−١ − ت</span>",
+    "<span class='math'>٢ + ت</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "الجذر المترافق",
+   "bookRef": "ص ١٦",
+   "hint": "المجموع = ٢.",
+   "solution": [
+    "المجموع = ٢، فالجذر الآخر = ٢ − (١ + ت) = ١ − ت."
+   ],
+   "why": [
+    "الجزء الحقيقي غلط.",
+    "الاتنين بإشارة معكوسة.",
+    "٢ + ت مجموعهما ٣ مش ٢."
+   ]
+  },
+  {
+   "id": "q11",
+   "text": "في السؤال السابق قيمة <span class='math'>أ</span> =",
+   "choices": [
+    "<span class='math'>٢</span>",
+    "<span class='math'>١</span>",
+    "<span class='math'>−٢</span>",
+    "<span class='math'>٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "حاصل الضرب",
+   "bookRef": "ص ١٦",
+   "hint": "أ = حاصل الضرب.",
+   "solution": [
+    "(١+ت)(١−ت) = ٢",
+    "إذن أ = ٢."
+   ],
+   "why": [
+    "١ غلط في حساب حاصل الضرب.",
+    "−٢ إشارة غلط.",
+    "٠ معناه حاصل ضرب صفر."
+   ]
+  },
+  {
+   "id": "q12",
+   "text": "إذا كان <span class='math'>٢ + ت</span> أحد جذري <span class='math'>س<sup>٢</sup> − ٤س + ب = ٠</span> فإن <span class='math'>ب</span> =",
+   "choices": [
+    "<span class='math'>٥</span>",
+    "<span class='math'>٤</span>",
+    "<span class='math'>٣</span>",
+    "<span class='math'>−٥</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "حاصل الضرب",
+   "bookRef": "ص ١٦",
+   "hint": "(٢+ت)(٢−ت).",
+   "solution": [
+    "حاصل الضرب = ٤ + ١ = ٥",
+    "إذن ب = ٥."
+   ],
+   "why": [
+    "٤ جزء من الحساب.",
+    "٣ غلط.",
+    "−٥ إشارة غلط."
+   ]
+  },
+  {
+   "id": "q13",
+   "text": "ل، م جذرا <span class='math'>س<sup>٢</sup> − ٧س + ٣ = ٠</span>؛ قيمة <span class='math'>ل + م</span> و <span class='math'>ل م</span>:",
+   "choices": [
+    "<span class='math'>٧ ، ٣</span>",
+    "<span class='math'>−٧ ، ٣</span>",
+    "<span class='math'>٧ ، −٣</span>",
+    "<span class='math'>٣ ، ٧</span>"
+   ],
+   "answer": 0,
+   "level": "فهم",
+   "skill": "قراءة المعاملات",
+   "bookRef": "ص ١٤",
+   "hint": "−ب ÷ أ و جـ ÷ أ.",
+   "solution": [
+    "ل+م = ٧، ل م = ٣."
+   ],
+   "why": [
+    "إشارة المجموع غلط.",
+    "إشارة حاصل الضرب غلط.",
+    "القيم مبدّلة."
+   ]
+  },
+  {
+   "id": "q14",
+   "text": "ل، م جذرا <span class='math'>٢س<sup>٢</sup> − ٣س − ١ = ٠</span>؛ قيمة <span class='math'>ل<sup>٢</sup> + م<sup>٢</sup></span> =",
+   "choices": [
+    "<span class='math'>١٣/٤</span>",
+    "<span class='math'>٩/٤</span>",
+    "<span class='math'>٥/٤</span>",
+    "<span class='math'>١٧/٤</span>"
+   ],
+   "answer": 1,
+   "level": "تحليل",
+   "skill": "متطابقة المربعين",
+   "bookRef": "ص ١٧",
+   "hint": "(ل+م)² − ٢ل م.",
+   "solution": [
+    "(٣/٢)² − ٢(−١/٢) = ٩/٤ + ١ = ١٣/٤."
+   ],
+   "why": [
+    "نسيت الحد −٢ل م.",
+    "طرح بدل جمع.",
+    "جمع زيادة."
+   ]
+  },
+  {
+   "id": "q15",
+   "text": "ل، م جذرا <span class='math'>٢س<sup>٢</sup> − ٣س − ١ = ٠</span>؛ المعادلة التي جذراها <span class='math'>ل<sup>٢</sup> ، م<sup>٢</sup></span> هي:",
+   "choices": [
+    "<span class='math'>٤س<sup>٢</sup> − ١٣س + ٤ = ٠</span>",
+    "<span class='math'>٤س<sup>٢</sup> + ١٣س + ٤ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ١٣س + ٤ = ٠</span>",
+    "<span class='math'>٤س<sup>٢</sup> − ١٣س − ٤ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "تكوين معادلة جديدة",
+   "bookRef": "ص ١٧",
+   "hint": "اضرب في ٤ بعد التعويض.",
+   "solution": [
+    "س² − (١٣/٤)س + ١/٤ = ٠",
+    "بالضرب في ٤: ٤س² − ١٣س + ٤ = ٠."
+   ],
+   "why": [
+    "إشارة المجموع غلط.",
+    "المعامل الأول غلط.",
+    "إشارة حاصل الضرب غلط."
+   ]
+  },
+  {
+   "id": "q16",
+   "text": "ل، م جذرا <span class='math'>س<sup>٢</sup> + ٣س − ٥ = ٠</span>؛ المعادلة التي جذراها <span class='math'>ل<sup>٢</sup> ، م<sup>٢</sup></span> هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> − ١٩س + ٢٥ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + ١٩س + ٢٥ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٩س + ٢٥ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ١٩س − ٢٥ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "تكوين معادلة جديدة",
+   "bookRef": "ص ١٧",
+   "hint": "ل+م = −٣ و ل م = −٥.",
+   "solution": [
+    "ل²+م² = ٩ + ١٠ = ١٩",
+    "ل²م² = ٢٥",
+    "فالمعادلة س² − ١٩س + ٢٥ = ٠."
+   ],
+   "why": [
+    "إشارة المجموع غلط.",
+    "٩ بدل ١٩.",
+    "إشارة حاصل الضرب غلط."
+   ]
+  },
+  {
+   "id": "q17",
+   "text": "ل، م جذرا <span class='math'>٢س<sup>٢</sup> − ٣س − ١ = ٠</span>؛ المعادلة التي جذراها <span class='math'>١/ل ، ١/م</span> هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> + ٣س − ٢ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٣س − ٢ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + ٣س + ٢ = ٠</span>",
+    "<span class='math'>٢س<sup>٢</sup> + ٣س − ١ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "المقلوبات",
+   "bookRef": "ص ١٧",
+   "hint": "مجموع المقلوبين = (ل+م) ÷ (ل م).",
+   "solution": [
+    "المجموع = (٣/٢) ÷ (−١/٢) = −٣",
+    "حاصل الضرب = ١ ÷ (−١/٢) = −٢",
+    "فالمعادلة س² + ٣س − ٢ = ٠."
+   ],
+   "why": [
+    "إشارة المجموع غلط.",
+    "إشارة حاصل الضرب غلط.",
+    "المعادلة الأصلية مش المطلوبة."
+   ]
+  },
+  {
+   "id": "q18",
+   "text": "إذا كان أحد جذري <span class='math'>س<sup>٢</sup> − ٣س + جـ = ٠</span> ضعف الآخر فإن <span class='math'>جـ</span> =",
+   "choices": [
+    "<span class='math'>٢</span>",
+    "<span class='math'>−٢</span>",
+    "<span class='math'>٤</span>",
+    "<span class='math'>−٤</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "علاقة بين الجذرين",
+   "bookRef": "ص ١٨",
+   "hint": "خلي الجذرين ل و ٢ل والمجموع ٣.",
+   "solution": [
+    "٣ل = ٣ فـ ل = ١ والجذر الآخر ٢",
+    "جـ = ١ × ٢ = ٢."
+   ],
+   "why": [
+    "إشارة غلط.",
+    "٤ لو الجذرين ٢ و ٢.",
+    "−٤ إشارة غلط."
+   ]
+  },
+  {
+   "id": "q19",
+   "text": "إذا كان أحد جذري <span class='math'>أس<sup>٢</sup> − ٣س + ٢ = ٠</span> معكوسًا ضربيًا للآخر فإن <span class='math'>أ</span> =",
+   "choices": [
+    "<span class='math'>٢</span>",
+    "<span class='math'>١/٢</span>",
+    "<span class='math'>٣</span>",
+    "<span class='math'>١</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "المعكوس الضربي",
+   "bookRef": "ص ١٨",
+   "hint": "حاصل الضرب = ١.",
+   "solution": [
+    "٢ ÷ أ = ١ فـ أ = ٢."
+   ],
+   "why": [
+    "١/٢ مقلوب الناتج.",
+    "٣ معامل س.",
+    "١ بيخلي حاصل الضرب ٢."
+   ]
+  },
+  {
+   "id": "q20",
+   "text": "إذا كان أحد جذري <span class='math'>س<sup>٢</sup> − (ب − ٣)س + ٥ = ٠</span> معكوسًا جمعيًا للآخر فإن <span class='math'>ب</span> =",
+   "choices": [
+    "<span class='math'>٣</span>",
+    "<span class='math'>−٣</span>",
+    "<span class='math'>٥</span>",
+    "<span class='math'>−٥</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "المعكوس الجمعي",
+   "bookRef": "ص ١٨",
+   "hint": "المجموع = ٠.",
+   "solution": [
+    "ب − ٣ = ٠ فـ ب = ٣."
+   ],
+   "why": [
+    "إشارة غلط.",
+    "٥ هو حاصل الضرب.",
+    "−٥ إشارة غلط."
+   ]
+  },
+  {
+   "id": "q21",
+   "text": "مجموع جذري <span class='math'>٣س<sup>٢</sup> + ١٩س − ١٤ = ٠</span> هو:",
+   "choices": [
+    "<span class='math'>−١٩/٣</span>",
+    "<span class='math'>١٩/٣</span>",
+    "<span class='math'>−١٤/٣</span>",
+    "<span class='math'>١٤/٣</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "حساب المجموع",
+   "bookRef": "ص ١٨",
+   "hint": "−ب ÷ أ.",
+   "solution": [
+    "−١٩ ÷ ٣."
+   ],
+   "why": [
+    "الإشارة غلط.",
+    "حاصل الضرب.",
+    "حاصل الضرب بإشارة موجبة."
+   ]
+  },
+  {
+   "id": "q22",
+   "text": "إذا كان <span class='math'>س = ٢</span> أحد جذري <span class='math'>أس<sup>٢</sup> − ٥س + أ = ٠</span> فإن <span class='math'>أ</span> =",
+   "choices": [
+    "<span class='math'>٢</span>",
+    "<span class='math'>١</span>",
+    "<span class='math'>٥</span>",
+    "<span class='math'>−٢</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "تعويض الجذر",
+   "bookRef": "ص ١٨",
+   "hint": "عوّض س = ٢.",
+   "solution": [
+    "٤أ − ١٠ + أ = ٠",
+    "٥أ = ١٠ فـ أ = ٢."
+   ],
+   "why": [
+    "١ غلط في الحل.",
+    "٥ معامل س.",
+    "−٢ إشارة غلط."
+   ]
+  },
+  {
+   "id": "q23",
+   "text": "إذا كان <span class='math'>٢ ، ٥</span> جذري <span class='math'>س<sup>٢</sup> + أس + ب = ٠</span> فإن:",
+   "choices": [
+    "<span class='math'>أ = −٧ ، ب = ١٠</span>",
+    "<span class='math'>أ = ٧ ، ب = ١٠</span>",
+    "<span class='math'>أ = −٧ ، ب = −١٠</span>",
+    "<span class='math'>أ = ٣ ، ب = ١٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "إيجاد معاملين",
+   "bookRef": "ص ١٨",
+   "hint": "المجموع ٧ وحاصل الضرب ١٠.",
+   "solution": [
+    "−أ = ٧ فـ أ = −٧",
+    "ب = ١٠."
+   ],
+   "why": [
+    "إشارة أ غلط.",
+    "إشارة ب غلط.",
+    "٣ فرق الجذرين."
+   ]
+  },
+  {
+   "id": "q24",
+   "text": "قيمة <span class='math'>جـ</span> التي تجعل جذري <span class='math'>جـ س<sup>٢</sup> − ١٢س + ٩ = ٠</span> متساويين هي:",
+   "choices": [
+    "<span class='math'>٤</span>",
+    "<span class='math'>٩</span>",
+    "<span class='math'>٣</span>",
+    "<span class='math'>١٢</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "شرط التساوي",
+   "bookRef": "ص ١٨",
+   "hint": "المميز = ٠.",
+   "solution": [
+    "١٤٤ − ٣٦جـ = ٠ فـ جـ = ٤."
+   ],
+   "why": [
+    "٩ هو جـ في المعادلة الأصلية.",
+    "٣ غلط.",
+    "١٢ معامل س."
+   ]
+  },
+  {
+   "id": "q25",
+   "text": "المعادلة التي جذراها <span class='math'>−٥ت ، ٥ت</span> هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> + ٢٥ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٢٥ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + ٥ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ١٠س + ٢٥ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "تكوين المعادلة",
+   "bookRef": "ص ١٩",
+   "hint": "المجموع صفر وحاصل الضرب ٢٥.",
+   "solution": [
+    "(−٥ت)(٥ت) = −٢٥ت² = ٢٥",
+    "فالمعادلة س² + ٢٥ = ٠."
+   ],
+   "why": [
+    "إشارة حاصل الضرب غلط.",
+    "٥ بدل ٢٥.",
+    "المجموع مش ١٠."
+   ]
+  },
+  {
+   "id": "q26",
+   "text": "المعادلة التي جذراها <span class='math'>٢/٣ ، ٣/٢</span> هي:",
+   "choices": [
+    "<span class='math'>٦س<sup>٢</sup> − ١٣س + ٦ = ٠</span>",
+    "<span class='math'>٦س<sup>٢</sup> + ١٣س + ٦ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ١٣س + ٦ = ٠</span>",
+    "<span class='math'>٦س<sup>٢</sup> − ١٣س − ٦ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "تكوين المعادلة",
+   "bookRef": "ص ١٩",
+   "hint": "المجموع ١٣/٦ وحاصل الضرب ١.",
+   "solution": [
+    "س² − (١٣/٦)س + ١ = ٠",
+    "بالضرب في ٦: ٦س² − ١٣س + ٦ = ٠."
+   ],
+   "why": [
+    "إشارة المجموع غلط.",
+    "المعامل الأول غلط.",
+    "إشارة حاصل الضرب غلط."
+   ]
+  },
+  {
+   "id": "q27",
+   "text": "المعادلة التي جذراها <span class='math'>١ − ٣ت ، ١ + ٣ت</span> هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> − ٢س + ١٠ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + ٢س + ١٠ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٢س − ١٠ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٢س + ٤ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تطبيق",
+   "skill": "جذور مركبة",
+   "bookRef": "ص ١٩",
+   "hint": "المجموع ٢ وحاصل الضرب ١ + ٩.",
+   "solution": [
+    "حاصل الضرب = ١ + ٩ = ١٠",
+    "فالمعادلة س² − ٢س + ١٠ = ٠."
+   ],
+   "why": [
+    "إشارة المجموع غلط.",
+    "إشارة حاصل الضرب غلط.",
+    "٤ ناتج ت² بإشارة غلط."
+   ]
+  },
+  {
+   "id": "q28",
+   "text": "جذرا <span class='math'>٢س<sup>٢</sup> − ٨س + ٥ = ٠</span> هما ل، م؛ المعادلة التي جذراها <span class='math'>٢ل ، ٢م</span> هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> − ٨س + ١٠ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٤س + ١٠ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ١٦س + ١٠ = ٠</span>",
+    "<span class='math'>٢س<sup>٢</sup> − ٨س + ٥ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "الضعف",
+   "bookRef": "ص ١٩",
+   "hint": "المجموع الجديد = ٢(ل+م).",
+   "solution": [
+    "ل+م = ٤ فالمجموع الجديد ٨",
+    "ل م = ٥/٢ فحاصل الضرب الجديد ٤ × ٥/٢ = ١٠",
+    "س² − ٨س + ١٠ = ٠."
+   ],
+   "why": [
+    "نسيت مضاعفة المجموع.",
+    "ضرب المجموع في ٤.",
+    "المعادلة الأصلية مش المطلوبة."
+   ]
+  },
+  {
+   "id": "q29",
+   "text": "جذرا <span class='math'>س<sup>٢</sup> − ٧س − ٩ = ٠</span> هما ل، م؛ المعادلة التي جذراها <span class='math'>ل + ١ ، م + ١</span> هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> − ٩س − ١ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٩س + ١ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٥س − ١ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٧س − ٩ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "الزيادة بمقدار ١",
+   "bookRef": "ص ١٩",
+   "hint": "المجموع +٢ وحاصل الضرب (ل+1)(م+1).",
+   "solution": [
+    "المجموع الجديد = ٧ + ٢ = ٩",
+    "حاصل الضرب = −٩ + ٧ + ١ = −١",
+    "س² − ٩س − ١ = ٠."
+   ],
+   "why": [
+    "إشارة حاصل الضرب غلط.",
+    "المجموع غلط.",
+    "المعادلة الأصلية مش المطلوبة."
+   ]
+  },
+  {
+   "id": "q30",
+   "text": "جذرا <span class='math'>س<sup>٢</sup> − ٧س + ٣ = ٠</span> هما ل، م؛ المعادلة التي جذراها <span class='math'>ل/م ، م/ل</span> هي:",
+   "choices": [
+    "<span class='math'>٣س<sup>٢</sup> − ٤٣س + ٣ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٤٣س + ٣ = ٠</span>",
+    "<span class='math'>٣س<sup>٢</sup> + ٤٣س + ٣ = ٠</span>",
+    "<span class='math'>٣س<sup>٢</sup> − ١٤س + ٣ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "النسبة بين الجذرين",
+   "bookRef": "ص ١٩",
+   "hint": "المجموع = (ل²+م²) ÷ (ل م).",
+   "solution": [
+    "ل²+م² = ٤٩ − ٦ = ٤٣",
+    "المجموع = ٤٣/٣ وحاصل الضرب = ١",
+    "فـ ٣س² − ٤٣س + ٣ = ٠."
+   ],
+   "why": [
+    "المعامل الأول غلط.",
+    "إشارة المجموع غلط.",
+    "١٤ فرق غلط."
+   ]
+  },
+  {
+   "id": "q31",
+   "text": "إذا كان مجموع جذري معادلة يساوي حاصل ضربهما ويساوي <span class='math'>٦</span>، فالمعادلة هي:",
+   "choices": [
+    "<span class='math'>س<sup>٢</sup> − ٦س + ٦ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> + ٦س + ٦ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ٦س − ٦ = ٠</span>",
+    "<span class='math'>س<sup>٢</sup> − ١٢س + ٦ = ٠</span>"
+   ],
+   "answer": 0,
+   "level": "تحليل",
+   "skill": "من المجموع والضرب للمعادلة",
+   "bookRef": "ص ١٦",
+   "hint": "عوّض في الصيغة.",
+   "solution": [
+    "س² − ٦س + ٦ = ٠."
+   ],
+   "why": [
+    "إشارة المجموع غلط.",
+    "إشارة حاصل الضرب غلط.",
+    "١٢ مجموع مضاعف."
+   ]
+  }
+ ]
+}

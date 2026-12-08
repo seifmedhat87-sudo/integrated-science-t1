@@ -1,0 +1,590 @@
+{
+ "id": "3-1",
+ "unit": 1,
+ "unitTitle": "الجبر والعلاقات والدوال",
+ "title": "العلاقة بين جذري معادلة الدرجة الثانية ومعاملات حدودها",
+ "titleEn": "The Relation Between Two Roots of the Second Degree Equation and the Coefficients of its Terms",
+ "bookPages": "١٤ – ١٩",
+ "minutes": 35,
+ "objectives": [
+  "تحسب مجموع جذري معادلة تربيعية دون حلّها.",
+  "تحسب حاصل ضرب جذري معادلة تربيعية دون حلّها.",
+  "تكوّن معادلة تربيعية بمعلومية جذريها.",
+  "تكوّن معادلة جديدة من جذور معادلة معروفة (المربعات، المقلوبات، الزيادة والنقصان).",
+  "تستخدم المجموع وحاصل الضرب لإيجاد معامل مجهول."
+ ],
+ "narration": [
+  {
+   "n": "n1",
+   "title": "من الجذور للمعاملات",
+   "audio": "audio/3-1/n1.mp3",
+   "dur": "15.76"
+  },
+  {
+   "n": "n2",
+   "title": "مجموع الجذرين وحاصل ضربهما",
+   "audio": "audio/3-1/n2.mp3",
+   "dur": "23.80"
+  },
+  {
+   "n": "n3",
+   "title": "مثال ١",
+   "audio": "audio/3-1/n3.mp3",
+   "dur": "23.20"
+  },
+  {
+   "n": "n4",
+   "title": "مثال ٢: حاصل الضرب معلوم",
+   "audio": "audio/3-1/n4.mp3",
+   "dur": "22.28"
+  },
+  {
+   "n": "n5",
+   "title": "مثال ٣: جذر مركب معلوم",
+   "audio": "audio/3-1/n5.mp3",
+   "dur": "19.28"
+  },
+  {
+   "n": "n6",
+   "title": "تكوين المعادلة من جذريها",
+   "audio": "audio/3-1/n6.mp3",
+   "dur": "26.20"
+  },
+  {
+   "n": "n7",
+   "title": "مثال ٥: جذور مركبة",
+   "audio": "audio/3-1/n7.mp3",
+   "dur": "17.36"
+  },
+  {
+   "n": "n8",
+   "title": "مثال ٦: جذور جديدة من جذور معادلة",
+   "audio": "audio/3-1/n8.mp3",
+   "dur": "24.68"
+  },
+  {
+   "n": "n9",
+   "title": "حاول أن تحل",
+   "audio": "audio/3-1/n9.mp3",
+   "dur": "20.72"
+  },
+  {
+   "n": "n10",
+   "title": "تمارين الكتاب",
+   "audio": "audio/3-1/n10.mp3",
+   "dur": "21.96"
+  },
+  {
+   "n": "n11",
+   "title": "خلاصة وأخطاء شائعة",
+   "audio": "audio/3-1/n11.mp3",
+   "dur": "22.88"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "قبل ما نبدأ: من الجذور للمعاملات",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n1",
+     "html": "<p>إحنا عارفين إن جذري المعادلة <span class='math'>٤س<sup>٢</sup> − ٨س + ٣ = ٠</span> هما <span class='math'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></span> و <span class='math'><span class='frac'><span class='num'>٣</span><span class='den'>٢</span></span></span>.</p><p>مجموع الجذرين <span class='math'>= <span class='frac'><span class='num'>١</span><span class='den'>٢</span></span> + <span class='frac'><span class='num'>٣</span><span class='den'>٢</span></span> = <span class='frac'><span class='num'>٤</span><span class='den'>٢</span></span> = ٢</span>، وحاصل ضربهما <span class='math'>= <span class='frac'><span class='num'>١</span><span class='den'>٢</span></span> × <span class='frac'><span class='num'>٣</span><span class='den'>٢</span></span> = <span class='frac'><span class='num'>٣</span><span class='den'>٤</span></span></span>.</p>"
+    },
+    {
+     "type": "callout",
+     "variant": "book",
+     "narr": "n1",
+     "title": "سؤال الدرس",
+     "html": "<p>«هل توجد علاقة بين مجموع جذري المعادلة ومعاملات حدودها؟ وهل توجد علاقة بين حاصل ضرب جذري المعادلة ومعاملات حدودها؟»</p><p class='src'>كتاب الرياضيات — الصف الأول الثانوي، ص ١٤</p>"
+    },
+    {
+     "type": "para",
+     "html": "<p>الإجابة أيوه، والعلاقتين دول هي أهم حاجة في الدرس ده، لأنهم بيخلّونا نعرف المجموع وحاصل الضرب <b>من غير ما نحل</b> المعادلة.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "مجموع الجذرين وحاصل ضربهما",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n2",
+     "html": "<p>جذرا المعادلة <span class='math'>أ س<sup>٢</sup> + ب س + جـ = ٠</span> حيث <span class='math'>أ ≠ ٠</span> هما:</p>"
+    },
+    {
+     "type": "math",
+     "html": "<span class='eq-line'>ل = <span class='frac'><span class='num'>−ب + √(ب<sup>٢</sup> − ٤أجـ)</span><span class='den'>٢أ</span></span> &nbsp;،&nbsp; م = <span class='frac'><span class='num'>−ب − √(ب<sup>٢</sup> − ٤أجـ)</span><span class='den'>٢أ</span></span></span>",
+     "caption": "جذرا المعادلة التربيعية."
+    },
+    {
+     "type": "math",
+     "html": "<span class='eq-line'>ل + م = −<span class='frac'><span class='num'>ب</span><span class='den'>أ</span></span> &nbsp;&nbsp;،&nbsp;&nbsp; ل م = <span class='frac'><span class='num'>جـ</span><span class='den'>أ</span></span></span>",
+     "caption": "مجموع الجذرين وحاصل ضربهما بدلالة المعاملات."
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "ليه؟ (إثبات سريع)",
+     "html": "<p>بالجمع: <span class='math'>ل + م = <span class='frac'><span class='num'>−٢ب</span><span class='den'>٢أ</span></span> = −<span class='frac'><span class='num'>ب</span><span class='den'>أ</span></span></span>.</p><p>بالضرب: <span class='math'>ل م = <span class='frac'><span class='num'>ب<sup>٢</sup> − (ب<sup>٢</sup> − ٤أجـ)</span><span class='den'>٤أ<sup>٢</sup></span></span> = <span class='frac'><span class='num'>٤أجـ</span><span class='den'>٤أ<sup>٢</sup></span></span> = <span class='frac'><span class='num'>جـ</span><span class='den'>أ</span></span></span>.</p>"
+    },
+    {
+     "type": "terms",
+     "items": [
+      {
+       "ar": "مجموع جذرين",
+       "en": "Sum of two roots",
+       "def": "ل + م = −ب ÷ أ."
+      },
+      {
+       "ar": "حاصل ضرب جذرين",
+       "en": "Product of two roots",
+       "def": "ل م = جـ ÷ أ."
+      },
+      {
+       "ar": "تكوين المعادلة",
+       "en": "Forming the equation",
+       "def": "س² − (ل+م)س + ل م = ٠."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "مثال ١: مجموع وحاصل ضرب بدون حل",
+   "blocks": [
+    {
+     "type": "example",
+     "no": 1,
+     "title": "دون حل المعادلة أوجد المجموع وحاصل الضرب",
+     "source": "الكتاب ص ١٤",
+     "html": "<p>دون حل المعادلة أوجد مجموع وحاصل ضرب جذري المعادلة: <span class='math'>٢س<sup>٢</sup> + ٥س − ١٢ = ٠</span></p>",
+     "steps": [
+      {
+       "math": "أ = ٢ ، ب = ٥ ، جـ = −١٢",
+       "note": "نحدد المعاملات بإشاراتها."
+      },
+      {
+       "math": "مجموع الجذرين = −<span class='frac'><span class='num'>ب</span><span class='den'>أ</span></span> = −<span class='frac'><span class='num'>٥</span><span class='den'>٢</span></span>",
+       "note": "الإشارة السالبة جزء من القانون."
+      },
+      {
+       "math": "حاصل ضرب الجذرين = <span class='frac'><span class='num'>جـ</span><span class='den'>أ</span></span> = <span class='frac'><span class='num'>−١٢</span><span class='den'>٢</span></span> = −٦",
+       "note": "قسمة بسيطة."
+      }
+     ],
+     "answer": "المجموع = −٥/٢ ، حاصل الضرب = −٦"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل ١",
+     "items": [
+      "أ) <span class='math'>٢س<sup>٢</sup> + س − ٦ = ٠</span>",
+      "ب) <span class='math'>٢س<sup>٢</sup> = ٢٣س − ٣٠</span>",
+      "جـ) <span class='math'>(٢س − ٣)(س + ٢) = ٠</span>"
+     ],
+     "note": "الإجابات: أ) المجموع = −١/٢ وحاصل الضرب = −٣. ب) بعد الترتيب ٢س² − ٢٣س + ٣٠ = ٠ فالمجموع = ٢٣/٢ وحاصل الضرب = ١٥. جـ) بعد الفك ٢س² + س − ٦ = ٠ فالمجموع = −١/٢ وحاصل الضرب = −٣."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "مثال ٢: حاصل الضرب معلوم",
+   "blocks": [
+    {
+     "type": "example",
+     "no": 2,
+     "title": "أوجد قيمة ك ثم حل المعادلة",
+     "source": "الكتاب ص ١٥",
+     "html": "<p>إذا كان حاصل ضرب جذري المعادلة <span class='math'>٢س<sup>٢</sup> − ٣س + ك = ٠</span> يساوي ١، فأوجد قيمة <span class='math'>ك</span> ثم حل المعادلة.</p>",
+     "steps": [
+      {
+       "math": "<span class='frac'><span class='num'>ك</span><span class='den'>٢</span></span> = ١ ∴ ك = ٢",
+       "note": "حاصل الضرب = جـ ÷ أ."
+      },
+      {
+       "math": "المعادلة: ٢س<sup>٢</sup> − ٣س + ٢ = ٠",
+       "note": "بعد التعويض بقيمة ك."
+      },
+      {
+       "math": "المميز = ٩ − ١٦ = −٧",
+       "note": "المميز سالب فالجذران مركبان."
+      },
+      {
+       "math": "س = <span class='frac'><span class='num'>٣ ± √٧ ت</span><span class='den'>٤</span></span>",
+       "note": "القانون العام مع √−٧ = √٧ ت."
+      }
+     ],
+     "answer": "ك = ٢ ، ومجموعة الحل = {٣/٤ + (√٧/٤)ت ، ٣/٤ − (√٧/٤)ت}"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل ٢ و ٣",
+     "items": [
+      "٢) إذا كان حاصل ضرب جذري المعادلة <span class='math'>٣س<sup>٢</sup> + ١٠س − جـ = ٠</span> هو −٨/٣ فأوجد قيمة <span class='math'>جـ</span>، ثم حل المعادلة.",
+      "٣) إذا كان مجموع جذري المعادلة <span class='math'>٢س<sup>٢</sup> + ب س − ٥ = ٠</span> هو −٣/٢ فأوجد قيمة <span class='math'>ب</span>، ثم حل المعادلة."
+     ],
+     "note": "الإجابات: ٢) −جـ ÷ ٣ = −٨/٣ فجـ = ٨، والمعادلة ٣س² + ١٠س − ٨ = ٠ وجذراها ٢/٣ و −٤. ٣) −ب ÷ ٢ = −٣/٢ فب = ٣، والمعادلة ٢س² + ٣س − ٥ = ٠ وجذراها ١ و −٥/٢."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "مثال ٣: أحد الجذرين عدد مركب",
+   "blocks": [
+    {
+     "type": "example",
+     "no": 3,
+     "title": "الجذر الآخر وقيمة أ",
+     "source": "الكتاب ص ١٦",
+     "html": "<p>إذا كان <span class='math'>١ + ت</span> هو أحد جذور المعادلة <span class='math'>س<sup>٢</sup> − ٢س + أ = ٠</span> حيث <span class='math'>ت ∈ ع</span>، فأوجد: أ) الجذر الآخر &nbsp; ب) قيمة <span class='math'>أ</span></p>",
+     "steps": [
+      {
+       "math": "أ = ١ ، ب = −٢ ، جـ = أ",
+       "note": "المعاملات."
+      },
+      {
+       "math": "مجموع الجذرين = −<span class='frac'><span class='num'>−٢</span><span class='den'>١</span></span> = ٢",
+       "note": "من القانون."
+      },
+      {
+       "math": "الجذر الآخر = ٢ − (١ + ت) = ١ − ت",
+       "note": "لأن مجموع الجذرين ٢."
+      },
+      {
+       "math": "حاصل الضرب = (١ + ت)(١ − ت) = ١ − ت<sup>٢</sup> = ١ + ١ = ٢",
+       "note": "لأن ت² = −١."
+      },
+      {
+       "math": "∴ أ = ٢",
+       "note": "لأن حاصل الضرب = جـ ÷ أ = أ."
+      }
+     ],
+     "answer": "الجذر الآخر = ١ − ت ، أ = ٢"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل ٤",
+     "items": [
+      "إذا كان <span class='math'>٢ + ت</span> هو أحد جذور المعادلة <span class='math'>س<sup>٢</sup> − ٤س + ب = ٠</span> حيث <span class='math'>ب ∈ ع</span>، فأوجد: أ) الجذر الآخر &nbsp; ب) قيمة <span class='math'>ب</span>"
+     ],
+     "note": "الإجابة: الجذر الآخر = ٢ − ت، وب = (٢ + ت)(٢ − ت) = ٤ + ١ = ٥."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "تكوين المعادلة التربيعية من جذريها",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n6",
+     "html": "<p>لو قسمنا طرفي <span class='math'>أ س<sup>٢</sup> + ب س + جـ = ٠</span> على <span class='math'>أ</span> نجد <span class='math'>س<sup>٢</sup> + <span class='frac'><span class='num'>ب</span><span class='den'>أ</span></span>س + <span class='frac'><span class='num'>جـ</span><span class='den'>أ</span></span> = ٠</span>، وبما إن <span class='math'>−<span class='frac'><span class='num'>ب</span><span class='den'>أ</span></span> = ل + م</span> و <span class='math'><span class='frac'><span class='num'>جـ</span><span class='den'>أ</span></span> = ل م</span>، فالمعادلة اللي جذراها ل، م هي:</p>"
+    },
+    {
+     "type": "math",
+     "html": "<span class='eq-line'>س<sup>٢</sup> − (ل + م)س + ل م = ٠</span>",
+     "caption": "صيغة تكوين المعادلة التربيعية بمعلومية جذريها."
+    },
+    {
+     "type": "example",
+     "no": 4,
+     "title": "كوّن المعادلة التي جذراها ٤، −٣",
+     "source": "الكتاب ص ١٦",
+     "html": "<p>كوّن المعادلة التربيعية التي جذراها <span class='math'>٤ ، −٣</span></p>",
+     "steps": [
+      {
+       "math": "ل + م = ٤ + (−٣) = ١",
+       "note": "المجموع."
+      },
+      {
+       "math": "ل م = ٤ × (−٣) = −١٢",
+       "note": "حاصل الضرب."
+      },
+      {
+       "math": "س<sup>٢</sup> − (١)س + (−١٢) = ٠",
+       "note": "نعوّض في الصيغة."
+      },
+      {
+       "math": "س<sup>٢</sup> − س − ١٢ = ٠",
+       "note": "المعادلة المطلوبة."
+      }
+     ],
+     "answer": "س<sup>٢</sup> − س − ١٢ = ٠"
+    },
+    {
+     "type": "example",
+     "no": 5,
+     "title": "جذران كسريان فيهما ت",
+     "source": "الكتاب ص ١٦",
+     "html": "<p>كوّن المعادلة التربيعية التي جذراها <span class='math'><span class='frac'><span class='num'>٢ + ٢ت</span><span class='den'>١ − ت</span></span></span> و <span class='math'><span class='frac'><span class='num'>−٢ − ٤ت</span><span class='den'>٢ − ت</span></span></span></p>",
+     "steps": [
+      {
+       "math": "ل = <span class='frac'><span class='num'>٢ + ٢ت</span><span class='den'>١ − ت</span></span> × <span class='frac'><span class='num'>١ + ت</span><span class='den'>١ + ت</span></span> = <span class='frac'><span class='num'>٤ت</span><span class='den'>٢</span></span> = ٢ت",
+       "note": "نضرب في مرافق المقام."
+      },
+      {
+       "math": "م = <span class='frac'><span class='num'>−٢ − ٤ت</span><span class='den'>٢ − ت</span></span> × <span class='frac'><span class='num'>٢ + ت</span><span class='den'>٢ + ت</span></span> = <span class='frac'><span class='num'>−١٠ت</span><span class='den'>٥</span></span> = −٢ت",
+       "note": "نفس الطريقة."
+      },
+      {
+       "math": "ل + م = ٢ت − ٢ت = ٠ &nbsp;،&nbsp; ل م = ٢ت × (−٢ت) = −٤ت<sup>٢</sup> = ٤",
+       "note": "ت² = −١."
+      },
+      {
+       "math": "س<sup>٢</sup> − ٠ × س + ٤ = ٠ ∴ س<sup>٢</sup> + ٤ = ٠",
+       "note": "المعادلة المطلوبة."
+      }
+     ],
+     "answer": "س<sup>٢</sup> + ٤ = ٠"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل ٥",
+     "items": [
+      "كوّن المعادلة التربيعية في كل مما يأتي بمعلومية جذريها: أ) <span class='math'>٣ ، −٥</span> &nbsp; ب) <span class='math'>−٩ت ، ٩ت</span> &nbsp; جـ) <span class='math'><span class='frac'><span class='num'>ت</span><span class='den'>٣</span></span> ، <span class='frac'><span class='num'>٣ + ت</span><span class='den'>١ − ت</span></span></span>"
+     ],
+     "note": "الإجابات: أ) س² + ٢س − ١٥ = ٠. ب) س² + ٨١ = ٠. جـ) الجذر التاني = ١ + ٢ت، والمجموع = ١ + ٧/٣ ت وحاصل الضرب = −٢/٣ + ١/٣ ت، فالمعادلة ٣س² − (٣ + ٧ت)س + (−٢ + ت) = ٠."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "تفكير ناقد: منحنيات تمر بنقطتين",
+   "blocks": [
+    {
+     "type": "callout",
+     "variant": "book",
+     "title": "من الكتاب ص ١٧",
+     "html": "<p>«الشكل المجاور يمثل مجموعة من منحنيات بعض الدوال التربيعية التي يمر كل منها بالنقطتين <span class='math'>(٢، ٠)</span> و <span class='math'>(−٢، ٠)</span>. أوجد قاعدة كل دالة من هذه الدوال.»</p>"
+    },
+    {
+     "type": "figpanel",
+     "fig": "quadraticExplore",
+     "title": "كل المنحنيات اللي جذراها ٢ و −٢",
+     "hint": "غيّر قيمة أ ولاحظ إن الجذرين ثابتين والمجموع صفر"
+    },
+    {
+     "type": "callout",
+     "variant": "tip",
+     "title": "إجابة مقترحة",
+     "html": "<p>أي دالة جذراها <span class='math'>٢</span> و <span class='math'>−٢</span> مجموع جذريها صفر وحاصل ضربهما <span class='math'>−٤</span>، فالمعادلة <span class='math'>س<sup>٢</sup> − ٤ = ٠</span>، وقاعدة كل دالة على الصورة <span class='math'>د(س) = أ(س<sup>٢</sup> − ٤)</span> حيث <span class='math'>أ ≠ ٠</span>؛ فلو <span class='math'>أ > ٠</span> يكون المنحنى مفتوحًا لأعلى، ولو <span class='math'>أ < ٠</span> يكون مفتوحًا لأسفل.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "مثال ٦: معادلة جديدة من جذور معادلة معروفة",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n8",
+     "html": "<p>لو عايزين معادلة جذراها <span class='math'>ل<sup>٢</sup> ، م<sup>٢</sup></span>، فبنحتاج مجموع المربعين وحاصل ضربهما، وبنسخدم:</p>"
+    },
+    {
+     "type": "math",
+     "html": "<span class='eq-line'>ل<sup>٢</sup> + م<sup>٢</sup> = (ل + م)<sup>٢</sup> − ٢ل م &nbsp;&nbsp;،&nbsp;&nbsp; (ل − م)<sup>٢</sup> = (ل + م)<sup>٢</sup> − ٤ل م &nbsp;&nbsp;،&nbsp;&nbsp; ل<sup>٢</sup>م<sup>٢</sup> = (ل م)<sup>٢</sup></span>",
+     "caption": "متطابقات أساسية بتُستخدم كتير في هذا النوع من الأسئلة."
+    },
+    {
+     "type": "example",
+     "no": 6,
+     "title": "كوّن المعادلة التي جذراها ل²، م²",
+     "source": "الكتاب ص ١٧",
+     "html": "<p>إذا كان ل، م جذري المعادلة <span class='math'>٢س<sup>٢</sup> − ٣س − ١ = ٠</span> فكوّن المعادلة التربيعية التي جذراها <span class='math'>ل<sup>٢</sup> ، م<sup>٢</sup></span></p>",
+     "steps": [
+      {
+       "math": "ل + م = <span class='frac'><span class='num'>٣</span><span class='den'>٢</span></span> &nbsp;،&nbsp; ل م = −<span class='frac'><span class='num'>١</span><span class='den'>٢</span></span>",
+       "note": "من المعاملات مباشرة."
+      },
+      {
+       "math": "ل<sup>٢</sup> + م<sup>٢</sup> = <span class='frac'><span class='num'>٩</span><span class='den'>٤</span></span> + ١ = <span class='frac'><span class='num'>١٣</span><span class='den'>٤</span></span>",
+       "note": "(٣/٢)² − ٢(−١/٢) = ٩/٤ + ١."
+      },
+      {
+       "math": "ل<sup>٢</sup>م<sup>٢</sup> = (−<span class='frac'><span class='num'>١</span><span class='den'>٢</span></span>)<sup>٢</sup> = <span class='frac'><span class='num'>١</span><span class='den'>٤</span></span>",
+       "note": "مربع حاصل الضرب."
+      },
+      {
+       "math": "س<sup>٢</sup> − <span class='frac'><span class='num'>١٣</span><span class='den'>٤</span></span>س + <span class='frac'><span class='num'>١</span><span class='den'>٤</span></span> = ٠",
+       "note": "نضرب في ٤."
+      },
+      {
+       "math": "٤س<sup>٢</sup> − ١٣س + ٤ = ٠",
+       "note": "المعادلة المطلوبة."
+      }
+     ],
+     "answer": "٤س<sup>٢</sup> − ١٣س + ٤ = ٠"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل ٦",
+     "items": [
+      "في المعادلة السابقة <span class='math'>٢س<sup>٢</sup> − ٣س − ١ = ٠</span> كوّن المعادلات التربيعية التي جذراها كالآتي: أ) <span class='math'>١/ل ، ١/م</span> &nbsp; ب) <span class='math'>ل/م ، م/ل</span> &nbsp; جـ) <span class='math'>ل + م ، ل م</span>"
+     ],
+     "note": "الإجابات: أ) المجموع = (ل+م)/(ل م) = −٣ وحاصل الضرب = ١/(ل م) = −٢، فالمعادلة س² + ٣س − ٢ = ٠. ب) المجموع = (ل²+م²)/(ل م) = −١٣/٢ وحاصل الضرب = ١، فالمعادلة ٢س² + ١٣س + ٢ = ٠. جـ) المجموع = ١ وحاصل الضرب = −٣/٤، فالمعادلة ٤س² − ٤س − ٣ = ٠."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "تحقق من فهمك",
+   "blocks": [
+    {
+     "type": "activity",
+     "title": "من الكتاب ص ١٧",
+     "items": [
+      "١) في كل مما يأتي كوّن المعادلة التربيعية التي جذراها: أ) <span class='math'>٣/٤ ، ٤/٣</span> &nbsp; ب) <span class='math'>٢ − √٣ ، ٢ + √٣</span> &nbsp; جـ) <span class='math'>٢ + ٢√٣ ت ، ٢ − ٢√٣ ت</span>",
+      "٢) إذا كان ل، م هما جذرا المعادلة <span class='math'>س<sup>٢</sup> + ٣س − ٥ = ٠</span> فكوّن المعادلة التربيعية التي جذراها <span class='math'>ل<sup>٢</sup> ، م<sup>٢</sup></span>"
+     ],
+     "note": "الإجابات: ١) أ) ١٢س² − ٢٥س + ١٢ = ٠. ب) س² − ٤س + ١ = ٠. جـ) س² − ٤س + ١٦ = ٠. ٢) ل+م = −٣ و ل م = −٥، فالمجموع = ١٩ وحاصل الضرب = ٢٥، والمعادلة س² − ١٩س + ٢٥ = ٠."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "تمارين الكتاب (١–٣)",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n10",
+     "html": "<p>تمارين الكتاب ص ١٨ و١٩ زي ما هي. جرّب الأول وبعدين راجع الإجابات.</p>"
+    },
+    {
+     "type": "activity",
+     "title": "أولًا: أكمل ما يأتي",
+     "items": [
+      "١) إذا كان <span class='math'>س = ٣</span> أحد جذري المعادلة <span class='math'>س<sup>٢</sup> + م س − ٢٧ = ٠</span> فإن <span class='math'>م = ......</span>، الجذر الآخر <span class='math'>= ......</span>",
+      "٢) إذا كان حاصل ضرب جذري المعادلة <span class='math'>٢س<sup>٢</sup> + ٧س + ٣ك = ٠</span> يساوي مجموع جذري المعادلة <span class='math'>س<sup>٢</sup> − (ك + ٤)س = ٠</span> فإن <span class='math'>ك = ......</span>",
+      "٣) المعادلة التربيعية التي كل من جذريها يزيد ١ عن كل من جذري المعادلة <span class='math'>س<sup>٢</sup> − ٣س + ٢ = ٠</span> هي ......",
+      "٤) المعادلة التربيعية التي كل من جذريها ينقص ١ عن كل من جذري المعادلة <span class='math'>س<sup>٢</sup> − ٥س + ٦ = ٠</span> هي ......"
+     ],
+     "note": "الإجابات: ١) م = ٦ والجذر الآخر = −٩. ٢) ك = ٨. ٣) س² − ٥س + ٦ = ٠. ٤) س² − ٣س + ٢ = ٠."
+    },
+    {
+     "type": "activity",
+     "title": "ثانيًا: الاختيار من متعدد",
+     "items": [
+      "٥) إذا كان أحد جذري المعادلة <span class='math'>س<sup>٢</sup> − ٣س + جـ = ٠</span> ضعف الآخر فإن جـ تساوي: أ) −٤ &nbsp; ب) −٢ &nbsp; جـ) ٢ &nbsp; د) ٤",
+      "٦) إذا كان أحد جذري المعادلة <span class='math'>أس<sup>٢</sup> − ٣س + ٢ = ٠</span> معكوسًا ضربيًا للآخر فإن أ تساوي: أ) ١/٣ &nbsp; ب) ١/٤ &nbsp; جـ) ٢ &nbsp; د) ٣",
+      "٧) إذا كان أحد جذري المعادلة <span class='math'>س<sup>٢</sup> − (ب − ٣)س + ٥ = ٠</span> معكوسًا جمعيًا للآخر فإن ب تساوي: أ) −٥ &nbsp; ب) −٣ &nbsp; جـ) ٣ &nbsp; د) ٥"
+     ],
+     "note": "الإجابات: ٥) جـ (٢) لأن الجذرين ١ و ٢. ٦) جـ (٢) لأن حاصل الضرب = ١. ٧) جـ (٣) لأن المجموع = ٠."
+    },
+    {
+     "type": "activity",
+     "title": "ثالثًا: أجب عن الأسئلة الآتية",
+     "items": [
+      "٨) أوجد مجموع وحاصل ضرب جذري كل معادلة: أ) <span class='math'>٣س<sup>٢</sup> + ١٩س − ١٤ = ٠</span> &nbsp; ب) <span class='math'>٤س<sup>٢</sup> + ٤س − ٣٥ = ٠</span>",
+      "٩) أوجد قيمة أ ثم الجذر الآخر: أ) إذا كان <span class='math'>س = −١</span> أحد جذري <span class='math'>س<sup>٢</sup> − ٢س + أ = ٠</span> &nbsp; ب) إذا كان <span class='math'>س = ٢</span> أحد جذري <span class='math'>أس<sup>٢</sup> − ٥س + أ = ٠</span>",
+      "١٠) أوجد قيمة أ، ب إذا كان: أ) <span class='math'>٢ ، ٥</span> جذرا <span class='math'>س<sup>٢</sup> + أس + ب = ٠</span> &nbsp; ب) <span class='math'>−٣ ، ٧</span> جذرا <span class='math'>أس<sup>٢</sup> − ب س − ٢١ = ٠</span> &nbsp; جـ) <span class='math'>١ ، ٢/٣</span> جذرا <span class='math'>أس<sup>٢</sup> − س + ب = ٠</span> &nbsp; د) <span class='math'>٢√٣ ت ، −٢√٣ ت</span> جذرا <span class='math'>س<sup>٢</sup> + أس + ب = ٠</span>",
+      "١١) ابحث نوع الجذرين لكل معادلة ثم أوجد مجموعة الحل: أ) <span class='math'>س<sup>٢</sup> + ٢س − ٣٥ = ٠</span> &nbsp; ب) <span class='math'>٢س<sup>٢</sup> + ٣س + ٧ = ٠</span> &nbsp; جـ) <span class='math'>س(س − ٤) + ٥ = ٠</span> &nbsp; د) <span class='math'>٣س(٣س − ٨) + ١٦ = ٠</span>",
+      "١٢) أوجد قيمة جـ التي تجعل جذري <span class='math'>جـ س<sup>٢</sup> − ١٢س + ٩ = ٠</span> متساويين.",
+      "١٣) أوجد قيمة أ التي تجعل جذري <span class='math'>س<sup>٢</sup> − ٣س + ٢ + ١/أ = ٠</span> متساويين.",
+      "١٤) أوجد قيمة جـ التي تجعل جذري <span class='math'>٣س<sup>٢</sup> − ٥س + جـ = ٠</span> متساويين، ثم أوجد الجذرين.",
+      "١٥) أوجد قيمة ك التي تجعل أحد جذري <span class='math'>س<sup>٢</sup> + (ك − ١)س − ٣ = ٠</span> هو المعكوس الجمعي للجذر الآخر.",
+      "١٦) أوجد قيمة ك التي تجعل أحد جذري <span class='math'>٤ك س<sup>٢</sup> + ٧س + ك<sup>٢</sup> + ٤ = ٠</span> هو المعكوس الضربي للجذر الآخر.",
+      "١٧) كوّن معادلة الدرجة الثانية التي جذراها: أ) <span class='math'>−٢ ، ٤</span> &nbsp; ب) <span class='math'>−٥ت ، ٥ت</span> &nbsp; جـ) <span class='math'>٢/٣ ، ٣/٢</span> &nbsp; د) <span class='math'>١ − ٣ت ، ١ + ٣ت</span> &nbsp; هـ) <span class='math'>٢ − ٢√٢ ت ، ٢ + ٢√٢ ت</span>",
+      "١٨) أوجد المعادلة التربيعية التي جذراها ضعفا جذري المعادلة <span class='math'>٢س<sup>٢</sup> − ٨س + ٥ = ٠</span>",
+      "١٩) أوجد المعادلة التربيعية التي كل من جذريها يزيد بمقدار ١ عن كل من جذري المعادلة <span class='math'>س<sup>٢</sup> − ٧س − ٩ = ٠</span>",
+      "٢٠) أوجد المعادلة التربيعية التي كل من جذريها يساوي مربع نظيره من جذري المعادلة <span class='math'>س<sup>٢</sup> + ٣س − ٥ = ٠</span>",
+      "٢١) إذا كان ل، م جذري المعادلة <span class='math'>س<sup>٢</sup> − ٧س + ٣ = ٠</span> فأوجد معادلة الدرجة الثانية التي جذراها: أ) <span class='math'>٢ل ، ٢م</span> &nbsp; ب) <span class='math'>ل + ٢ ، م + ٢</span> &nbsp; جـ) <span class='math'>ل/م ، م/ل</span> &nbsp; د) <span class='math'>ل + م ، ل م</span>"
+     ],
+     "note": "إجابات مختصرة: ٨) أ) المجموع −١٩/٣ وحاصل الضرب −١٤/٣. ب) −١ و −٣٥/٤. ٩) أ) أ = −٣ والجذر الآخر ٣. ب) أ = ٢ والجذر الآخر ١/٢. ١٠) أ) أ = −٧، ب = ١٠. ب) أ = ١، ب = ٤. جـ) أ = ٣/٥، ب = ٢/٥. د) أ = ٠، ب = ١٢. ١١) أ) جذران حقيقيان مختلفان، مجموعة الحل {٥، −٧}. ب) مركبان، (٣− ± √٤٧ ت)/٤. جـ) مركبان، ٢ ± ت. د) جذر مكرّر ٤/٣. ١٢) جـ = ٤. ١٣) أ = ٤. ١٤) جـ = ٢٥/١٢ والجذر ٥/٦. ١٥) ك = ١. ١٦) ك = ٢. ١٧) أ) س² − ٢س − ٨ = ٠. ب) س² + ٢٥ = ٠. جـ) ٦س² − ١٣س + ٦ = ٠. د) س² − ٢س + ١٠ = ٠. هـ) س² − ٤س + ١٢ = ٠. ١٨) س² − ٨س + ١٠ = ٠. ١٩) س² − ٩س − ١ = ٠. ٢٠) س² − ١٩س + ٢٥ = ٠. ٢١) أ) س² − ١٤س + ١٢ = ٠. ب) س² − ١١س + ٢١ = ٠. جـ) ٣س² − ٤٣س + ٣ = ٠. د) س² − ١٠س + ٢١ = ٠."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "خلاصة الدرس وأخطاء شائعة",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "المطلوب",
+      "القانون"
+     ],
+     "rows": [
+      [
+       "مجموع الجذرين",
+       "<span class='math'>ل + م = −ب ÷ أ</span>"
+      ],
+      [
+       "حاصل ضرب الجذرين",
+       "<span class='math'>ل م = جـ ÷ أ</span>"
+      ],
+      [
+       "معادلة جذراها ل، م",
+       "<span class='math'>س<sup>٢</sup> − (ل + م)س + ل م = ٠</span>"
+      ],
+      [
+       "ل² + م²",
+       "<span class='math'>(ل + م)<sup>٢</sup> − ٢ل م</span>"
+      ]
+     ],
+     "caption": "ملخص قوانين الدرس."
+    },
+    {
+     "type": "callout",
+     "variant": "warn",
+     "narr": "n11",
+     "title": "أخطاء شائعة",
+     "html": "<ul><li>نسيان الإشارة السالبة في <span class='math'>−ب ÷ أ</span>.</li><li>استخدام <span class='math'>جـ ÷ أ</span> للمجموع بدل حاصل الضرب.</li><li>عدم ترتيب المعادلة على الصورة <span class='math'>أس<sup>٢</sup> + ب س + جـ = ٠</span> قبل تحديد المعاملات.</li><li>نسيان أن <span class='math'>ت<sup>٢</sup> = −١</span> عند حساب حاصل ضرب جذرين فيهما ت.</li></ul>"
+    },
+    {
+     "type": "mount",
+     "mount": "progress"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "أدوات الدرس: اختبر نفسك وذاكر",
+   "blocks": [
+    {
+     "type": "mount",
+     "mount": "quiz",
+     "mode": "quick",
+     "count": "10",
+     "title": "اختبار سريع (١٠ أسئلة عشوائية)"
+    },
+    {
+     "type": "mount",
+     "mount": "quiz",
+     "mode": "unit",
+     "title": "اختبار شامل على الدرس"
+    },
+    {
+     "type": "mount",
+     "mount": "flashcards"
+    },
+    {
+     "type": "mount",
+     "mount": "lawsheet"
+    },
+    {
+     "type": "mount",
+     "mount": "calc-quadratic"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "تحقق من فهمك",
+   "blocks": [
+    {
+     "type": "activity",
+     "title": "أسئلة سريعة",
+     "items": [
+      "أوجد مجموع وحاصل ضرب جذري المعادلة <span class='math'>٣س<sup>٢</sup> − ٧س + ٢ = ٠</span>.",
+      "كوّن المعادلة التي جذراها <span class='math'>−٤ ، ٦</span>.",
+      "إذا كان ل، م جذري <span class='math'>س<sup>٢</sup> − ٥س + ٦ = ٠</span> فأوجد <span class='math'>ل<sup>٢</sup> + م<sup>٢</sup></span>."
+     ],
+     "note": "الإجابات: ١) المجموع ٧/٣ وحاصل الضرب ٢/٣. ٢) س² − ٢س − ٢٤ = ٠. ٣) ٢٥ − ١٢ = ١٣."
+    }
+   ]
+  }
+ ]
+}

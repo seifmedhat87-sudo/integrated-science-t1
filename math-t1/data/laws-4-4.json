@@ -1,0 +1,90 @@
+{
+ "lesson": "4-4",
+ "title": "قوانين الدرس ٤-٤ — الزوايا المتنسبة",
+ "cards": [
+  {
+   "id": "l1",
+   "title": "تعريف الزاويتين المتنسبتين",
+   "front": "إيه هما الزاويتين المتنسبتين؟",
+   "back": "زاويتان مجموعهما أو الفرق بينهما = عدد صحيح من القوائم (مضاعف صحيح لـ ١٨٠°).",
+   "short": "متنسبتان: المجموع أو الفرق = ١٨٠° × ن"
+  },
+  {
+   "id": "l2",
+   "title": "١٨٠° <bdi dir='ltr'>− θ</bdi>",
+   "front": "جا، جتا، ظا للزاوية (١٨٠° <bdi dir='ltr'>− θ</bdi>)",
+   "back": "جا = جا<bdi dir='ltr'>θ</bdi><br>جتا = −جتا<bdi dir='ltr'>θ</bdi><br>ظا = −ظا<bdi dir='ltr'>θ</bdi><br>قتا = قتا<bdi dir='ltr'>θ</bdi><br>قا = −قا<bdi dir='ltr'>θ</bdi><br>ظتا = −ظتا<bdi dir='ltr'>θ</bdi>",
+   "short": "جا(١٨٠°<bdi dir='ltr'>−θ</bdi>) = جا<bdi dir='ltr'>θ</bdi> ، جتا = −جتا<bdi dir='ltr'>θ</bdi> ، ظا = −ظا<bdi dir='ltr'>θ</bdi>"
+  },
+  {
+   "id": "l3",
+   "title": "١٨٠° <bdi dir='ltr'>+ θ</bdi>",
+   "front": "جا، جتا، ظا للزاوية (١٨٠° <bdi dir='ltr'>+ θ</bdi>)",
+   "back": "جا = −جا<bdi dir='ltr'>θ</bdi><br>جتا = −جتا<bdi dir='ltr'>θ</bdi><br>ظا = ظا<bdi dir='ltr'>θ</bdi><br>قتا = −قتا<bdi dir='ltr'>θ</bdi><br>قا = −قا<bdi dir='ltr'>θ</bdi><br>ظتا = ظتا<bdi dir='ltr'>θ</bdi>",
+   "short": "جا(١٨٠°<bdi dir='ltr'>+θ</bdi>) = −جا<bdi dir='ltr'>θ</bdi> ، جتا = −جتا<bdi dir='ltr'>θ</bdi> ، ظا = ظا<bdi dir='ltr'>θ</bdi>"
+  },
+  {
+   "id": "l4",
+   "title": "٣٦٠° <bdi dir='ltr'>− θ</bdi>",
+   "front": "جا، جتا، ظا للزاوية (٣٦٠° <bdi dir='ltr'>− θ</bdi>)",
+   "back": "جا = −جا<bdi dir='ltr'>θ</bdi><br>جتا = جتا<bdi dir='ltr'>θ</bdi><br>ظا = −ظا<bdi dir='ltr'>θ</bdi><br>قتا = −قتا<bdi dir='ltr'>θ</bdi><br>قا = قا<bdi dir='ltr'>θ</bdi><br>ظتا = −ظتا<bdi dir='ltr'>θ</bdi>",
+   "short": "جا(٣٦٠°<bdi dir='ltr'>−θ</bdi>) = −جا<bdi dir='ltr'>θ</bdi> ، جتا = جتا<bdi dir='ltr'>θ</bdi> ، ظا = −ظا<bdi dir='ltr'>θ</bdi>"
+  },
+  {
+   "id": "l5",
+   "title": "٩٠° <bdi dir='ltr'>− θ</bdi>",
+   "front": "الدوال المتتامة للزاوية (٩٠° <bdi dir='ltr'>− θ</bdi>)",
+   "back": "جا = جتا<bdi dir='ltr'>θ</bdi><br>جتا = جا<bdi dir='ltr'>θ</bdi><br>ظا = ظتا<bdi dir='ltr'>θ</bdi><br>ظتا = ظا<bdi dir='ltr'>θ</bdi><br>قا = قتا<bdi dir='ltr'>θ</bdi><br>قتا = قا<bdi dir='ltr'>θ</bdi>",
+   "short": "جا(٩٠°<bdi dir='ltr'>−θ</bdi>) = جتا<bdi dir='ltr'>θ</bdi> ، ظا = ظتا<bdi dir='ltr'>θ</bdi> (كل دالة لمتتامتها)"
+  },
+  {
+   "id": "l6",
+   "title": "٩٠° <bdi dir='ltr'>+ θ</bdi>",
+   "front": "الدوال المتتامة للزاوية (٩٠° <bdi dir='ltr'>+ θ</bdi>)",
+   "back": "جا = جتا<bdi dir='ltr'>θ</bdi><br>جتا = −جا<bdi dir='ltr'>θ</bdi><br>ظا = −ظتا<bdi dir='ltr'>θ</bdi><br>ظتا = −ظا<bdi dir='ltr'>θ</bdi><br>قا = −قتا<bdi dir='ltr'>θ</bdi><br>قتا = قا<bdi dir='ltr'>θ</bdi>",
+   "short": "جا(٩٠°<bdi dir='ltr'>+θ</bdi>) = جتا<bdi dir='ltr'>θ</bdi> ، جتا = −جا<bdi dir='ltr'>θ</bdi> ، ظا = −ظتا<bdi dir='ltr'>θ</bdi>"
+  },
+  {
+   "id": "l7",
+   "title": "٢٧٠° <bdi dir='ltr'>− θ</bdi>",
+   "front": "الدوال للزاوية (٢٧٠° <bdi dir='ltr'>− θ</bdi>)",
+   "back": "جا = −جتا<bdi dir='ltr'>θ</bdi><br>جتا = −جا<bdi dir='ltr'>θ</bdi><br>ظا = ظتا<bdi dir='ltr'>θ</bdi><br>ظتا = ظا<bdi dir='ltr'>θ</bdi><br>قا = −قتا<bdi dir='ltr'>θ</bdi><br>قتا = −قا<bdi dir='ltr'>θ</bdi>",
+   "short": "جا(٢٧٠°<bdi dir='ltr'>−θ</bdi>) = −جتا<bdi dir='ltr'>θ</bdi> ، جتا = −جا<bdi dir='ltr'>θ</bdi> ، ظا = ظتا<bdi dir='ltr'>θ</bdi>"
+  },
+  {
+   "id": "l8",
+   "title": "٢٧٠° <bdi dir='ltr'>+ θ</bdi>",
+   "front": "الدوال للزاوية (٢٧٠° <bdi dir='ltr'>+ θ</bdi>)",
+   "back": "جا = −جتا<bdi dir='ltr'>θ</bdi><br>جتا = جا<bdi dir='ltr'>θ</bdi><br>ظا = −ظتا<bdi dir='ltr'>θ</bdi><br>ظتا = −ظا<bdi dir='ltr'>θ</bdi><br>قا = قتا<bdi dir='ltr'>θ</bdi><br>قتا = −قا<bdi dir='ltr'>θ</bdi>",
+   "short": "جا(٢٧٠°<bdi dir='ltr'>+θ</bdi>) = −جتا<bdi dir='ltr'>θ</bdi> ، جتا = جا<bdi dir='ltr'>θ</bdi> ، ظا = −ظتا<bdi dir='ltr'>θ</bdi>"
+  },
+  {
+   "id": "l9",
+   "title": "الحل العام: جا وجتا",
+   "front": "جاα = جتاβ ⟹ ؟",
+   "back": "α = ±β <bdi dir='ltr'>+ π/٢ + ٢π</bdi>ن<br>وكذلك قتاα = قتاβ",
+   "short": "جاα = جتاβ ⟹ α = ±β <bdi dir='ltr'>+ π/٢ + ٢π</bdi>ن"
+  },
+  {
+   "id": "l10",
+   "title": "الحل العام: ظا وظتا",
+   "front": "ظاα = ظتاβ ⟹ ؟",
+   "back": "α + β = <bdi dir='ltr'>π/٢ + π</bdi>ن",
+   "short": "ظاα = ظتاβ ⟹ α + β = <bdi dir='ltr'>π/٢ + π</bdi>ن"
+  },
+  {
+   "id": "l11",
+   "title": "طريقة الحفظ",
+   "front": "إزاي تعرف الدالة بتتحول ولا لأ؟",
+   "back": "لو الزاوية فيها ٩٠° أو ٢٧٠° (فردي): الدالة بتتحول لمتتامتها.<br>لو فيها ١٨٠° أو ٣٦٠° (زوجي): الدالة بتفضل زي ما هي.<br>والإشارة من ربع الزاوية الأصلية.",
+   "short": "فردي (٩٠، ٢٧٠): تحوّل. زوجي (١٨٠، ٣٦٠): تفضل. والإشارة من الربع."
+  },
+  {
+   "id": "l12",
+   "title": "الزوايا السالبة",
+   "front": "جا(<bdi dir='ltr'>−θ</bdi>) و جتا(<bdi dir='ltr'>−θ</bdi>)؟",
+   "back": "جا(<bdi dir='ltr'>−θ</bdi>) = −جا<bdi dir='ltr'>θ</bdi><br>جتا(<bdi dir='ltr'>−θ</bdi>) = جتا<bdi dir='ltr'>θ</bdi><br>(نفس دوال ٣٦٠° <bdi dir='ltr'>− θ</bdi>)",
+   "short": "جا(<bdi dir='ltr'>−θ</bdi>) = −جا<bdi dir='ltr'>θ</bdi> ، جتا(<bdi dir='ltr'>−θ</bdi>) = جتا<bdi dir='ltr'>θ</bdi>"
+  }
+ ]
+}

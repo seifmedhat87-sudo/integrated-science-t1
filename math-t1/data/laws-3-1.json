@@ -1,0 +1,48 @@
+{
+ "lesson": "3-1",
+ "title": "قوانين الدرس ٣-١",
+ "cards": [
+  {
+   "id": "l1",
+   "title": "مجموع الجذرين",
+   "front": "ل، م جذرا المعادلة",
+   "back": "<span class='math'>ل + م = −<span class='frac'><span class='num'>ب</span><span class='den'>أ</span></span></span>",
+   "short": "ل + م = −ب/أ"
+  },
+  {
+   "id": "l2",
+   "title": "حاصل ضرب الجذرين",
+   "front": "ل، م جذرا المعادلة",
+   "back": "<span class='math'>ل م = <span class='frac'><span class='num'>جـ</span><span class='den'>أ</span></span></span>",
+   "short": "ل م = جـ/أ"
+  },
+  {
+   "id": "l3",
+   "title": "تكوين المعادلة",
+   "front": "معادلة جذراها ل، م",
+   "back": "<span class='math'>س<sup>٢</sup> − (ل + م)س + ل م = ٠</span>",
+   "short": "س² − (ل+م)س + ل م = ٠"
+  },
+  {
+   "id": "l4",
+   "title": "مربع المجموع",
+   "front": "ل² + م²",
+   "back": "<span class='math'>ل<sup>٢</sup> + م<sup>٢</sup> = (ل + م)<sup>٢</sup> − ٢ل م</span>",
+   "short": "ل²+م² = (ل+م)² − ٢ل م"
+  },
+  {
+   "id": "l5",
+   "title": "مربع الفرق",
+   "front": "(ل − م)²",
+   "back": "<span class='math'>(ل − م)<sup>٢</sup> = (ل + م)<sup>٢</sup> − ٤ل م</span>",
+   "short": "(ل−م)² = (ل+م)² − ٤ل م"
+  },
+  {
+   "id": "l6",
+   "title": "المقلوبان",
+   "front": "مجموع مقلوبي الجذرين",
+   "back": "<span class='math'><span class='frac'><span class='num'>١</span><span class='den'>ل</span></span> + <span class='frac'><span class='num'>١</span><span class='den'>م</span></span> = <span class='frac'><span class='num'>ل + م</span><span class='den'>ل م</span></span></span>",
+   "short": "١/ل + ١/م = (ل+م)/(ل م)"
+  }
+ ]
+}

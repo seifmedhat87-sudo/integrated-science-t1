@@ -1,0 +1,243 @@
+/* ==========================================================================
+   math-t1 — widgets.css
+   الأدوات التفاعلية: الاختبار، البطاقات، الآلات الحاسبة، كارت القوانين
+   ========================================================================== */
+
+/* ---------- لوحة تقدم الدرس ---------- */
+.progress-panel { display: grid; gap: 14px; }
+.pp-head { display: flex; align-items: center; gap: 12px; }
+.pp-head h3 { margin: 0; font-size: 17px; }
+.pp-pct { font-family: var(--font-head); font-size: 26px; font-weight: 700; color: var(--primary); }
+.pp-parts { display: grid; gap: 8px; }
+.pp-part {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 10px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+.pp-part .bar { grid-column: 1 / -1; height: 6px; }
+.pp-part b { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* ---------- الاختبار ---------- */
+.quiz {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.quiz-head {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  padding: 14px 18px;
+  background: linear-gradient(180deg, var(--primary-soft), var(--surface));
+  border-bottom: 1px solid var(--line);
+}
+.quiz-head h3 { margin: 0; font-size: 17px; }
+.quiz-head .quiz-timer {
+  margin-inline-start: auto;
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-variant-numeric: tabular-nums; font-weight: 700; font-size: 14px;
+}
+.quiz-head .quiz-timer.is-low { color: var(--bad); border-color: var(--bad); background: var(--bad-soft); }
+.quiz-body { padding: 16px 18px; }
+
+.q-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.q-text { font-size: 17px; line-height: 1.9; margin: 0 0 14px; }
+.q-choices { display: grid; gap: 9px; margin: 0 0 14px; padding: 0; list-style: none; }
+.choice {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+  padding: 11px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  background: var(--surface);
+  cursor: pointer;
+  text-align: start;
+  font-size: 16px;
+  transition: background .15s, border-color .15s, transform .1s;
+}
+.choice:hover { background: var(--surface-2); }
+.choice:active { transform: scale(.995); }
+.choice .ch-key {
+  width: 26px; height: 26px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--surface-3);
+  font-size: 13px; font-weight: 700;
+  color: var(--ink-2);
+}
+.choice.is-correct { border-color: var(--ok); background: var(--ok-soft); }
+.choice.is-correct .ch-key { background: var(--ok); color: #fff; }
+.choice.is-wrong { border-color: var(--bad); background: var(--bad-soft); }
+.choice.is-wrong .ch-key { background: var(--bad); color: #fff; }
+.choice[disabled] { cursor: default; }
+.choice.is-correct:hover, .choice.is-wrong:hover { transform: none; }
+
+.q-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.q-feedback {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  font-size: 15px;
+}
+.q-feedback[hidden] { display: none; }
+.q-feedback .fb-head { font-weight: 700; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+.q-feedback.is-ok { border-color: var(--ok); background: var(--ok-soft); }
+.q-feedback.is-bad { border-color: var(--bad); background: var(--bad-soft); }
+.q-feedback ul { margin: 6px 0 0; padding-inline-start: 1.2em; }
+.q-feedback li { font-size: 14px; }
+
+.quiz-dots {
+  display: flex; flex-wrap: wrap; gap: 5px;
+  margin-top: 14px;
+}
+.quiz-dots i {
+  width: 22px; height: 6px; border-radius: var(--radius-pill);
+  background: var(--surface-3);
+}
+.quiz-dots i.is-ok { background: var(--ok); }
+.quiz-dots i.is-bad { background: var(--bad); }
+.quiz-dots i.is-now { outline: 2px solid var(--primary); outline-offset: 1px; }
+
+.quiz-result { text-align: center; padding: 8px 4px 4px; }
+.quiz-result .qr-score {
+  font-family: var(--font-head); font-size: 44px; font-weight: 700;
+  color: var(--primary); line-height: 1.1;
+}
+.quiz-result .qr-label { color: var(--ink-2); margin-bottom: 12px; }
+.quiz-result .qr-list {
+  text-align: start;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid; gap: 6px;
+}
+.quiz-result .qr-list li {
+  padding: 8px 12px;
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  font-size: 14px;
+}
+
+/* ---------- بطاقات القوانين ---------- */
+.flash-wrap { display: grid; gap: 14px; }
+.flash-card {
+  position: relative;
+  min-height: 210px;
+  display: grid;
+  place-items: center;
+  padding: 22px;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--line-strong);
+  background: linear-gradient(160deg, var(--surface), var(--surface-2));
+  box-shadow: var(--shadow);
+  text-align: center;
+  cursor: pointer;
+}
+.flash-card .fc-side { display: none; width: 100%; }
+.flash-card.show-back .fc-front { display: none; }
+.flash-card.show-back .fc-side { display: block; }
+.flash-card .fc-hint { position: absolute; inset-block-end: 8px; inset-inline-start: 12px; font-size: 11.5px; color: var(--ink-3); }
+.flash-card .fc-front .math { font-size: 1.2em; }
+.flash-card .fc-title { font-family: var(--font-head); font-size: 15px; color: var(--ink-3); margin-bottom: 8px; }
+.flash-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.flash-actions .btn { min-width: 92px; }
+.flash-progress { display: flex; align-items: center; gap: 10px; font-size: 13.5px; color: var(--ink-2); }
+.flash-due { font-size: 13px; color: var(--ink-3); }
+
+/* ---------- كارت القوانين المطبوع ---------- */
+.law-sheet {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r);
+  padding: 18px;
+  background: var(--surface);
+}
+.law-sheet h3 { margin: 0 0 4px; font-size: 18px; }
+.law-sheet .ls-sub { font-size: 13px; color: var(--ink-3); margin-bottom: 12px; }
+.law-sheet ol { margin: 0; padding-inline-start: 1.1em; display: grid; gap: 9px; }
+.law-sheet li { font-size: 15px; break-inside: avoid; }
+.law-sheet li strong { display: block; font-size: 14px; color: var(--ink-2); }
+.law-sheet .ls-foot { margin-top: 12px; font-size: 11.5px; color: var(--ink-3); text-align: center; }
+
+/* ---------- الآلات الحاسبة ---------- */
+.calc {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.calc-head {
+  padding: 13px 18px;
+  background: var(--surface-3);
+  border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.calc-head h4 { margin: 0; font-size: 16px; }
+.calc-body { padding: 16px 18px; }
+.calc-inputs {
+  display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end;
+  margin-bottom: 14px;
+}
+.field { display: grid; gap: 4px; }
+.field label { font-size: 13px; color: var(--ink-2); }
+.field input, .field select {
+  width: 96px;
+  padding: 8px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  background: var(--surface);
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  text-align: center;
+}
+.field input:focus, .field select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 16%, transparent);
+}
+.calc-out {
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  padding: 12px 14px;
+  font-size: 15px;
+  display: grid; gap: 6px;
+}
+.calc-out .co-row { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+.calc-out .co-row b { color: var(--primary); }
+.calc-out .co-steps { margin: 4px 0 0; padding-inline-start: 1.2em; display: grid; gap: 3px; }
+.calc-out .co-steps li { font-size: 13.5px; color: var(--ink-2); }
+.calc-note { font-size: 12.5px; color: var(--ink-3); margin-top: 8px; }
+
+/* ---------- عناصر مساعدة للأدوات ---------- */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+.stat {
+  padding: 12px 14px;
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+}
+.stat .st-num { font-family: var(--font-head); font-size: 22px; font-weight: 700; color: var(--primary); line-height: 1.2; }
+.stat .st-label { font-size: 12.5px; color: var(--ink-2); }
+
+.pill-row { display: flex; flex-wrap: wrap; gap: 6px; }
+
+@media (max-width: 720px) {
+  .quiz-body, .quiz-head { padding-inline: 14px; }
+  .q-text { font-size: 16px; }
+  .choice { font-size: 15px; padding: 10px 12px; }
+  .field input, .field select { width: 84px; }
+  .flash-card { min-height: 180px; padding: 18px; }
+  .quiz-result .qr-score { font-size: 36px; }
+}

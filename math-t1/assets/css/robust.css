@@ -1,0 +1,41 @@
+/* ==========================================================================
+   math-t1 — robust.css
+   حماية التخطيط على الشاشات الضيقة (٣٦٠–٣٩٠px) وفي أي درس جديد:
+   - كل عنصر يقدر يتقلّص (min-width: 0) وما يزيدش عن عرض حاويته.
+   - نصوص طويلة من غير مسافات بتتلف بدل ما تفيض.
+   - الرياضيات الطويلة والكسور المركّبة بتتلف جوّه الحاوية، والبلوك الرياضي بيسكرول لوحده.
+   - الجداول بتسكرول جوّها بس، مش بتوسّع الصفحة.
+   القواعد هنا مكتوبة بـ :where() يعني specifity صفر، فأي قاعدة موجودة في ملفات
+   التنسيق التانية بتغلبها، ودي طبقة أمان مش تصميم.
+   ========================================================================== */
+
+html, body { max-width: 100%; }
+
+:where(main, section, article, aside, header, footer, nav, div, ul, ol, li, dl, dt, dd,
+       p, h1, h2, h3, h4, h5, h6, figure, figcaption, form, fieldset, blockquote, pre, table) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+:where(p, li, td, th, dd, dt, figcaption, blockquote, .blk, .card, .callout) {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+/* ---------- الرياضيات ---------- */
+.math, .mrun, .eq, .eq-line { max-width: 100%; overflow-wrap: anywhere; }
+.math > *, .eq > *, .eq-line > * { min-width: 0; }
+.frac, .surd { max-width: 100%; }
+.frac > .num, .frac > .den { max-width: 100%; overflow-wrap: anywhere; }
+.math-block { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; }
+.math-block > * { min-width: 0; }
+
+/* ---------- الجداول ---------- */
+.tbl-wrap { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
+
+/* ---------- شبكات وصفوف ---------- */
+.grid > *, .row > *, .flex > * { min-width: 0; }
+
+/* الجداول: تاخد عرض محتواها الطبيعي وتسكرول جوّه .tbl-wrap بدل ما تضغط العناوين */
+.tbl-wrap > table.tbl { width: max-content; min-width: 100%; max-width: none; }
+.tbl-wrap > table.tbl th { white-space: nowrap; }

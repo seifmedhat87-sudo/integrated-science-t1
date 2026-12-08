@@ -1,0 +1,769 @@
+{
+ "id": "2-2",
+ "unit": 2,
+ "unitTitle": "التشابه",
+ "title": "تشابه المثلثات",
+ "titleEn": "Similarity of Triangles",
+ "bookPages": "٣٦ – ٤٤",
+ "minutes": 35,
+ "objectives": [
+  "تحدد حالات تشابه المثلثين: زاويتان متطابقتان، وتناسب الأضلاع الثلاثة، وتناسب ضلعين والزاوية المحصورة بينهما.",
+  "تستخدم نتيجة المستقيم الموازي لضلع في مثلث في إثبات التشابه وحساب الأطوال.",
+  "تستخدم خواص العمود المرسوم من رأس الزاوية القائمة على الوتر (نتيجتا إقليدس).",
+  "تبرهن تشابه مثلثين وتستنتج أطوالًا مجهولة وزوايا متطابقة.",
+  "تحل مسائل تطبيقية على التناسب في المثلثات المتشابهة والمحيطات."
+ ],
+ "narration": [
+  {
+   "n": "n1",
+   "title": "حكاية طاليس والهرم",
+   "audio": "audio/2-2/n1.mp3",
+   "dur": "42.24"
+  },
+  {
+   "n": "n2",
+   "title": "مسلمة التشابه بزاويتين",
+   "audio": "audio/2-2/n2.mp3",
+   "dur": "21.24"
+  },
+  {
+   "n": "n3",
+   "title": "حالات خاصة: متساوي الأضلاع والساقين والقائم",
+   "audio": "audio/2-2/n3.mp3",
+   "dur": "33.28"
+  },
+  {
+   "n": "n4",
+   "title": "مثال ١: مستقيم يوازي ضلعًا",
+   "audio": "audio/2-2/n4.mp3",
+   "dur": "49.68"
+  },
+  {
+   "n": "n5",
+   "title": "نتيجة ١: المستقيم الموازي",
+   "audio": "audio/2-2/n5.mp3",
+   "dur": "17.68"
+  },
+  {
+   "n": "n6",
+   "title": "نتيجة ٢: العمود على الوتر",
+   "audio": "audio/2-2/n6.mp3",
+   "dur": "21.52"
+  },
+  {
+   "n": "n7",
+   "title": "نتيجتا إقليدس: مثال ٣ ومثال ٤",
+   "audio": "audio/2-2/n7.mp3",
+   "dur": "23.68"
+  },
+  {
+   "n": "n8",
+   "title": "نظرية تناسب الأضلاع الثلاثة",
+   "audio": "audio/2-2/n8.mp3",
+   "dur": "17.16"
+  },
+  {
+   "n": "n9",
+   "title": "نظرية ضلعان وزاوية محصورة",
+   "audio": "audio/2-2/n9.mp3",
+   "dur": "16.60"
+  },
+  {
+   "n": "n10",
+   "title": "مثال ٦: التشابه والرباعي الدائري",
+   "audio": "audio/2-2/n10.mp3",
+   "dur": "43.76"
+  },
+  {
+   "n": "n11",
+   "title": "تمارين وتدريبات",
+   "audio": "audio/2-2/n11.mp3",
+   "dur": "31.84"
+  },
+  {
+   "n": "n12",
+   "title": "خلاصة الدرس",
+   "audio": "audio/2-2/n12.mp3",
+   "dur": "25.08"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "فكر وناقش: كيف قاس طاليس ارتفاع الهرم؟",
+   "blocks": [
+    {
+     "type": "para",
+     "html": "<p>يُحكى أن أحد ملوك الفراعنة طلب من الرياضي <b>طاليس</b> (٦٠٠ ق.م) أن يوجد ارتفاع الهرم الأكبر، ولم تكن هناك أجهزة أو آلات أو طريقة لإيجاد ارتفاع الهرم مباشرة. فثبّت طاليس عصًا رأسيًا وبدأ يقيس ظل العصا ويقارنه بطول العصا نفسها، إلى أن جاء وقت وجد فيه أن طول ظل العصا يساوي الطول الحقيقي للعصا نفسها، فقام بقياس طول ظل الهرم، وكان هو ارتفاع الهرم نفسه.</p>",
+     "narr": "n1"
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/thales.png",
+     "alt": "طاليس يقيس ارتفاع الهرم بظله وظل العصا",
+     "caption": "أشعة الشمس متوازية، فيتشابه المثلث الذي يصنعه الهرم وظله مع المثلث الذي تصنعه العصا وظلها.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٦"
+    },
+    {
+     "type": "para",
+     "html": "<p>فكرة طاليس أن أشعة الشمس متوازية، فالمثلث الذي يصنعه الهرم وظله يشابه المثلث الذي تصنعه العصا وظلها. وبهذا يمكن قياس ارتفاع أي جسم رأسي من ظله، في أي وقت من النهار ما دامت الشمس ساطعة.</p>"
+    },
+    {
+     "type": "activity",
+     "title": "فكر وناقش",
+     "items": [
+      "إذا طُلب منك قياس ارتفاع سارية العلم باستخدام عصا وشريط مدرج، فهل تنتظر حتى يصبح طول ظل العصا مساويًا لطول العصا نفسها، أو يمكنك قياس ارتفاع سارية العلم في أي وقت من يوم مشمس؟ فسّر إجابتك."
+     ],
+     "note": "يمكنك القياس في أي وقت: تقيس طول العصا وطول ظلها وطول ظل السارية، ثم تستخدم التناسب بين المثلثين المتشابهين. أما انتظار تساوي طول الظل وطول العصا فيحتاج وقتًا محددًا في اليوم، وليس ضروريًا."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "عمل تعاوني: مثلثان فيهما زاويتان متطابقتان",
+   "blocks": [
+    {
+     "type": "para",
+     "html": "<p>قبل المسلمة، جرّب بنفسك: ارسم مثلثين لهما زاويتان متطابقتان، وقس أضلاعهما، ثم احسب النسب بين الأضلاع المتناظرة. هل تخرج النسب متساوية؟</p>",
+     "narr": "n2"
+    },
+    {
+     "type": "activity",
+     "title": "عمل تعاوني",
+     "items": [
+      "ارسم <span class='math'>Δأ ب جـ</span> الذي فيه: <span class='math'>ق(∠أ) = ٥٠°</span>، <span class='math'>ق(∠ب) = ٧٠°</span>، <span class='math'>أب = ٤ سم</span>.",
+      "ارسم <span class='math'>Δهـ و ز</span> الذي فيه: <span class='math'>ق(∠هـ) = ٥٠°</span>، <span class='math'>ق(∠و) = ٧٠°</span>، <span class='math'>هـو = ٥ سم</span>.",
+      "أوجد بالقياس لأقرب ملليمتر أطوال كل من: أجـ، بجـ، وز، هـز.",
+      "استخدم الآلة الحاسبة لإيجاد النسب: <span class='frac'><span class='num'>أب</span><span class='den'>هـو</span></span>، <span class='frac'><span class='num'>بجـ</span><span class='den'>وز</span></span>، <span class='frac'><span class='num'>أجـ</span><span class='den'>هـز</span></span>.",
+      "هل النسب متساوية؟ ماذا تستنتج عن هذين المثلثين؟ قارن نتائجك مع نتائج المجموعات الأخرى واكتب ملاحظاتك."
+     ],
+     "note": "النسب الثلاث متساوية، والمثلثان متشابهان. إذن تطابق زاويتين في مثلثين يكفي للحكم بالتشابه، وهذا ما تنص عليه المسلمة الآتية."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "مسلمة التشابه: زاويتان متطابقتان",
+   "blocks": [
+    {
+     "type": "callout",
+     "variant": "book",
+     "title": "مسلمة (postulate / axiom)",
+     "html": "<p>إذا طابقت زاويتان في مثلث نظائرهما في مثلث آخر كان المثلثان متشابهين.</p>",
+     "narr": "n2"
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/postulate.png",
+     "alt": "مثلثان فيهما زاويتان متطابقتان",
+     "caption": "إذا كان <span class='math'>∠أ ≅ ∠د</span>، <span class='math'>∠ب ≅ ∠هـ</span> فإن <span class='math'>Δأ ب جـ ~ Δد هـ و</span>.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٧"
+    },
+    {
+     "type": "math",
+     "html": "<p class='math'>∠أ ≅ ∠د ، ∠ب ≅ ∠هـ ⟹ Δأ ب جـ ~ Δد هـ و</p>",
+     "caption": "مسلمة تشابه المثلثين بزاويتين"
+    },
+    {
+     "type": "callout",
+     "variant": "tip",
+     "title": "لماذا يكفي شرط الزاويتين؟",
+     "html": "<p>لأن مجموع قياسات زوايا أي مثلث ١٨٠°، فإذا تطابقت زاويتان في مثلثين كانت الزاوية الثالثة في كل منهما متطابقة مع نظيرتها أيضًا. أي أن تطابق زاويتين يعني تطابق الزوايا الثلاث.</p>"
+    },
+    {
+     "type": "figpanel",
+     "fig": "draggableAngle",
+     "title": "جرّب: قياس الزاوية",
+     "hint": "اسحب الضلع وغيّر قياس الزاوية."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "لاحظ أن: حالات خاصة",
+   "blocks": [
+    {
+     "type": "callout",
+     "variant": "book",
+     "title": "لاحظ أن",
+     "html": "<p>١) المثلثان المتساويا الأضلاع متشابهان.</p><p>٢) يتشابه المثلثان المتساويا الساقين إذا ساوى قياس إحدى زاويتي القاعدة في أحدهما قياس إحدى زاويتي القاعدة في الآخر؛ أو إذا تساوى قياسا زاويتي رأسيهما.</p><p>٣) يتشابه المثلثان القائما الزاوية إذا ساوى قياس إحدى الزاويتين الحادتين في أحدهما قياس إحدى الزاويتين الحادتين في الآخر.</p>",
+     "narr": "n3"
+    },
+    {
+     "type": "para",
+     "html": "<p>الحالات الثلاث كلها تطبيقات مباشرة لمسلمة الزاويتين: في المثلث متساوي الأضلاع كل زاوية ٦٠°، وفي المثلث متساوي الساقين زاويتا القاعدة متطابقتان (وكذلك زاويتا الرأس)، وفي المثلث القائم الزاوية مجموع الزاويتين الحادتين ٩٠°؛ فإذا تطابقت إحداهما تطابقت الأخرى تلقائيًا.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "مثال ١: مستقيم يوازي ضلعًا في مثلث",
+   "blocks": [
+    {
+     "type": "para",
+     "html": "<p>أهم استخدام لمسلمة الزاويتين هو مع المستقيم الموازي لأحد أضلاع المثلث، لأن الزوايا المتناظرة الناتجة عن التوازي تكون متطابقة.</p>",
+     "narr": "n4"
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/ex1.png",
+     "alt": "مثلث أ ب جـ فيه وهـ موازٍ لـ بجـ",
+     "caption": "في <span class='math'>Δأ ب جـ</span>: <span class='math'>و ∈ أب</span>، <span class='math'>هـ ∈ أجـ</span>، <span class='math'>وهـ // بجـ</span>، <span class='math'>بو = ١٫٢ سم</span>، <span class='math'>أهـ = ٣ سم</span>، <span class='math'>أجـ = ٤ سم</span>، <span class='math'>وهـ = ٢٫٤ سم</span>.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٧"
+    },
+    {
+     "type": "example",
+     "no": 1,
+     "title": "إثبات التشابه وحساب طولين",
+     "html": "<p>في المثلث أ ب جـ، و ∈ أب، هـ ∈ أجـ حيث وهـ // بجـ، بو = ١٫٢ سم، أهـ = ٣ سم، أجـ = ٤ سم، وهـ = ٢٫٤ سم.<br>أ) أثبت أن <span class='math'>Δأ و هـ ~ Δأ ب جـ</span>.<br>ب) أوجد طول كل من: أو، بجـ.</p>",
+     "steps": [
+      {
+       "math": "∵ وهـ // بجـ ، و أب قاطع لهما",
+       "note": "من المعطيات"
+      },
+      {
+       "math": "∴ ∠أ و هـ ≡ ∠أ ب جـ",
+       "note": "زاويتان متناظرتان (برهانًا)"
+      },
+      {
+       "math": "∠أ هـ و ≡ ∠أ جـ ب",
+       "note": "زاويتان متناظرتان (برهانًا)"
+      },
+      {
+       "math": "∠أ ≡ ∠أ",
+       "note": "زاوية مشتركة في المثلثين"
+      },
+      {
+       "math": "∴ Δأ و هـ ~ Δأ ب جـ",
+       "note": "مسلمة التشابه (زاويتان)"
+      },
+      {
+       "math": "<span class='frac'><span class='num'>أب</span><span class='den'>أو</span></span> = <span class='frac'><span class='num'>أجـ</span><span class='den'>أهـ</span></span> = <span class='frac'><span class='num'>بجـ</span><span class='den'>وهـ</span></span>",
+       "note": "من التشابه: الأضلاع المتناظرة متناسبة"
+      },
+      {
+       "math": "<span class='frac'><span class='num'>أو + ١٫٢</span><span class='den'>أو</span></span> = <span class='frac'><span class='num'>٤</span><span class='den'>٣</span></span>",
+       "note": "لأن أب = أو + وب، و أجـ/أهـ = ٤/٣"
+      },
+      {
+       "math": "٣(أو + ١٫٢) = ٤ أو ⟹ ٣ أو + ٣٫٦ = ٤ أو ⟹ أو = ٣٫٦ سم",
+       "note": "بفك الأقواس والطرح"
+      },
+      {
+       "math": "<span class='frac'><span class='num'>بجـ</span><span class='den'>٢٫٤</span></span> = <span class='frac'><span class='num'>٤</span><span class='den'>٣</span></span> ⟹ ٣ بجـ = ٩٫٦ ⟹ بجـ = ٣٫٢ سم",
+       "note": "بضرب تبادلي"
+      }
+     ],
+     "answer": "أ) <span class='math'>Δأ و هـ ~ Δأ ب جـ</span> بمسلمة التشابه &nbsp;·&nbsp; ب) أو = ٣٫٦ سم، بجـ = ٣٫٢ سم",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٧"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل ١",
+     "items": [
+      "في الشكل المقابل: أب جـ مثلث، و ∈ أب، رسم وهـ // بجـ ويقطع أجـ في هـ، ورسم أص ويقطع وهـ في س، حيث ص ∈ بجـ.<br>أ) اذكر ثلاثة أزواج من المثلثات المتشابهة.<br>ب) أثبت أن: <span class='frac'><span class='num'>ب س</span><span class='den'>ب ص</span></span> = <span class='frac'><span class='num'>س هـ</span><span class='den'>ص جـ</span></span> = <span class='frac'><span class='num'>ب هـ</span><span class='den'>ب جـ</span></span>."
+     ],
+     "note": "أ) (Δأ س و، Δأ ص جـ)، (Δأ س هـ، Δأ ص ب)، (Δأ و هـ، Δأ ب جـ). &nbsp;·&nbsp; ب) في المثلثين ب س هـ، ب ص جـ: ∠ب مشتركة، و ∠ب هـ س ≡ ∠ب جـ ص (زاويتان متناظرتان لأن هـ س // جـ ص)؛ إذن المثلثان متشابهان، ومنه تنتج النسب المطلوبة."
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/h1.png",
+     "alt": "شكل «حاول أن تحل ١»",
+     "caption": "مثلث أ ب جـ، و ∈ أب، هـ ∈ أجـ، وهـ // بجـ، وص ∈ بجـ، و أص يقطع وهـ في س.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٨"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "نتيجة ١: المستقيم الموازي لضلع في مثلث",
+   "blocks": [
+    {
+     "type": "callout",
+     "variant": "book",
+     "title": "نتيجة ١",
+     "html": "<p>إذا رسم مستقيم يوازي أحد أضلاع مثلث ويقطع الضلعين الآخرين أو المستقيمين الحاملين لهما فإن المثلث الناتج يشابه المثلث الأصلي.</p>",
+     "narr": "n5"
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/parallel.png",
+     "alt": "الحالات الثلاث لمستقيم يوازي ضلعًا في مثلث",
+     "caption": "إذا كان وهـ // بجـ ويقطع أب، أجـ في و، هـ على الترتيب كما في الأشكال الثلاثة السابقة، فإن <span class='math'>Δأ و هـ ~ Δأ ب جـ</span>.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٨"
+    },
+    {
+     "type": "para",
+     "html": "<p>الحالات الثلاث في الشكل حالة المستقيم داخل المثلث، وحالة مروره برأس المثلث، وحالة قطعه للامتدادين خارج المثلث؛ وفي كل الحالات تبقى الزوايا المتناظرة متطابقة فيتشابه المثلثان.</p>"
+    },
+    {
+     "type": "math",
+     "html": "<p class='math'>وهـ // بجـ ⟹ Δأ و هـ ~ Δأ ب جـ</p>",
+     "caption": "نتيجة المستقيم الموازي لضلع"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "مثال ٢: برهان تشابه بمستقيمين متوازيين",
+   "blocks": [
+    {
+     "type": "example",
+     "no": 2,
+     "title": "برهان تشابه باستخدام نتيجة ١",
+     "html": "<p>في الشكل المقابل: أب جـ مثلث، و ∈ أب، رسم وهـ // بجـ ويقطع أجـ في هـ، ورسم ود // أجـ ويقطع بجـ في د.<br>برهن أن: <span class='math'>Δأ و هـ ~ Δو ب د</span>.</p>",
+     "steps": [
+      {
+       "math": "∵ وهـ // بجـ",
+       "note": "من المعطيات"
+      },
+      {
+       "math": "∴ Δأ و هـ ~ Δأ ب جـ",
+       "note": "نتيجة ١"
+      }
+     ],
+     "answer": "Δأ و هـ ~ Δو ب د (وهو المطلوب)",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٨"
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/ex2.png",
+     "alt": "مثلث فيه مستقيمان موازيان لضلعين",
+     "caption": "أب جـ مثلث، و ∈ أب، وهـ // بجـ، ود // أجـ.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٨"
+    },
+    {
+     "type": "activity",
+     "title": "أكمل البرهان",
+     "items": [
+      "أكمل خطوات البرهان: بعد أن أثبتنا <span class='math'>Δأ و هـ ~ Δأ ب جـ</span>، ماذا نستنتج من <span class='math'>ود // أجـ</span>؟ وكيف نصل إلى المطلوب؟"
+     ],
+     "note": "∵ ود // أجـ ∴ Δو ب د ~ Δأ ب جـ (نتيجة ١). ومن خاصية التعدي: بما أن كلا المثلثين يشابه Δأ ب جـ، فإن Δأ و هـ ~ Δو ب د، وهو المطلوب."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "نتيجة ٢: العمود من رأس الزاوية القائمة على الوتر",
+   "blocks": [
+    {
+     "type": "callout",
+     "variant": "book",
+     "title": "نتيجة ٢",
+     "html": "<p>إذا رسم من رأس الزاوية القائمة في المثلث القائم الزاوية عمود على الوتر انقسم المثلث إلى مثلثين متشابهين، وكلاهما يشابه المثلث الأصلي.</p>",
+     "narr": "n6"
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/right-alt.png",
+     "alt": "مثلث قائم الزاوية فيه عمود على الوتر",
+     "caption": "<span class='math'>Δأ ب جـ</span> قائم الزاوية في أ، و <span class='math'>أو ⊥ بجـ</span>.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٩"
+    },
+    {
+     "type": "para",
+     "html": "<p>في الشكل: <span class='math'>Δو ب أ</span> و <span class='math'>Δأ ب جـ</span> فيهما <span class='math'>ق(∠أ و ب) = ق(∠ب أ جـ) = ٩٠°</span>، والزاوية <span class='math'>∠ب</span> مشتركة في المثلثين؛ إذن <span class='math'>Δو ب أ ~ Δأ ب جـ</span> (مسلمة التشابه). وبالمثل <span class='math'>Δو أ جـ ~ Δأ ب جـ</span>. وبما أن المثلثين المشابهان لثالث متشابهان، فإن:</p>"
+    },
+    {
+     "type": "math",
+     "html": "<p class='math'>Δو ب أ ~ Δو أ جـ ~ Δأ ب جـ</p>",
+     "caption": "المثلثان الناتجان عن العمود على الوتر يشابهان المثلث الأصلي وأحدهما يشابه الآخر"
+    },
+    {
+     "type": "callout",
+     "variant": "tip",
+     "title": "ماذا نستفيد من هذه النتيجة؟",
+     "html": "<p>هذه النتيجة هي أساس نتيجتي إقليدس في المثلث القائم الزاوية: مربع طول العمود على الوتر يساوي حاصل ضرب جزأي الوتر، ومربع كل ضلع من ضلعي القائمة يساوي حاصل ضرب الوتر في الجزء المجاور له. وسنستخدمها في المثالين ٣، ٤.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "مثال ٣: مربع العمود على الوتر",
+   "blocks": [
+    {
+     "type": "figure",
+     "src": "images/2-2/ex3.png",
+     "alt": "مثلث قائم الزاوية فيه العمود على الوتر",
+     "caption": "<span class='math'>Δأ ب جـ</span> قائم الزاوية في أ، <span class='math'>أو ⊥ بجـ</span>.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٩"
+    },
+    {
+     "type": "example",
+     "no": 3,
+     "title": "العمود وسط متناسب بين جزأي الوتر",
+     "html": "<p>أب جـ مثلث قائم الزاوية في أ، <span class='math'>أو ⊥ بجـ</span>. أثبت أن أو وسط متناسب بين و ب، و جـ.</p>",
+     "steps": [
+      {
+       "math": "في Δأ ب جـ: ق(∠أ) = ٩٠° ، أو ⊥ بجـ",
+       "note": "المعطيات"
+      },
+      {
+       "math": "∴ Δو ب أ ~ Δو أ جـ",
+       "note": "نتيجة ٢"
+      },
+      {
+       "math": "<span class='frac'><span class='num'>أو</span><span class='den'>وجـ</span></span> = <span class='frac'><span class='num'>وب</span><span class='den'>أو</span></span>",
+       "note": "من التشابه: الأضلاع المتناظرة متناسبة"
+      },
+      {
+       "math": "(أو)² = وب × وجـ",
+       "note": "بضرب تبادلي"
+      }
+     ],
+     "answer": "أو وسط متناسب بين وب و وجـ، أي <span class='math'>(أو)² = وب × وجـ</span>",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٩"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل ٢ (أ)",
+     "items": [
+      "في الشكل المقابل: مثلث قائم الزاوية، والعمود المرسوم من رأس الزاوية القائمة على الوتر يقسم الوتر إلى قطعتين طولاهما ٨ سم، ١٨ سم. أوجد قيمة س العددية (طول العمود)."
+     ],
+     "note": "س² = ٨ × ١٨ = ١٤٤ ⟹ س = ١٢ سم (الطول موجب)."
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/h2.png",
+     "alt": "عمود على الوتر يقسمه إلى ٨ سم و ١٨ سم",
+     "caption": "العمود على الوتر يقسمه إلى قطعتين ٨ سم، ١٨ سم، وطول العمود س.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٣٩"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "مثال ٤: نتيجتا إقليدس",
+   "blocks": [
+    {
+     "type": "para",
+     "html": "<p>بنفس الطريقة يمكن إثبات علاقتين لمربعي ضلعي القائمة، وهما نتيجتا إقليدس في المثلث القائم الزاوية.</p>",
+     "narr": "n7"
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/ex4.png",
+     "alt": "مثلث قائم الزاوية والعمود على الوتر",
+     "caption": "<span class='math'>Δأ ب جـ</span> قائم الزاوية في أ، و <span class='math'>أو ⊥ بجـ</span>.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٤٠"
+    },
+    {
+     "type": "example",
+     "no": 4,
+     "title": "مربع كل ضلع من ضلعي القائمة",
+     "html": "<p>في الشكل المقابل: أب جـ مثلث قائم الزاوية في أ، <span class='math'>أو ⊥ بجـ</span>. أثبت أن:<br>أ) <span class='math'>(أب)² = بجـ × وب</span><br>ب) <span class='math'>(أجـ)² = بجـ × وجـ</span></p>",
+     "steps": [
+      {
+       "math": "في Δأ ب جـ: ق(∠أ) = ٩٠° ، أو ⊥ بجـ",
+       "note": "المعطيات"
+      },
+      {
+       "math": "∴ Δأ ب و ~ Δجـ ب أ",
+       "note": "نتيجة ٢"
+      },
+      {
+       "math": "<span class='frac'><span class='num'>أب</span><span class='den'>ب و</span></span> = <span class='frac'><span class='num'>بجـ</span><span class='den'>أب</span></span>",
+       "note": "من التشابه"
+      },
+      {
+       "math": "(أب)² = بجـ × وب",
+       "note": "بضرب تبادلي (أ)"
+      },
+      {
+       "math": "∴ Δأ جـ و ~ Δب جـ أ",
+       "note": "نتيجة ٢"
+      },
+      {
+       "math": "<span class='frac'><span class='num'>أجـ</span><span class='den'>جـ و</span></span> = <span class='frac'><span class='num'>بجـ</span><span class='den'>أجـ</span></span>",
+       "note": "من التشابه"
+      },
+      {
+       "math": "(أجـ)² = بجـ × وجـ",
+       "note": "بضرب تبادلي (ب)"
+      }
+     ],
+     "answer": "أ) <span class='math'>(أب)² = بجـ × وب</span> &nbsp;·&nbsp; ب) <span class='math'>(أجـ)² = بجـ × وجـ</span>",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٤٠"
+    },
+    {
+     "type": "callout",
+     "variant": "history",
+     "title": "ملاحظة إثرائية",
+     "html": "<p>تُعد النتائج التي تم إثبات صحتها في المثالين ٣، ٤ برهانًا لنظرية إقليدس التي سبق لك دراستها في المرحلة الإعدادية.</p>"
+    },
+    {
+     "type": "activity",
+     "title": "تطبيق",
+     "items": [
+      "في مثلث قائم الزاوية، العمود المرسوم من رأس الزاوية القائمة على الوتر قسم الوتر إلى قطعتين طولاهما ٩ سم، ١٦ سم. أوجد طول العمود وطولي ضلعي القائمة."
+     ],
+     "note": "طول الوتر = ٩ + ١٦ = ٢٥ سم. طول العمود = √(٩ × ١٦) = ١٢ سم. أحد ضلعي القائمة = √(٢٥ × ٩) = ١٥ سم، والآخر = √(٢٥ × ١٦) = ٢٠ سم."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "نظرية ١: تناسب الأضلاع الثلاثة",
+   "blocks": [
+    {
+     "type": "callout",
+     "variant": "book",
+     "title": "نظرية ١",
+     "html": "<p>إذا تناسبت أطوال الأضلاع المتناظرة في مثلثين فإنهما يتشابهان. (برهان النظرية لا يُمتحن فيه الطالب)</p>",
+     "narr": "n8"
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/sss.png",
+     "alt": "مثلثان تناسبت أطوال أضلاعهما المتناظرة",
+     "caption": "إذا كان <span class='frac'><span class='num'>أب</span><span class='den'>دهـ</span></span> = <span class='frac'><span class='num'>بجـ</span><span class='den'>هـو</span></span> = <span class='frac'><span class='num'>أجـ</span><span class='den'>دو</span></span> فإن <span class='math'>Δأ ب جـ ~ Δد هـ و</span>.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٤١"
+    },
+    {
+     "type": "math",
+     "html": "<p class='math'><span class='frac'><span class='num'>أب</span><span class='den'>دهـ</span></span> = <span class='frac'><span class='num'>بجـ</span><span class='den'>هـو</span></span> = <span class='frac'><span class='num'>أجـ</span><span class='den'>دو</span></span> ⟹ Δأ ب جـ ~ Δد هـ و</p>",
+     "caption": "حالة تناسب الأضلاع الثلاثة (ت ت ت)"
+    },
+    {
+     "type": "para",
+     "html": "<p><b>فكرة البرهان:</b> نأخذ نقطة س على أب بحيث أس = دهـ، ونرسم س ص // بجـ فيقطع أجـ في ص. فيكون <span class='math'>Δأ ب جـ ~ Δأ س ص</span> (نتيجة ١)، ومنه <span class='math'>Δأ س ص ≡ Δد هـ و</span> بتطابق الأضلاع الثلاثة؛ إذن <span class='math'>Δأ ب جـ ~ Δد هـ و</span>.</p>"
+    },
+    {
+     "type": "example",
+     "no": 5,
+     "title": "تدريب محلول على تناسب الأضلاع",
+     "html": "<p>مثلث أطوال أضلاعه ٦ سم، ٨ سم، ١٠ سم، ومثلث آخر أطوال أضلاعه ٩ سم، ١٢ سم، ١٥ سم. هل المثلثان متشابهان؟ وما معامل التشابه؟</p>",
+     "steps": [
+      {
+       "math": "<span class='frac'><span class='num'>٦</span><span class='den'>٩</span></span> = <span class='frac'><span class='num'>٢</span><span class='den'>٣</span></span> ، <span class='frac'><span class='num'>٨</span><span class='den'>١٢</span></span> = <span class='frac'><span class='num'>٢</span><span class='den'>٣</span></span> ، <span class='frac'><span class='num'>١٠</span><span class='den'>١٥</span></span> = <span class='frac'><span class='num'>٢</span><span class='den'>٣</span></span>",
+       "note": "نرتب الأضلاع تصاعديًا ونقارن النسب"
+      },
+      {
+       "math": "النسب الثلاث متساوية",
+       "note": "تحقق شرط تناسب الأضلاع"
+      },
+      {
+       "math": "∴ المثلثان متشابهان بمعامل تشابه <span class='frac'><span class='num'>٢</span><span class='den'>٣</span></span>"
+      }
+     ],
+     "answer": "متشابهان، ومعامل تشابه الأول للثاني <span class='frac'><span class='num'>٢</span><span class='den'>٣</span></span>",
+     "source": "تدريب على نظرية تناسب الأضلاع"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "نظرية ٢: ضلعان وزاوية محصورة",
+   "blocks": [
+    {
+     "type": "callout",
+     "variant": "book",
+     "title": "نظرية ٢",
+     "html": "<p>إذا طابقت زاوية من مثلث زاوية من مثلث آخر، وتناسبت أطوال الأضلاع التي تحتويها هاتان الزاويتان، كان المثلثان متشابهين. (برهان النظرية لا يُمتحن فيه الطالب)</p>",
+     "narr": "n9"
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/sas.png",
+     "alt": "مثلثان تطابقت زاوية وتناسب الضلعان المحيطان بها",
+     "caption": "إذا كان <span class='math'>∠أ ≅ ∠د</span> و <span class='frac'><span class='num'>أب</span><span class='den'>دهـ</span></span> = <span class='frac'><span class='num'>أجـ</span><span class='den'>دو</span></span> فإن <span class='math'>Δأ ب جـ ~ Δد هـ و</span>.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٤٢"
+    },
+    {
+     "type": "example",
+     "no": 6,
+     "title": "تشابه ورباعي دائري",
+     "html": "<p>أب جـ مثلث فيه أب = ٨ سم، أجـ = ١٠ سم، بجـ = ١٢ سم، و هـ ∈ أب حيث أهـ = ٢ سم، و و ∈ بجـ حيث بو = ٤ سم.<br>أ) برهن أن <span class='math'>Δب و هـ ~ Δب أ جـ</span> واستنتج طول وهـ.<br>ب) برهن أن الشكل أجـ هـ و رباعي دائري.</p>",
+     "steps": [
+      {
+       "math": "∵ أب = ٨ سم ، أهـ = ٢ سم ∴ بـهـ = ٦ سم",
+       "note": "طول الجزء الباقي"
+      },
+      {
+       "math": "<span class='frac'><span class='num'>بـهـ</span><span class='den'>بجـ</span></span> = <span class='frac'><span class='num'>٦</span><span class='den'>١٢</span></span> = <span class='frac'><span class='num'>١</span><span class='den'>٢</span></span> ، <span class='frac'><span class='num'>ب و</span><span class='den'>ب أ</span></span> = <span class='frac'><span class='num'>٤</span><span class='den'>٨</span></span> = <span class='frac'><span class='num'>١</span><span class='den'>٢</span></span>",
+       "note": "النسبتان"
+      },
+      {
+       "math": "∴ <span class='frac'><span class='num'>ب و</span><span class='den'>ب أ</span></span> = <span class='frac'><span class='num'>بـهـ</span><span class='den'>بجـ</span></span> ، و ∠ب مشتركة",
+       "note": "الضلعان المحيطان بالزاوية"
+      },
+      {
+       "math": "∴ Δب و هـ ~ Δب أ جـ",
+       "note": "نظرية ٢ (ضلعان وزاوية محصورة)"
+      },
+      {
+       "math": "من التشابه <span class='frac'><span class='num'>وهـ</span><span class='den'>أجـ</span></span> = <span class='frac'><span class='num'>١</span><span class='den'>٢</span></span> ∴ وهـ = <span class='frac'><span class='num'>١</span><span class='den'>٢</span></span> × ١٢ = ٦ سم",
+       "note": "من التشابه (أ) — كما في حل الكتاب"
+      },
+      {
+       "math": "∠ب و هـ ≡ ∠ب أ جـ",
+       "note": "زاويتان متناظرتان في المثلثين المتشابهين"
+      },
+      {
+       "math": "∴ ∠ب و هـ خارجة عن الشكل الرباعي أجـ هـ و",
+       "note": "وتساوي الزاوية الداخلية المقابلة"
+      },
+      {
+       "math": "∴ الشكل أجـ هـ و رباعي دائري",
+       "note": "لأن الزاوية الخارجة تساوي الداخلية المقابلة (ب)"
+      }
+     ],
+     "answer": "أ) <span class='math'>Δب و هـ ~ Δب أ جـ</span> و وهـ = ٦ سم &nbsp;·&nbsp; ب) الشكل أجـ هـ و رباعي دائري",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٤٢"
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "ملاحظة على حل الكتاب (للمراجعة مع المدرّس)",
+     "html": "<p>الحل المطبوع في الكتاب يعطي <span class='math'>وهـ = ٦ سم</span>، وهو ما أُثبت هنا كما هو. لكن لو حسبنا التناسب من المعطيات مباشرة: الضلع المناظر لـ <span class='math'>وهـ</span> هو <span class='math'>أجـ = ١٠ سم</span>، ومعامل التشابه <span class='frac'><span class='num'>١</span><span class='den'>٢</span></span>، فيكون <span class='math'>وهـ = ٥ سم</span>. الفرق يستحق المراجعة مع المدرّس.</p>"
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/ex7.png",
+     "alt": "مثلث أ ب جـ والنقطتان هـ، و",
+     "caption": "أب = ٨ سم، أجـ = ١٠ سم، بجـ = ١٢ سم، أهـ = ٢ سم، ب و = ٤ سم.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٤٢"
+    },
+    {
+     "type": "example",
+     "no": 7,
+     "title": "تشابه من مربع طول",
+     "html": "<p>أب جـ مثلث، و ∈ بجـ حيث <span class='math'>(أجـ)² = جـ و × جـ ب</span>. أثبت أن: <span class='math'>Δأ جـ و ~ Δب جـ أ</span>.</p>",
+     "steps": [
+      {
+       "math": "∠جـ مشتركة في المثلثين",
+       "note": "(١)"
+      },
+      {
+       "math": "∵ (أجـ)² = جـ و × جـ ب",
+       "note": "معطى"
+      },
+      {
+       "math": "<span class='frac'><span class='num'>أجـ</span><span class='den'>جـ و</span></span> = <span class='frac'><span class='num'>بجـ</span><span class='den'>أجـ</span></span>",
+       "note": "بقسمة الطرفين على (أجـ × جـ و)"
+      },
+      {
+       "math": "∴ Δأ جـ و ~ Δب جـ أ",
+       "note": "نظرية ٢ (ضلعان وزاوية محصورة) من (١)، (٢)"
+      }
+     ],
+     "answer": "<span class='math'>Δأ جـ و ~ Δب جـ أ</span>",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٤٣"
+    },
+    {
+     "type": "callout",
+     "variant": "tip",
+     "title": "لاحظ",
+     "html": "<p>الزاوية المشتركة في المثلثين قد تكون محصورة بين ضلعين، ولهذا نحرص على تحديد الضلعين المحيطين بالزاوية قبل تطبيق النظرية.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "تمارين ٢-٢ (من الكتاب) وتدريبات",
+   "blocks": [
+    {
+     "type": "activity",
+     "title": "التمرين ٧",
+     "items": [
+      "في الشكل المقابل: أب جـ مثلث فيه أب = ٦ سم، بجـ = ٩ سم، أجـ = ٧٫٥ سم، و نقطة خارجة عن المثلث أب جـ حيث و ب = ٤ سم، و أ = ٥ سم. أثبت أن:<br>أ) <span class='math'>Δأ ب جـ ~ Δو ب أ</span><br>ب) <span class='math'>ب أ</span> ينصف <span class='math'>∠و ب جـ</span>"
+     ],
+     "note": "أ) <span class='frac'><span class='num'>أب</span><span class='den'>وب</span></span> = <span class='frac'><span class='num'>٦</span><span class='den'>٤</span></span> = ١٫٥، <span class='frac'><span class='num'>بجـ</span><span class='den'>بأ</span></span> = <span class='frac'><span class='num'>٩</span><span class='den'>٦</span></span> = ١٫٥، <span class='frac'><span class='num'>أجـ</span><span class='den'>وأ</span></span> = <span class='frac'><span class='num'>٧٫٥</span><span class='den'>٥</span></span> = ١٫٥؛ النسب الثلاث متساوية إذن المثلثان متشابهان (نظرية تناسب الأضلاع). &nbsp;·&nbsp; ب) من التشابه <span class='math'>∠أ ب جـ ≡ ∠و ب أ</span>، أي أن الشعاع ب أ يقسم الزاوية و ب جـ إلى زاويتين متطابقتين، فهو ينصفها."
+    },
+    {
+     "type": "figure",
+     "src": "images/2-2/ex7b.png",
+     "alt": "شكل التمرين ٧",
+     "caption": "أب = ٦ سم، بجـ = ٩ سم، أجـ = ٧٫٥ سم، و ب = ٤ سم، و أ = ٥ سم.",
+     "source": "كتاب الرياضيات — الصف الأول الثانوي، ص ٤٤"
+    },
+    {
+     "type": "activity",
+     "title": "تدريبات إضافية",
+     "items": [
+      "مثلثان متشابهان معامل التشابه بينهما ٣، ومحيط الأول ١٤ سم. أوجد محيط الثاني.",
+      "في <span class='math'>Δأ ب جـ</span> رسم <span class='math'>وهـ // بجـ</span> بحيث <span class='math'>أو : وب = ٢ : ٣</span>، و <span class='math'>بجـ = ١٥ سم</span>. أوجد <span class='math'>وهـ</span>.",
+      "في مثلث قائم الزاوية، قسم العمود على الوتر الوترَ إلى ٤ سم، ٩ سم. أوجد طول العمود.",
+      "مثلث أطوال أضلاعه ٥، ٧، ٩ سم، ومثلث آخر أطوال أضلاعه ١٠، ١٤، ١٨ سم. هل هما متشابهان؟"
+     ],
+     "note": "الإجابات: ٤٢ سم &nbsp;·&nbsp; <span class='frac'><span class='num'>وهـ</span><span class='den'>١٥</span></span> = <span class='frac'><span class='num'>٢</span><span class='den'>٥</span></span> ⟹ وهـ = ٦ سم &nbsp;·&nbsp; √(٤ × ٩) = ٦ سم &nbsp;·&nbsp; نعم، النسب كلها <span class='frac'><span class='num'>١</span><span class='den'>٢</span></span>."
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "خلاصة الدرس وأخطاء شائعة",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<figure class='figure'><svg viewBox='0 0 360 210' role='img' aria-label='خريطة صغيرة للدرس'><defs><marker id='ar3' markerWidth='8' markerHeight='8' refX='6' refY='3' orient='auto'><path d='M0 0 L6 3 L0 6 z' fill='var(--accent)'/></marker></defs><g font-family='var(--font-body)' font-size='11'><rect x='118' y='10' width='124' height='32' rx='10' fill='var(--primary-soft)' stroke='var(--primary)'/><text x='180' y='30' text-anchor='middle' fill='var(--ink)'>مسلمة: زاويتان</text><rect x='14' y='76' width='150' height='32' rx='10' fill='var(--primary-soft)' stroke='var(--primary)'/><text x='89' y='96' text-anchor='middle' fill='var(--ink)'>المستقيم الموازي</text><rect x='196' y='76' width='150' height='32' rx='10' fill='var(--primary-soft)' stroke='var(--primary)'/><text x='271' y='96' text-anchor='middle' fill='var(--ink)'>العمود على الوتر</text><rect x='14' y='142' width='150' height='32' rx='10' fill='var(--accent-soft)' stroke='var(--accent)'/><text x='89' y='162' text-anchor='middle' fill='var(--ink)'>تناسب الأضلاع (ت ت ت)</text><rect x='196' y='142' width='150' height='32' rx='10' fill='var(--accent-soft)' stroke='var(--accent)'/><text x='271' y='162' text-anchor='middle' fill='var(--ink)'>ضلعان وزاوية (ض ز ض)</text><line x1='180' y1='42' x2='180' y2='74' stroke='var(--accent)' stroke-width='2' marker-end='url(#ar3)'/><line x1='140' y1='108' x2='60' y2='140' stroke='var(--accent)' stroke-width='2' marker-end='url(#ar3)'/><line x1='220' y1='108' x2='300' y2='140' stroke='var(--accent)' stroke-width='2' marker-end='url(#ar3)'/><text x='180' y='200' text-anchor='middle' fill='var(--ink)' font-size='10'>كل الحالات تُستخدم في التناسب لإيجاد أطوال مجهولة</text></g></svg><figcaption>من مسلمة الزاويتين تتفرع نتيجة المستقيم الموازي ونتيجة العمود على الوتر، ثم حالات التشابه الأخرى.</figcaption></figure>"
+    },
+    {
+     "type": "callout",
+     "variant": "warn",
+     "title": "أخطاء شائعة خد بالك منها",
+     "html": "<ul><li>استخدام مسلمة الزاويتين دون التأكد أن الزاويتين المتناظرتين في الموضع الصحيح؛ ترتيب الرؤوس هو الذي يحدد النظير.</li><li>الخلط بين نسبة الأضلاع ونسبة المحيطات ونسبة المساحات: نسبة المحيطين = معامل التشابه، ونسبة المساحات = مربع معامل التشابه.</li><li>في العمود على الوتر: مربع العمود = حاصل ضرب جزأي الوتر، ومربع كل ضلع = الوتر × الجزء المجاور له، وليس العكس.</li><li>في حالة ضلعان وزاوية: الزاوية يجب أن تكون محصورة بين الضلعين المتناسبين.</li><li>التشابه لا يعني التطابق؛ معامل التشابه قد يكون أكبر من ١ أو أصغر منه.</li></ul>"
+    },
+    {
+     "type": "mount",
+     "mount": "progress"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "أدوات الدرس: اختبر نفسك وذاكر",
+   "blocks": [
+    {
+     "type": "mount",
+     "mount": "quiz",
+     "mode": "quick",
+     "count": "10",
+     "title": "اختبار سريع (١٠ أسئلة عشوائية)"
+    },
+    {
+     "type": "mount",
+     "mount": "quiz",
+     "mode": "unit",
+     "count": "0",
+     "title": "اختبار شامل على الدرس"
+    },
+    {
+     "type": "mount",
+     "mount": "flashcards"
+    },
+    {
+     "type": "mount",
+     "mount": "lawsheet"
+    },
+    {
+     "type": "mount",
+     "mount": "calc-trig"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "title": "تحقق من فهمك",
+   "blocks": [
+    {
+     "type": "activity",
+     "title": "أسئلة سريعة",
+     "items": [
+      "في <span class='math'>Δأ ب جـ</span> رسم <span class='math'>وهـ // بجـ</span>، وكان <span class='math'>أو = ٤ سم</span>، <span class='math'>أب = ١٠ سم</span>، <span class='math'>وهـ = ٦ سم</span>. أوجد <span class='math'>بجـ</span>.",
+      "في مثلث قائم الزاوية، الوتر ١٣ سم، وأحد جزأيه ٤ سم. أوجد طول العمود على الوتر.",
+      "مثلثان متشابهان مساحتاهما ٩ سم²، ٢٥ سم². أوجد معامل التشابه بينهما.",
+      "أي زوج من المثلثين يكفي للحكم بتشابههما: مثلثان فيهما زاويتان متطابقتان، أم مثلثان فيهما ضلعان متناسبان فقط؟ ولماذا؟"
+     ],
+     "note": "الإجابات: <span class='frac'><span class='num'>٦</span><span class='den'>بجـ</span></span> = <span class='frac'><span class='num'>٤</span><span class='den'>١٠</span></span> ⟹ بجـ = ١٥ سم &nbsp;·&nbsp; √(٤ × ٩) = ٦ سم &nbsp;·&nbsp; <span class='frac'><span class='num'>٣</span><span class='den'>٥</span></span> &nbsp;·&nbsp; الزاويتان المتطابقتان (المسلمة)؛ لأن تناسب ضلعين وحده لا يضمن تطابق الزاوية المحصورة بينهما."
+    },
+    {
+     "type": "callout",
+     "variant": "book",
+     "title": "ملاحظة عن النسخة المرفقة",
+     "html": "<p class='small mb-0'>محتوى الدرس منقول من صفحات الكتاب (٣٦ – ٤٤) المرفقة، والأمثلة المحلولة أرقامها متحقَّق منها حسابيًا. بعض تمارين الكتاب (ص ٤٤) أرقامها داخل الأشكال صغيرة في السكانر، فأُدرج منها ما أمكن قراءته بثقة، وأُكملت بتدريبات إضافية؛ وقد ذُكر ذلك في ملاحظات التسليم.</p>"
+    }
+   ]
+  }
+ ]
+}

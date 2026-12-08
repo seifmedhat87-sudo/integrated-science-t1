@@ -1,0 +1,907 @@
+{
+ "id": "4-4",
+ "unit": 4,
+ "unitTitle": "حساب المثلثات",
+ "title": "الزوايا المتنسبة",
+ "titleEn": "Related Angles",
+ "bookPages": "١٠٣–١١١",
+ "minutes": 35,
+ "objectives": [
+  "تحدد العلاقة بين الدوال المثلثية للزاويتين <bdi dir='ltr'>θ</bdi> و ١٨٠° ± <bdi dir='ltr'>θ</bdi>.",
+  "تحدد العلاقة بين الدوال المثلثية للزاويتين <bdi dir='ltr'>θ</bdi> و ٣٦٠° <bdi dir='ltr'>− θ</bdi>.",
+  "تحدد العلاقة بين الدوال المثلثية للزاويتين <bdi dir='ltr'>θ</bdi> و ٩٠° ± <bdi dir='ltr'>θ</bdi>.",
+  "تحدد العلاقة بين الدوال المثلثية للزاويتين <bdi dir='ltr'>θ</bdi> و ٢٧٠° ± <bdi dir='ltr'>θ</bdi>.",
+  "توجد قيمة دالة مثلثية لزاوية كبيرة أو سالبة بدون استخدام الآلة الحاسبة.",
+  "تحل المعادلات المثلثية على الصورة جاα = جتاβ، قاα = قتاβ، ظاα = ظتاβ."
+ ],
+ "narration": [
+  {
+   "n": "n1",
+   "title": "مقدمة الدرس",
+   "audio": "audio/4-4/n1.mp3",
+   "dur": "18.84"
+  },
+  {
+   "n": "n2",
+   "title": "ليه محتاجين زوايا متنسبة؟",
+   "audio": "audio/4-4/n2.mp3",
+   "dur": "18.12"
+  },
+  {
+   "n": "n3",
+   "title": "دائرة الوحدة والضلع النهائي",
+   "audio": "audio/4-4/n3.mp3",
+   "dur": "22.80"
+  },
+  {
+   "n": "n4",
+   "title": "الحالة ١٨٠ ناقص ثيتا",
+   "audio": "audio/4-4/n4.mp3",
+   "dur": "25.40"
+  },
+  {
+   "n": "n5",
+   "title": "الحالة ١٨٠ زائد ثيتا",
+   "audio": "audio/4-4/n5.mp3",
+   "dur": "23.16"
+  },
+  {
+   "n": "n6",
+   "title": "الحالة ٣٦٠ ناقص ثيتا",
+   "audio": "audio/4-4/n6.mp3",
+   "dur": "18.92"
+  },
+  {
+   "n": "n7",
+   "title": "مثال بدون آلة حاسبة",
+   "audio": "audio/4-4/n7.mp3",
+   "dur": "22.04"
+  },
+  {
+   "n": "n8",
+   "title": "الحالة ٩٠ ناقص ثيتا",
+   "audio": "audio/4-4/n8.mp3",
+   "dur": "22.72"
+  },
+  {
+   "n": "n9",
+   "title": "الحالة ٩٠ زائد ثيتا",
+   "audio": "audio/4-4/n9.mp3",
+   "dur": "18.20"
+  },
+  {
+   "n": "n10",
+   "title": "الحالة ٢٧٠ ناقص ثيتا",
+   "audio": "audio/4-4/n10.mp3",
+   "dur": "20.00"
+  },
+  {
+   "n": "n11",
+   "title": "الحالة ٢٧٠ زائد ثيتا",
+   "audio": "audio/4-4/n11.mp3",
+   "dur": "16.60"
+  },
+  {
+   "n": "n12",
+   "title": "الحل العام للمعادلات",
+   "audio": "audio/4-4/n12.mp3",
+   "dur": "25.44"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "قبل ما نبدأ: إيه هي الزاوية المتنسبة؟",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n2",
+     "html": "<p>في الدروس اللي فاتت عرفنا الزاوية الموجهة والوضع القياسي ودائرة الوحدة: بنلف من محور السينات الموجب عكس عقارب الساعة، والضلع النهائي بيقطع دائرة الوحدة في نقطة <span class='math'>ب(س، ص)</span>، وبكده <span class='math'>جا<bdi dir='ltr'>θ</bdi> = ص</span> و <span class='math'>جتا<bdi dir='ltr'>θ</bdi> = س</span>.</p>"
+    },
+    {
+     "type": "figpanel",
+     "fig": "unitCircle",
+     "title": "ضلع نهائي واحد، وزوايا كتير",
+     "hint": "حرّك المؤشر جوه الدايرة وشوف إشارة س و ص بتتغير إزاي في كل ربع"
+    },
+    {
+     "type": "para",
+     "narr": "n3",
+     "html": "<p>طيب لو الزاوية <span class='math'>١٥٠°</span> أو <span class='math'>٣٣٠°</span> أو حتى <span class='math'>٩٣٠°</span>؟ مش معقول هنرسم مثلث قايم كل مرة. الحل إن كل زاوية كبيرة أو سالبة ليها زاوية حادة «قريبة» منها، ودوالها الستة بتتساوى مع دوال الزاوية الحادة أو تختلف معاها في الإشارة بس. القريبة دي اسمها <b>الزاوية المتنسبة</b>.</p>"
+    },
+    {
+     "type": "callout",
+     "variant": "book",
+     "title": "تعريف",
+     "html": "<p>الزاويتان المتنسبتان: هما زاويتان الفرق بين قياسيهما أو مجموعهما يساوي عددًا صحيحًا من القوائم.</p><p class='small muted mb-0'>يعني مجموع القياسين أو الفرق بينهم = <span class='math'>١٨٠° × ن</span>، حيث <span class='math'>ن</span> عدد صحيح.</p>"
+    },
+    {
+     "type": "para",
+     "html": "<p>وعشان كده أي زاوية على الصورة <span class='math'>١٨٠° ± <bdi dir='ltr'>θ</bdi></span> أو <span class='math'>٣٦٠° ± <bdi dir='ltr'>θ</bdi></span> أو <span class='math'>٩٠° ± <bdi dir='ltr'>θ</bdi></span> أو <span class='math'>٢٧٠° ± <bdi dir='ltr'>θ</bdi></span> متنسبة مع <span class='math'><bdi dir='ltr'>θ</bdi></span>. الدرس ده هيجيب الدوال الستة لكل حالة، وبعدها هيستخدمهم في حل معادلات مثلثية.</p>"
+    },
+    {
+     "type": "callout",
+     "variant": "tip",
+     "title": "الفكرة كلها في سطر",
+     "html": "<p>الزاوية الأصلية بتحدد <b>القيمة</b>، والزاوية المتنسبة بتحدد <b>الإشارة</b> بس. عشان كده أول حاجة بنعملها: نعرف الزاوية دي واقعة في أي ربع.</p>"
+    },
+    {
+     "type": "activity",
+     "title": "فكّر وناقش",
+     "items": [
+      "عيّن صورة النقطة <span class='math'>ب(س، ص)</span> بالانعكاس حول محور الصادات.",
+      "ما قياس <span class='math'>∠أو ب</span>؟ وهل <span class='math'>أو ب</span> في الوضع القياسي؟"
+     ],
+     "note": "الإجابة بتفتح الطريق لقواعد الحالة الأولى (١٨٠° <bdi dir='ltr'>− θ</bdi>)."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "١) الدوال المثلثية للزاويتين (<bdi dir='ltr'>θ</bdi>، ١٨٠° <bdi dir='ltr'>− θ</bdi>)",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n4",
+     "html": "<p>خد الزاوية <span class='math'><bdi dir='ltr'>θ</bdi></span> في الوضع القياسي، وصورة نقطتها <span class='math'>ب(س، ص)</span> بالانعكاس حول محور الصادات هي <span class='math'>ب/(−س، ص)</span>. الزاوية الجديدة اللي ضلعها النهائي بيمر بـ <span class='math'>ب/</span> قياسها <span class='math'>١٨٠° <bdi dir='ltr'>− θ</bdi></span>. يعني الإحداثي الصادي زي ما هو، والسيني بس اللي اتغيرت إشارته.</p>"
+    },
+    {
+     "type": "para",
+     "html": "<p>ومن هنا نستنتج: <b>جا</b> و<b>قتا</b> بيفضلوا زي ما هما (لأنهم بيعتمدوا على ص)، و<b>جتا</b> و<b>قا</b> بتتغير إشارتهم (لأنهم بيعتمدوا على س)، و<b>ظا</b> و<b>ظتا</b> بتتغير إشارتهم لأن البسط والمقام واحد منهم بس اللي اتغير.</p>"
+    },
+    {
+     "type": "math",
+     "rtl": true,
+     "caption": "قواعد الزاويتين <bdi dir='ltr'>θ</bdi> و ١٨٠° <bdi dir='ltr'>− θ</bdi>",
+     "html": "<span class='eq-line' dir='rtl'>جا<bdi dir='ltr'>(١٨٠° − θ)</bdi> = جا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قتا<bdi dir='ltr'>(١٨٠° − θ)</bdi> = قتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>جتا<bdi dir='ltr'>(١٨٠° − θ)</bdi> = −جتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قا<bdi dir='ltr'>(١٨٠° − θ)</bdi> = −قا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظا<bdi dir='ltr'>(١٨٠° − θ)</bdi> = −ظا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظتا<bdi dir='ltr'>(١٨٠° − θ)</bdi> = −ظتا<bdi dir='ltr'>θ</bdi></span>"
+    },
+    {
+     "type": "example",
+     "no": 1,
+     "title": "استخدم القواعد",
+     "source": "الكتاب ص ١٠٣",
+     "html": "<p>أوجد: <span class='math'>جتا ١٢٠°</span>، <span class='math'>جا ١٣٥°</span>.</p>",
+     "steps": [
+      {
+       "math": "١٢٠° = ١٨٠° − ٦٠°",
+       "note": "بنكتب الزاوية على صورة ١٨٠° ناقص زاوية حادة."
+      },
+      {
+       "math": "جتا ١٢٠° = جتا(١٨٠° − ٦٠°) = −جتا ٦٠° = −<bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi>",
+       "note": "جتا بتتغير إشارتها، و جتا ٦٠° = ١/٢."
+      },
+      {
+       "math": "١٣٥° = ١٨٠° − ٤٥°",
+       "note": "نفس الطريقة مع الزاوية التانية."
+      },
+      {
+       "math": "جا ١٣٥° = جا(١٨٠° − ٤٥°) = جا ٤٥° = <bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٢</span></span></bdi></span><span class='den'>٢</span></span></bdi>",
+       "note": "جا ما بتتغيرش إشارتها، و جا ٤٥° = <bdi dir='ltr'>√٢/٢</bdi>."
+      }
+     ],
+     "answer": "جتا ١٢٠° = −١/٢ ، جا ١٣٥° = <bdi dir='ltr'>√٢/٢</bdi>"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل (١)",
+     "items": [
+      "أوجد: <span class='math'>ظا ١٣٥°</span> ، <span class='math'>جا ١٢٠°</span> ، <span class='math'>جتا ١٥٠°</span>"
+     ],
+     "note": "الكتاب ص ١٠٣ — الحل: −١ ، <bdi dir='ltr'>√٣/٢</bdi> ، <bdi dir='ltr'>−√٣/٢</bdi>."
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "لاحظ",
+     "html": "<p>مجموع الزاويتين <span class='math'><bdi dir='ltr'>θ</bdi></span> و <span class='math'>١٨٠° <bdi dir='ltr'>− θ</bdi></span> دايمًا <span class='math'>١٨٠°</span>، يعني الزاويتين متكاملتان. وعشان كده في أي مسألة فيهم، دوال الاتنين متساوية أو مختلفين في الإشارة بس.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "٢) الدوال المثلثية للزاويتين (<bdi dir='ltr'>θ</bdi>، ١٨٠° <bdi dir='ltr'>+ θ</bdi>)",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n5",
+     "html": "<p>هنا الانعكاس حول <b>نقطة الأصل</b>: صورة <span class='math'>ب(س، ص)</span> هي <span class='math'>ب/(−س، −ص)</span>، والزاوية الجديدة قياسها <span class='math'>١٨٠° <bdi dir='ltr'>+ θ</bdi></span>. يعني الإحداثيين الاتنين اتغيرت إشارتهم، فـ <b>جا</b> و<b>جتا</b> الاتنين بيتغيروا، و<b>ظا</b> (اللي هو ص ÷ س) بيفضل زي ما هو لأن الإشارتين اتغيروا مع بعض.</p>"
+    },
+    {
+     "type": "math",
+     "rtl": true,
+     "caption": "قواعد الزاويتين <bdi dir='ltr'>θ</bdi> و ١٨٠° <bdi dir='ltr'>+ θ</bdi>",
+     "html": "<span class='eq-line' dir='rtl'>جا<bdi dir='ltr'>(١٨٠° + θ)</bdi> = −جا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قتا<bdi dir='ltr'>(١٨٠° + θ)</bdi> = −قتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>جتا<bdi dir='ltr'>(١٨٠° + θ)</bdi> = −جتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قا<bdi dir='ltr'>(١٨٠° + θ)</bdi> = −قا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظا<bdi dir='ltr'>(١٨٠° + θ)</bdi> = ظا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظتا<bdi dir='ltr'>(١٨٠° + θ)</bdi> = ظتا<bdi dir='ltr'>θ</bdi></span>"
+    },
+    {
+     "type": "example",
+     "no": 2,
+     "title": "استخدم القواعد",
+     "source": "الكتاب ص ١٠٤",
+     "html": "<p>أوجد: <span class='math'>جا ٢١٠°</span> ، <span class='math'>جتا ٢٢٥°</span> ، <span class='math'>ظا ٢٤٠°</span>.</p>",
+     "steps": [
+      {
+       "math": "جا ٢١٠° = جا(١٨٠° + ٣٠°) = −جا ٣٠° = −<bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi>",
+       "note": "٢١٠° = ١٨٠° + ٣٠°، وجا بتتغير إشارتها."
+      },
+      {
+       "math": "جتا ٢٢٥° = جتا(١٨٠° + ٤٥°) = −جتا ٤٥° = −<bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٢</span></span></bdi></span><span class='den'>٢</span></span></bdi>",
+       "note": "جتا بتتغير إشارتها كمان."
+      },
+      {
+       "math": "ظا ٢٤٠° = ظا(١٨٠° + ٦٠°) = ظا ٦٠° = <bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi>",
+       "note": "ظا ما بتتغيرش، و ظا ٦٠° = <bdi dir='ltr'>√٣</bdi>."
+      }
+     ],
+     "answer": "−١/٢ ، <bdi dir='ltr'>−√٢/٢</bdi> ، <bdi dir='ltr'>√٣</bdi>"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل (٢)",
+     "items": [
+      "أوجد: <span class='math'>جا ٢٢٥°</span> ، <span class='math'>جتا ٢١٠°</span> ، <span class='math'>قا ٦٠٠°</span> ، <span class='math'>ظتا ٢٢٥°</span>"
+     ],
+     "note": "الكتاب ص ١٠٤ — قا ٦٠٠° = قا(٢٤٠°) = −٢ ، وظتا ٢٢٥° = ١."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "٣) الدوال المثلثية للزاويتين (<bdi dir='ltr'>θ</bdi>، ٣٦٠° <bdi dir='ltr'>− θ</bdi>)",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n6",
+     "html": "<p>الانعكاس هنا حول <b>محور السينات</b>: صورة <span class='math'>ب(س، ص)</span> هي <span class='math'>ب/(س، −ص)</span>، والزاوية قياسها <span class='math'>٣٦٠° <bdi dir='ltr'>− θ</bdi></span>. السيني زي ما هو والصادي اتغير، فعكس الحالة الأولى: <b>جتا</b> و<b>قا</b> بيفضلوا، و<b>جا</b> و<b>قتا</b> بيتغيروا.</p>"
+    },
+    {
+     "type": "math",
+     "rtl": true,
+     "caption": "قواعد الزاويتين <bdi dir='ltr'>θ</bdi> و ٣٦٠° <bdi dir='ltr'>− θ</bdi>",
+     "html": "<span class='eq-line' dir='rtl'>جا<bdi dir='ltr'>(٣٦٠° − θ)</bdi> = −جا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قتا<bdi dir='ltr'>(٣٦٠° − θ)</bdi> = −قتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>جتا<bdi dir='ltr'>(٣٦٠° − θ)</bdi> = جتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قا<bdi dir='ltr'>(٣٦٠° − θ)</bdi> = قا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظا<bdi dir='ltr'>(٣٦٠° − θ)</bdi> = −ظا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظتا<bdi dir='ltr'>(٣٦٠° − θ)</bdi> = −ظتا<bdi dir='ltr'>θ</bdi></span>"
+    },
+    {
+     "type": "example",
+     "no": 3,
+     "title": "استخدم القواعد",
+     "source": "الكتاب ص ١٠٤",
+     "html": "<p>أوجد: <span class='math'>جا ٣٣٠°</span> ، <span class='math'>جتا ٣١٥°</span>.</p>",
+     "steps": [
+      {
+       "math": "جا ٣٣٠° = جا(٣٦٠° − ٣٠°) = −جا ٣٠° = −<bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi>",
+       "note": "جا بتتغير إشارتها في الحالة دي."
+      },
+      {
+       "math": "جتا ٣١٥° = جتا(٣٦٠° − ٤٥°) = جتا ٤٥° = <bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٢</span></span></bdi></span><span class='den'>٢</span></span></bdi>",
+       "note": "جتا بتفضل زي ما هي."
+      }
+     ],
+     "answer": "−١/٢ ، <bdi dir='ltr'>√٢/٢</bdi>"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل (٣)",
+     "items": [
+      "أوجد: <span class='math'>جا ٣١٥°</span> ، <span class='math'>قتا ٣١٥°</span> ، <span class='math'>ظا ٣٣٠°</span> ، <span class='math'>ظا ٣٠٠°</span>"
+     ],
+     "note": "الكتاب ص ١٠٤ — الحل: <bdi dir='ltr'>−√٢/٢</bdi> ، <bdi dir='ltr'>−√٢</bdi> ، −١/<bdi dir='ltr'>√٣</bdi> ، <bdi dir='ltr'>−√٣</bdi>."
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "لاحظ",
+     "html": "<p>الدوال المثلثية للزاوية <span class='math'>(<bdi dir='ltr'>−θ</bdi>)</span> هي نفسها الدوال المثلثية للزاوية <span class='math'>(٣٦٠° <bdi dir='ltr'>− θ</bdi>)</span>، لأن الزاويتين ليهم نفس الضلع النهائي: <span class='math'>جا(<bdi dir='ltr'>−θ</bdi>) = −جا<bdi dir='ltr'>θ</bdi></span> و <span class='math'>جتا(<bdi dir='ltr'>−θ</bdi>) = جتا<bdi dir='ltr'>θ</bdi></span>.</p>"
+    },
+    {
+     "type": "activity",
+     "title": "تفكير ناقد",
+     "items": [
+      "إزاي تقدر تجيب <span class='math'>جا(−٤٥°)</span> ، <span class='math'>جتا(−٦٠°)</span> ، <span class='math'>ظا(−٣٠°)</span> ، <span class='math'>جا ٦٩٠°</span>؟"
+     ],
+     "note": "الكتاب ص ١٠٤ — ابدأ بالزاوية السالبة كأنها ٣٦٠° <bdi dir='ltr'>− θ</bdi>، وقلّل ٦٩٠° بمضاعفات ٣٦٠° الأول."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "مثال بدون آلة حاسبة (ص ١٠٥)",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n7",
+     "html": "<p>أهم استخدام للقواعد دي: إنك تحسب قيمة مقدار فيه زوايا كبيرة أو سالبة <b>من غير آلة حاسبة</b>. كل زاوية بنرجّعها لزاوية حادة، وبعدها نجمع.</p>"
+    },
+    {
+     "type": "example",
+     "no": 1,
+     "title": "بدون استخدام الآلة الحاسبة أوجد قيمة المقدار",
+     "source": "الكتاب ص ١٠٥",
+     "html": "<p><span class='math'>جا ١٥٠° جتا(−٣٠٠°) + جتا ٩٣٠° ظتا ٢٤٠°</span></p>",
+     "steps": [
+      {
+       "math": "جا ١٥٠° = جا(١٨٠° − ٣٠°) = جا ٣٠° = <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi>",
+       "note": "حالة ١٨٠° <bdi dir='ltr'>− θ</bdi>، وجا ما بتتغيرش."
+      },
+      {
+       "math": "جتا(−٣٠٠°) = جتا(٣٦٠° + (−٣٠٠°)) = جتا ٦٠° = <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi>",
+       "note": "بنضيف ٣٦٠° للزاوية السالبة عشان ندخلها في المدى."
+      },
+      {
+       "math": "جتا ٩٣٠° = جتا(٩٣٠° − ٢ × ٣٦٠°) = جتا ٢١٠°",
+       "note": "٩٣٠° أكبر من ٣٦٠°، فبنطرح مضاعفات ٣٦٠°."
+      },
+      {
+       "math": "جتا ٢١٠° = جتا(١٨٠° + ٣٠°) = −جتا ٣٠° = −<bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span><span class='den'>٢</span></span></bdi>",
+       "note": "حالة ١٨٠° <bdi dir='ltr'>+ θ</bdi>."
+      },
+      {
+       "math": "ظتا ٢٤٠° = ظتا(١٨٠° + ٦٠°) = ظتا ٦٠° = <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span></span></bdi>",
+       "note": "ظتا ما بتتغيرش في الحالة دي، و ظتا ٦٠° = ١/ظا ٦٠°."
+      },
+      {
+       "math": "المقدار = <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi> × <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi> + (−<bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span><span class='den'>٢</span></span></bdi>) × <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span></span></bdi>",
+       "note": "بالتعويض بكل قيمة في مكانها."
+      },
+      {
+       "math": "= <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٤</span></span></bdi> − <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi> = −<bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٤</span></span></bdi>",
+       "note": "بس كده: الناتج سالب لأن الحد التاني أكبر."
+      }
+     ],
+     "answer": "−١/٤"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل (٤)",
+     "items": [
+      "أثبت أن: <span class='math'>جا ٦٠٠° جتا(−٣٠°) + جا ١٥٠° جتا(−٢٤٠°) = ١</span>"
+     ],
+     "note": "الكتاب ص ١٠٥ — حوّل كل زاوية لزاوية حادة الأول: جا ٦٠٠° = <bdi dir='ltr'>−√٣/٢</bdi> ، جتا(−٣٠°) = <bdi dir='ltr'>√٣/٢</bdi> ، جا ١٥٠° = ١/٢ ، جتا(−٢٤٠°) = −١/٢."
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "ملاحظة",
+     "html": "<p>الكتاب مطبوع فيه إن المقدار <span class='math'>= ١</span>. الحساب بالمعطيات بيدّي <span class='math'>−١</span> (جا ٦٠٠° = <bdi dir='ltr'>−√٣/٢</bdi> ، جتا(−٣٠°) = <bdi dir='ltr'>√٣/٢</bdi> ، جا ١٥٠° = ١/٢ ، جتا(−٢٤٠°) = −١/٢). الاختلاف ده يستحق المراجعة مع المدرّس.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "٤) الدوال المثلثية للزاويتين (<bdi dir='ltr'>θ</bdi>، ٩٠° <bdi dir='ltr'>− θ</bdi>)",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n8",
+     "html": "<p>الحالة دي مختلفة: الزاويتين <b>متتامتان</b> (مجموعهم ٩٠°)، والقواعد هنا بتيجي من تطابق المثلثين اللي في الشكل، مش من الانعكاس. النتيجة إن كل دالة بتتحول لـ<b>الدالة المتتامة</b> بتاعتها: جا ↔ جتا، ظا ↔ ظتا، قا ↔ قتا.</p>"
+    },
+    {
+     "type": "math",
+     "rtl": true,
+     "caption": "قواعد الزاويتين <bdi dir='ltr'>θ</bdi> و ٩٠° <bdi dir='ltr'>− θ</bdi>",
+     "html": "<span class='eq-line' dir='rtl'>جا<bdi dir='ltr'>(٩٠° − θ)</bdi> = جتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>جتا<bdi dir='ltr'>(٩٠° − θ)</bdi> = جا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظا<bdi dir='ltr'>(٩٠° − θ)</bdi> = ظتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظتا<bdi dir='ltr'>(٩٠° − θ)</bdi> = ظا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قا<bdi dir='ltr'>(٩٠° − θ)</bdi> = قتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قتا<bdi dir='ltr'>(٩٠° − θ)</bdi> = قا<bdi dir='ltr'>θ</bdi></span>"
+    },
+    {
+     "type": "example",
+     "no": 2,
+     "title": "من نقطة على دائرة الوحدة",
+     "source": "الكتاب ص ١٠٥",
+     "html": "<p>إذا كانت الزاوية التي قياسها <span class='math'><bdi dir='ltr'>θ</bdi></span> في الوضع القياسي، ويمر ضلعها النهائي بالنقطة <span class='math'>(<bdi dir='ltr'><span class='frac'><span class='num'>٣</span><span class='den'>٥</span></span></bdi>، <bdi dir='ltr'><span class='frac'><span class='num'>٤</span><span class='den'>٥</span></span></bdi>)</span>، فأوجد الدوال المثلثية: <span class='math'>جا(٩٠° <bdi dir='ltr'>− θ</bdi>)</span> ، <span class='math'>ظا(٩٠° <bdi dir='ltr'>− θ</bdi>)</span>.</p>",
+     "steps": [
+      {
+       "math": "جتا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'>٣</span><span class='den'>٥</span></span></bdi> ، جا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'>٤</span><span class='den'>٥</span></span></bdi>",
+       "note": "من إحداثيات النقطة على دائرة الوحدة: س = جتا<bdi dir='ltr'>θ</bdi> و ص = جا<bdi dir='ltr'>θ</bdi>."
+      },
+      {
+       "math": "جا(٩٠° <bdi dir='ltr'>− θ</bdi>) = جتا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'>٣</span><span class='den'>٥</span></span></bdi>",
+       "note": "بتطبيق القاعدة."
+      },
+      {
+       "math": "ظا(٩٠° <bdi dir='ltr'>− θ</bdi>) = ظتا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'>٣</span><span class='den'>٤</span></span></bdi>",
+       "note": "ظتا<bdi dir='ltr'>θ</bdi> = جتا<bdi dir='ltr'>θ</bdi> ÷ جا<bdi dir='ltr'>θ = ٣</bdi>/٤."
+      }
+     ],
+     "answer": "جا(٩٠° <bdi dir='ltr'>− θ</bdi>) = ٣/٥ ، ظا(٩٠° <bdi dir='ltr'>− θ</bdi>) = ٣/٤"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل (٥)",
+     "items": [
+      "في المثال السابق أوجد <span class='math'>جتا(٩٠° <bdi dir='ltr'>− θ</bdi>)</span> ، <span class='math'>قتا(٩٠° <bdi dir='ltr'>− θ</bdi>)</span>"
+     ],
+     "note": "الكتاب ص ١٠٦ — الحل: ٤/٥ ، ٥/٣."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "٥) الدوال المثلثية للزاويتين (<bdi dir='ltr'>θ</bdi>، ٩٠° <bdi dir='ltr'>+ θ</bdi>)",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n9",
+     "html": "<p>لما نضيف ٩٠° بدل ما نطرحها، الدالة بتتحول لدالتها المتتامة زي الحالة اللي فاتت، بس <b>الإشارة بتتغير</b> في جا وجتا وظا وظتا، وبتفضل في قا وقتا. أضمن طريقة: ارسم الزاوية وشوف الربع.</p>"
+    },
+    {
+     "type": "math",
+     "rtl": true,
+     "caption": "قواعد الزاويتين <bdi dir='ltr'>θ</bdi> و ٩٠° <bdi dir='ltr'>+ θ</bdi>",
+     "html": "<span class='eq-line' dir='rtl'>جا<bdi dir='ltr'>(٩٠° + θ)</bdi> = جتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>جتا<bdi dir='ltr'>(٩٠° + θ)</bdi> = −جا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظا<bdi dir='ltr'>(٩٠° + θ)</bdi> = −ظتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظتا<bdi dir='ltr'>(٩٠° + θ)</bdi> = −ظا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قا<bdi dir='ltr'>(٩٠° + θ)</bdi> = −قتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قتا<bdi dir='ltr'>(٩٠° + θ)</bdi> = قا<bdi dir='ltr'>θ</bdi></span>"
+    },
+    {
+     "type": "example",
+     "no": 3,
+     "title": "من نقطة على دائرة الوحدة",
+     "source": "الكتاب ص ١٠٦",
+     "html": "<p>إذا كانت الزاوية التي قياسها <span class='math'><bdi dir='ltr'>θ</bdi></span> في الوضع القياسي يمر ضلعها النهائي بالنقطة <span class='math'>(<bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٣</span></span></bdi>، <bdi dir='ltr'><span class='frac'><span class='num'>٢<span class='surd'><span class='rad'>√</span><span class='under'>٢</span></span></span><span class='den'>٣</span></span></bdi>)</span>، أوجد الدوال المثلثية: <span class='math'>ظا(٩٠° <bdi dir='ltr'>+ θ</bdi>)</span> ، <span class='math'>قتا(٩٠° <bdi dir='ltr'>+ θ</bdi>)</span>.</p>",
+     "steps": [
+      {
+       "math": "جتا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٣</span></span></bdi> ، جا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'>٢<span class='surd'><span class='rad'>√</span><span class='under'>٢</span></span></span><span class='den'>٣</span></span></bdi>",
+       "note": "النقطة على دائرة الوحدة، فـ س = جتا<bdi dir='ltr'>θ</bdi> و ص = جا<bdi dir='ltr'>θ</bdi>."
+      },
+      {
+       "math": "ظا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = −ظتا<bdi dir='ltr'>θ</bdi> = −<bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'><bdi dir='ltr'>٢<bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٢</span></span></bdi></bdi></span></span></bdi>",
+       "note": "ظتا<bdi dir='ltr'>θ</bdi> = جتا<bdi dir='ltr'>θ</bdi> ÷ جا<bdi dir='ltr'>θ = ١</bdi> ÷ (<bdi dir='ltr'>٢√٢</bdi>)."
+      },
+      {
+       "math": "= −<bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٢</span></span></bdi></span><span class='den'>٤</span></span></bdi>",
+       "note": "بضرب البسط والمقام في <bdi dir='ltr'>√٢</bdi>."
+      },
+      {
+       "math": "قتا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = قا<bdi dir='ltr'>θ = ٣</bdi>",
+       "note": "قا<bdi dir='ltr'>θ = ١</bdi> ÷ جتا<bdi dir='ltr'>θ = ١</bdi> ÷ (١/٣)."
+      }
+     ],
+     "answer": "ظا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = <bdi dir='ltr'>−√٢/٤</bdi> ، قتا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = ٣"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل (٦)",
+     "items": [
+      "في المثال السابق أوجد <span class='math'>جا(٩٠° <bdi dir='ltr'>+ θ</bdi>)</span> ، <span class='math'>قا(٩٠° <bdi dir='ltr'>+ θ</bdi>)</span>"
+     ],
+     "note": "الكتاب ص ١٠٦ — الحل: ١/٣ ، <bdi dir='ltr'>−٣√٢/٤</bdi>."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "٦) الدوال المثلثية للزاويتين (<bdi dir='ltr'>θ</bdi>، ٢٧٠° <bdi dir='ltr'>− θ</bdi>)",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n10",
+     "html": "<p>من تطابق المثلثين <span class='math'>ب/جـ/و</span> و <span class='math'>ب جـ ب</span> في الشكل، بنوصل لقواعد الحالة دي. خد بالك: <b>جا</b> هنا بترتبط بـ<b>جتا</b>، و<b>ظا</b> بترتبط بـ<b>ظتا</b> — يعني كل دالة بتتحول للمتتامة بتاعتها.</p>"
+    },
+    {
+     "type": "math",
+     "rtl": true,
+     "caption": "قواعد الزاويتين <bdi dir='ltr'>θ</bdi> و ٢٧٠° <bdi dir='ltr'>− θ</bdi>",
+     "html": "<span class='eq-line' dir='rtl'>جا<bdi dir='ltr'>(٢٧٠° − θ)</bdi> = −جتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>جتا<bdi dir='ltr'>(٢٧٠° − θ)</bdi> = −جا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظا<bdi dir='ltr'>(٢٧٠° − θ)</bdi> = ظتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظتا<bdi dir='ltr'>(٢٧٠° − θ)</bdi> = ظا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قا<bdi dir='ltr'>(٢٧٠° − θ)</bdi> = −قتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قتا<bdi dir='ltr'>(٢٧٠° − θ)</bdi> = −قا<bdi dir='ltr'>θ</bdi></span>"
+    },
+    {
+     "type": "example",
+     "no": 4,
+     "title": "من نقطة على دائرة الوحدة",
+     "source": "الكتاب ص ١٠٧",
+     "html": "<p>إذا كانت الزاوية التي قياسها <span class='math'><bdi dir='ltr'>θ</bdi></span> المرسومة في الوضع القياسي يمر ضلعها النهائي بالنقطة <span class='math'>(<bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span><span class='den'>٢</span></span></bdi>، <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi>)</span> فأوجد: <span class='math'>جتا(٢٧٠° <bdi dir='ltr'>− θ</bdi>)</span> ، <span class='math'>ظا(٢٧٠° <bdi dir='ltr'>− θ</bdi>)</span>.</p>",
+     "steps": [
+      {
+       "math": "جتا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span><span class='den'>٢</span></span></bdi> ، جا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi>",
+       "note": "من إحداثيات النقطة."
+      },
+      {
+       "math": "جتا(٢٧٠° <bdi dir='ltr'>− θ</bdi>) = −جا<bdi dir='ltr'>θ</bdi> = −<bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi>",
+       "note": "بتطبيق القاعدة."
+      },
+      {
+       "math": "ظا(٢٧٠° <bdi dir='ltr'>− θ</bdi>) = ظتا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'>٢</span><span class='den'><bdi dir='ltr'>٢<bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></bdi></span></span></bdi> = <bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span></span></bdi>",
+       "note": "زي ما هو مطبوع في الكتاب."
+      }
+     ],
+     "answer": "جتا(٢٧٠° <bdi dir='ltr'>− θ</bdi>) = −١/٢ ، ظا(٢٧٠° <bdi dir='ltr'>− θ</bdi>) = ١/<bdi dir='ltr'>√٣</bdi>"
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "ملاحظة",
+     "html": "<p>الحساب بالمعطيات بيدّي <span class='math'>ظتا<bdi dir='ltr'>θ = √٣</bdi></span> لأن <span class='math'>ظتا<bdi dir='ltr'>θ</bdi> = (<bdi dir='ltr'>√٣/٢</bdi>) ÷ (١/٢)</span>، بينما المطبوع في الكتاب <span class='math'>١/<bdi dir='ltr'>√٣</bdi></span>. سايبين المطبوع زي ما هو، والاختلاف ده يستحق المراجعة مع المدرّس.</p>"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل (٧)",
+     "items": [
+      "في المثال السابق أوجد <span class='math'>جا(٢٧٠° <bdi dir='ltr'>− θ</bdi>)</span> ، <span class='math'>قتا(٢٧٠° <bdi dir='ltr'>− θ</bdi>)</span>"
+     ],
+     "note": "الكتاب ص ١٠٧ — الحل: <bdi dir='ltr'>−√٣/٢</bdi> ، −٢/<bdi dir='ltr'>√٣</bdi>."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "٧) الدوال المثلثية للزاويتين (<bdi dir='ltr'>θ</bdi>، ٢٧٠° <bdi dir='ltr'>+ θ</bdi>)",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n11",
+     "html": "<p>آخر حالة: <span class='math'>٢٧٠° <bdi dir='ltr'>+ θ</bdi></span>. القواعد هنا هي نفسها قواعد <span class='math'>٩٠° <bdi dir='ltr'>+ θ</bdi></span> من حيث تحويل الدالة لمتتامتها، والفرق في الإشارات: <b>جتا</b> و<b>قا</b> هما اللي بيغيروا إشارتهم بس.</p>"
+    },
+    {
+     "type": "math",
+     "rtl": true,
+     "caption": "قواعد الزاويتين <bdi dir='ltr'>θ</bdi> و ٢٧٠° <bdi dir='ltr'>+ θ</bdi>",
+     "html": "<span class='eq-line' dir='rtl'>جا<bdi dir='ltr'>(٢٧٠° + θ)</bdi> = −جتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>جتا<bdi dir='ltr'>(٢٧٠° + θ)</bdi> = جا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظا<bdi dir='ltr'>(٢٧٠° + θ)</bdi> = −ظتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>ظتا<bdi dir='ltr'>(٢٧٠° + θ)</bdi> = −ظا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قا<bdi dir='ltr'>(٢٧٠° + θ)</bdi> = قتا<bdi dir='ltr'>θ</bdi></span><span class='eq-line' dir='rtl'>قتا<bdi dir='ltr'>(٢٧٠° + θ)</bdi> = −قا<bdi dir='ltr'>θ</bdi></span>"
+    },
+    {
+     "type": "example",
+     "no": 5,
+     "title": "من نقطة على دائرة الوحدة",
+     "source": "الكتاب ص ١٠٧",
+     "html": "<p>إذا كانت الزاوية التي قياسها <span class='math'><bdi dir='ltr'>θ</bdi></span> في الوضع القياسي يمر ضلعها النهائي بالنقطة <span class='math'>(−<bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi>، <bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span><span class='den'>٢</span></span></bdi>)</span> فأوجد: <span class='math'>جا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>)</span> ، <span class='math'>قا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>)</span>.</p>",
+     "steps": [
+      {
+       "math": "جتا<bdi dir='ltr'>θ</bdi> = −<bdi dir='ltr'><span class='frac'><span class='num'>١</span><span class='den'>٢</span></span></bdi> ، جا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span><span class='den'>٢</span></span></bdi>",
+       "note": "من إحداثيات النقطة: س = −١/٢ و ص = <bdi dir='ltr'>√٣/٢</bdi>."
+      },
+      {
+       "math": "جا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>) = −جتا<bdi dir='ltr'>θ</bdi> = −<bdi dir='ltr'><span class='frac'><span class='num'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span><span class='den'>٢</span></span></bdi>",
+       "note": "زي ما هو مطبوع في الكتاب."
+      },
+      {
+       "math": "قا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>) = قتا<bdi dir='ltr'>θ</bdi> = <bdi dir='ltr'><span class='frac'><span class='num'>٢</span><span class='den'><bdi dir='ltr'><span class='surd'><span class='rad'>√</span><span class='under'>٣</span></span></bdi></span></span></bdi>",
+       "note": "قتا<bdi dir='ltr'>θ = ١</bdi> ÷ جا<bdi dir='ltr'>θ = ١</bdi> ÷ (<bdi dir='ltr'>√٣/٢</bdi>)."
+      }
+     ],
+     "answer": "جا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>) = <bdi dir='ltr'>−√٣/٢</bdi> ، قا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>) = ٢/<bdi dir='ltr'>√٣</bdi>"
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "ملاحظة",
+     "html": "<p>الحساب بالمعطيات بيدّي <span class='math'>جا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>) = −جتا<bdi dir='ltr'>θ</bdi> = −(−١/٢) = ١/٢</span>، بينما المطبوع في الكتاب <span class='math'><bdi dir='ltr'>−√٣/٢</bdi></span>. سايبين المطبوع زي ما هو، والاختلاف ده يستحق المراجعة مع المدرّس.</p>"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل (٨)",
+     "items": [
+      "في المثال السابق أوجد <span class='math'>ظا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>)</span> ، <span class='math'>قتا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>)</span>"
+     ],
+     "note": "الكتاب ص ١٠٧ — الحل: ١/<bdi dir='ltr'>√٣</bdi> ، ٢."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "الحل العام للمعادلات المثلثية",
+   "blocks": [
+    {
+     "type": "para",
+     "narr": "n12",
+     "html": "<p>لو عندك معادلة زي <span class='math'>جاα = جتاβ</span>، مش هتحلها بالرسم — القواعد اللي فوق بتقولك العلاقة بين <span class='math'>α</span> و <span class='math'>β</span> على طول، وبعدها بتضيف <span class='math'><bdi dir='ltr'>٢π</bdi>ن</span> عشان تلف اللفة الكاملة.</p>"
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "١) جا وجتا (والقا والقتا)",
+     "html": "<p>إذا كان <span class='math'>جاα = جتاβ</span> فإن <span class='math'>α = ±β <bdi dir='ltr'>+ π/٢ + ٢π</bdi>ن</span>.</p><p>إذا كان <span class='math'>قتاα = قتاβ</span> فإن <span class='math'>α = ±β <bdi dir='ltr'>+ π/٢ + ٢π</bdi>ن</span>.</p><p class='small muted mb-0'>حيث <span class='math'>ن ∈ ص</span>، و <span class='math'>α ≠ β <bdi dir='ltr'>+ π</bdi>ن</span> ، <span class='math'>α ≠ (٢ن + ١)<bdi dir='ltr'>π/٢</bdi></span>.</p>"
+    },
+    {
+     "type": "callout",
+     "variant": "note",
+     "title": "٢) ظا وظتا",
+     "html": "<p>إذا كان <span class='math'>ظاα = ظتاβ</span> فإن <span class='math'>α + β = <bdi dir='ltr'>π/٢ + π</bdi>ن</span>.</p><p class='small muted mb-0'>حيث <span class='math'>ن ∈ ص</span>، و <span class='math'>α ≠ β <bdi dir='ltr'>+ π</bdi>ن</span> ، <span class='math'>α ≠ (٢ن + ١)<bdi dir='ltr'>π/٢</bdi></span>.</p>"
+    },
+    {
+     "type": "example",
+     "no": 6,
+     "title": "حل المعادلة",
+     "source": "الكتاب ص ١٠٩",
+     "html": "<p>حل المعادلة: <span class='math'>جا <bdi dir='ltr'>٢θ</bdi> = جتا <bdi dir='ltr'>θ</bdi></span></p>",
+     "steps": [
+      {
+       "math": "<bdi dir='ltr'>٢θ</bdi> = ±<bdi dir='ltr'>θ + π/٢ + ٢π</bdi>ن",
+       "note": "من تعريف المعادلة، حيث ن ∈ ص."
+      },
+      {
+       "math": "(١) <bdi dir='ltr'>٢θ = θ + π/٢ + ٢π</bdi>ن ⟹ <bdi dir='ltr'>θ = π/٢ + ٢π</bdi>ن",
+       "note": "الحالة الموجبة."
+      },
+      {
+       "math": "(٢) <bdi dir='ltr'>٢θ</bdi> = <bdi dir='ltr'>−θ + π/٢ + ٢π</bdi>ن ⟹ <bdi dir='ltr'>٣θ = π/٢ + ٢π</bdi>ن ⟹ <bdi dir='ltr'>θ = π/٦ + ٢π</bdi>ن/٣",
+       "note": "الحالة السالبة، وبقسمة الطرفين على ٣."
+      }
+     ],
+     "answer": "<bdi dir='ltr'>θ = π/٦ + ٢π</bdi>ن/٣ أو <bdi dir='ltr'>θ = π/٢ + ٢π</bdi>ن، حيث ن ∈ ص"
+    },
+    {
+     "type": "activity",
+     "title": "حاول أن تحل (٩)",
+     "items": [
+      "أوجد الحل العام: <span class='math'>جا <bdi dir='ltr'>٤θ</bdi> = جتا <bdi dir='ltr'>٢θ</bdi></span>",
+      "أوجد الحل العام: <span class='math'>جا(<bdi dir='ltr'>θ − π/٢</bdi>) = ١</span>",
+      "أوجد الحل العام: <span class='math'>جتا<bdi dir='ltr'>٢θ</bdi> = جا <bdi dir='ltr'>θ</bdi></span>"
+     ],
+     "note": "الكتاب ص ١٠٩ — (أ) <bdi dir='ltr'>θ = π/٤ + π</bdi>ن أو <bdi dir='ltr'>θ = π/١٢ + π</bdi>ن/٣. (ب) <bdi dir='ltr'>θ = π + ٢π</bdi>ن. (ج) استخدم جتا<bdi dir='ltr'>٢θ = ١</bdi> − جا<bdi dir='ltr'>٢θ</bdi> وحل معادلة تربيعية في جا <bdi dir='ltr'>θ</bdi>."
+    },
+    {
+     "type": "activity",
+     "title": "اكتشف الخطأ",
+     "items": [
+      "في إحدى مسابقات الرياضيات طلب المعلم من كريم وزياد إيجاد قيمة <span class='math'>جا(<bdi dir='ltr'>θ − π/٢</bdi>)</span>. فأيهما إجابته صحيحة؟ فسّر ذلك.",
+      "إجابة كريم: <span class='math'>جا(<bdi dir='ltr'>θ − π/٢</bdi>) = جا(<bdi dir='ltr'>٢π + θ − π/٢</bdi>) = جا(<bdi dir='ltr'>θ + ٣π/٢</bdi>) = −جتا <bdi dir='ltr'>θ</bdi></span>",
+      "إجابة زياد: <span class='math'>جا(<bdi dir='ltr'>θ − π/٢</bdi>) = −جا(<bdi dir='ltr'>π/٢ − θ</bdi>) = −جتا <bdi dir='ltr'>θ</bdi></span>"
+     ],
+     "note": "الاتنين وصلوا لنفس القيمة −جتا <bdi dir='ltr'>θ</bdi>، لكن طريق زياد أقصر: استخدم جا(<bdi dir='ltr'>π/٢ − θ</bdi>) = جتا <bdi dir='ltr'>θ</bdi> مباشرة. الاختيار الصح هو الحل الأبسط اللي كل خطوة فيه مبرَّرة بقاعدة من قواعد الدرس."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "تحقق من فهمك",
+   "blocks": [
+    {
+     "type": "activity",
+     "title": "أوجد جميع قيم <bdi dir='ltr'>θ</bdi>",
+     "items": [
+      "<span class='math'>جا <bdi dir='ltr'>θ</bdi> − جتا <bdi dir='ltr'>θ = ٠</bdi></span>",
+      "<span class='math'>قتا(<bdi dir='ltr'>θ − π/٤</bdi>) = قا <bdi dir='ltr'>θ</bdi></span>",
+      "<span class='math'>جتا(<bdi dir='ltr'>θ − π/٤</bdi>) = ١</span>"
+     ],
+     "note": "الكتاب ص ١٠٩، حيث <bdi dir='ltr'>θ</bdi> ∈ [٠، <bdi dir='ltr'>π/٤</bdi>] — (أ) <bdi dir='ltr'>θ = π/٤</bdi>. (ب) مفيش حل جوه الفترة دي؛ الحل العام بيطلع <bdi dir='ltr'>θ = ٣π/٨</bdi> وهو أكبر من <bdi dir='ltr'>π/٤</bdi>. (ج) <bdi dir='ltr'>θ = π/٤</bdi>."
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "تمارين ٤-٤",
+   "blocks": [
+    {
+     "type": "activity",
+     "title": "أولًا: أكمل ما يأتي",
+     "items": [
+      "جا(١٨٠° <bdi dir='ltr'>+ θ</bdi>) = ........",
+      "ظا(١٨٠° <bdi dir='ltr'>− θ</bdi>) = ........",
+      "قتا(٣٦٠° <bdi dir='ltr'>− θ</bdi>) = ........",
+      "جا(٣٦٠° <bdi dir='ltr'>+ θ</bdi>) = ........",
+      "جا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = ........",
+      "ظتا(٩٠° <bdi dir='ltr'>− θ</bdi>) = ........",
+      "قا(٢٧٠° <bdi dir='ltr'>+ θ</bdi>) = ........",
+      "جتا(٢٧٠° <bdi dir='ltr'>− θ</bdi>) = ........"
+     ],
+     "note": "الكتاب ص ١١٠ — راجع جدول الملخص تحت لو نسيت حاجة."
+    },
+    {
+     "type": "activity",
+     "title": "ثانيًا: أكمل كلاً مما يأتي بقياس زاوية حادة",
+     "items": [
+      "جا ٢٥° = جتا ........°",
+      "جتا ٦٧° = جا ........°",
+      "ظا ٤٢° = ظتا ........°",
+      "قتا ١٣° = قا ........°",
+      "إذا كان ظا <bdi dir='ltr'>٢θ</bdi> = ظا <bdi dir='ltr'>θ</bdi> حيث <bdi dir='ltr'>٠ < θ < ٩٠</bdi>° فإن ق∠(<bdi dir='ltr'>θ</bdi>) = ........",
+      "إذا كان جا <bdi dir='ltr'>θ</bdi> = جتا <bdi dir='ltr'>٤θ</bdi> حيث <bdi dir='ltr'>θ</bdi> زاوية حادة موجبة فإن <bdi dir='ltr'>θ</bdi> = ........°",
+      "إذا كان قا <bdi dir='ltr'>θ</bdi> = قا(٩٠° <bdi dir='ltr'>− θ</bdi>) فإن ظا <bdi dir='ltr'>θ</bdi> = ........",
+      "إذا كان ظا <bdi dir='ltr'>٢θ</bdi> = ظتا <bdi dir='ltr'>٣θ</bdi> حيث <bdi dir='ltr'>θ</bdi> ∈ ]٠، <bdi dir='ltr'>π/٤</bdi>[ فإن ق∠(<bdi dir='ltr'>θ</bdi>) = ........",
+      "إذا كان جتا <bdi dir='ltr'>θ</bdi> = جا <bdi dir='ltr'>٢θ</bdi> حيث <bdi dir='ltr'>θ</bdi> زاوية حادة موجبة فإن جا <bdi dir='ltr'>٣θ</bdi> = ........"
+     ],
+     "note": "الكتاب ص ١١٠ — في أسئلة ١٣–١٧ استخدم إن الزاويتين متتامتان أو متساويتان في الدالة."
+    },
+    {
+     "type": "activity",
+     "title": "ثالثًا: الاختيار من متعدد",
+     "items": [
+      "١٨) إذا كانت ظا(١٨٠° <bdi dir='ltr'>+ θ</bdi>) = ١ حيث <bdi dir='ltr'>θ</bdi> قياس أصغر زاوية موجبة فإن قياس <bdi dir='ltr'>θ</bdi> يساوي: أ) ٤٥° ب) ٣٠° ج) ٦٠° د) ١٣٥°",
+      "١٩) إذا كان جتا <bdi dir='ltr'>٢θ</bdi> = جا <bdi dir='ltr'>θ</bdi> حيث <bdi dir='ltr'>θ</bdi> ∈ ]٠، <bdi dir='ltr'>π/٢</bdi>[ فإن جا <bdi dir='ltr'>٢θ</bdi> تساوي: أ) ١ ب) ١/٢ ج) <bdi dir='ltr'>√٣/٢</bdi> د) ١",
+      "٢٠) إذا كان جا α = جتا β، حيث α، β زاويتان حادتان فإن ظا(α + β) تساوي: أ) ١/<bdi dir='ltr'>√٣</bdi> ب) ١ ج) <bdi dir='ltr'>√٣</bdi> د) غير معروف",
+      "٢١) إذا كان جا <bdi dir='ltr'>٢θ</bdi> = جتا <bdi dir='ltr'>٤θ</bdi> حيث <bdi dir='ltr'>θ</bdi> زاوية حادة موجبة فإن ظا(٩٠° − <bdi dir='ltr'>٣θ</bdi>) تساوي: أ) −١ ب) ١/<bdi dir='ltr'>√٣</bdi> ج) ١ د) <bdi dir='ltr'>√٣</bdi>",
+      "٢٢) إذا كان جتا(٩٠° <bdi dir='ltr'>+ θ</bdi>) = ١/٢ حيث <bdi dir='ltr'>θ</bdi> أصغر زاوية موجبة فإن قياس <bdi dir='ltr'>θ</bdi> يساوي: أ) ١٥٠° ب) ٢١٠° ج) ٢٤٠° د) ٣٣٠°"
+     ],
+     "note": "الكتاب ص ١١٠ — الإجابات: ١٨) أ ، ١٩) ج ، ٢٠) د ، ٢١) د ، ٢٢) ج."
+    },
+    {
+     "type": "activity",
+     "title": "رابعًا: أجب عن الأسئلة الآتية",
+     "items": [
+      "٢٣) أوجد إحدى قيم <bdi dir='ltr'>θ</bdi> حيث <bdi dir='ltr'>٠ < θ < ٩٠</bdi>° التي تحقق: أ) جا(<bdi dir='ltr'>٣θ + ١٥</bdi>°) = جتا(<bdi dir='ltr'>٢θ − ٥</bdi>°) ب) قا(<bdi dir='ltr'>٥θ + ٢٠</bdi>°) = قتا(<bdi dir='ltr'>θ + ١٥</bdi>°) جـ) ظا(<bdi dir='ltr'>٢θ + ٢٠</bdi>°) = ظتا(<bdi dir='ltr'>٣θ + ٣٠</bdi>°) د) جتا((<bdi dir='ltr'>θ + ٢٠</bdi>°)/٢) = جا((<bdi dir='ltr'>θ + ٤٠</bdi>°)/٢)",
+      "٢٤) أوجد قيمة كل مما يأتي: أ) جا ١٥٠° ب) قتا ٢٢٥° جـ) قا ٣٠٠° د) ظا ٧٨٠° هـ) قتا ١١<bdi dir='ltr'>π/٦</bdi> و) جا <bdi dir='ltr'>٧π/٤</bdi> ز) ظتا(<bdi dir='ltr'>−٢π/٣</bdi>) ح) جتا(<bdi dir='ltr'>−٧π/٤</bdi>)",
+      "٢٥) إذا كان الضلع النهائي لزاوية قياسها <bdi dir='ltr'>θ</bdi> والمرسومة في الوضع القياسي يقطع دائرة الوحدة في النقطة ب(−٣/٥، ٤/٥) فأوجد: أ) جا(<bdi dir='ltr'>θ + ١٨٠</bdi>°) ب) جتا(<bdi dir='ltr'>θ − π/٢</bdi>) جـ) ظا(٣٦٠° <bdi dir='ltr'>− θ</bdi>) د) قتا(<bdi dir='ltr'>θ − ٣π/٢</bdi>)"
+     ],
+     "note": "الكتاب ص ١١١ — في ٢٣ استخدم إن مجموع الزاويتين = ٩٠° أو الفرق بينهم = ٩٠°، وفي ٢٤ حوّل الزاوية لزاوية حادة الأول."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "ملخص: كل القواعد في جدول واحد",
+   "blocks": [
+    {
+     "type": "table",
+     "caption": "الدوال المثلثية للزوايا المتنسبة",
+     "head": [
+      "الزاوية",
+      "جا",
+      "جتا",
+      "ظا",
+      "قتا",
+      "قا",
+      "ظتا"
+     ],
+     "rows": [
+      [
+       "<bdi dir='ltr'>θ</bdi>",
+       "جا<bdi dir='ltr'>θ</bdi>",
+       "جتا<bdi dir='ltr'>θ</bdi>",
+       "ظا<bdi dir='ltr'>θ</bdi>",
+       "قتا<bdi dir='ltr'>θ</bdi>",
+       "قا<bdi dir='ltr'>θ</bdi>",
+       "ظتا<bdi dir='ltr'>θ</bdi>"
+      ],
+      [
+       "<bdi dir='ltr'>−θ</bdi>",
+       "−جا<bdi dir='ltr'>θ</bdi>",
+       "جتا<bdi dir='ltr'>θ</bdi>",
+       "−ظا<bdi dir='ltr'>θ</bdi>",
+       "−قتا<bdi dir='ltr'>θ</bdi>",
+       "قا<bdi dir='ltr'>θ</bdi>",
+       "−ظتا<bdi dir='ltr'>θ</bdi>"
+      ],
+      [
+       "٩٠° <bdi dir='ltr'>− θ</bdi>",
+       "جتا<bdi dir='ltr'>θ</bdi>",
+       "جا<bdi dir='ltr'>θ</bdi>",
+       "ظتا<bdi dir='ltr'>θ</bdi>",
+       "قا<bdi dir='ltr'>θ</bdi>",
+       "قتا<bdi dir='ltr'>θ</bdi>",
+       "ظا<bdi dir='ltr'>θ</bdi>"
+      ],
+      [
+       "٩٠° <bdi dir='ltr'>+ θ</bdi>",
+       "جتا<bdi dir='ltr'>θ</bdi>",
+       "−جا<bdi dir='ltr'>θ</bdi>",
+       "−ظتا<bdi dir='ltr'>θ</bdi>",
+       "قا<bdi dir='ltr'>θ</bdi>",
+       "−قتا<bdi dir='ltr'>θ</bdi>",
+       "−ظا<bdi dir='ltr'>θ</bdi>"
+      ],
+      [
+       "١٨٠° <bdi dir='ltr'>− θ</bdi>",
+       "جا<bdi dir='ltr'>θ</bdi>",
+       "−جتا<bdi dir='ltr'>θ</bdi>",
+       "−ظا<bdi dir='ltr'>θ</bdi>",
+       "قتا<bdi dir='ltr'>θ</bdi>",
+       "−قا<bdi dir='ltr'>θ</bdi>",
+       "−ظتا<bdi dir='ltr'>θ</bdi>"
+      ],
+      [
+       "١٨٠° <bdi dir='ltr'>+ θ</bdi>",
+       "−جا<bdi dir='ltr'>θ</bdi>",
+       "−جتا<bdi dir='ltr'>θ</bdi>",
+       "ظا<bdi dir='ltr'>θ</bdi>",
+       "−قتا<bdi dir='ltr'>θ</bdi>",
+       "−قا<bdi dir='ltr'>θ</bdi>",
+       "ظتا<bdi dir='ltr'>θ</bdi>"
+      ],
+      [
+       "٢٧٠° <bdi dir='ltr'>− θ</bdi>",
+       "−جتا<bdi dir='ltr'>θ</bdi>",
+       "−جا<bdi dir='ltr'>θ</bdi>",
+       "ظتا<bdi dir='ltr'>θ</bdi>",
+       "−قا<bdi dir='ltr'>θ</bdi>",
+       "−قتا<bdi dir='ltr'>θ</bdi>",
+       "ظا<bdi dir='ltr'>θ</bdi>"
+      ],
+      [
+       "٢٧٠° <bdi dir='ltr'>+ θ</bdi>",
+       "−جتا<bdi dir='ltr'>θ</bdi>",
+       "جا<bdi dir='ltr'>θ</bdi>",
+       "−ظتا<bdi dir='ltr'>θ</bdi>",
+       "−قا<bdi dir='ltr'>θ</bdi>",
+       "قتا<bdi dir='ltr'>θ</bdi>",
+       "−ظا<bdi dir='ltr'>θ</bdi>"
+      ],
+      [
+       "٣٦٠° <bdi dir='ltr'>− θ</bdi>",
+       "−جا<bdi dir='ltr'>θ</bdi>",
+       "جتا<bdi dir='ltr'>θ</bdi>",
+       "−ظا<bdi dir='ltr'>θ</bdi>",
+       "−قتا<bdi dir='ltr'>θ</bdi>",
+       "قا<bdi dir='ltr'>θ</bdi>",
+       "−ظتا<bdi dir='ltr'>θ</bdi>"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "variant": "tip",
+     "title": "طريقة الحفظ",
+     "html": "<p>لو الزاوية فيها <b>٩٠°</b> أو <b>٢٧٠°</b> (يعني فردي)، الدالة بتتحول لمتتامتها: جا ↔ جتا، ظا ↔ ظتا، قا ↔ قتا. ولو فيها <b>١٨٠°</b> أو <b>٣٦٠°</b> (زوجي)، الدالة بتفضل زي ما هي.</p><p class='mb-0'>والإشارة: شوف الربع اللي فيه الزاوية الأصلية، وقارنها بإشارة الدالة الأصلية في الربع ده.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "مصطلحات الدرس",
+   "blocks": [
+    {
+     "type": "terms",
+     "items": [
+      {
+       "ar": "زاويتان متنسبتان",
+       "en": "Related angles",
+       "def": "زاويتان مجموعهما أو الفرق بينهما يساوي عددًا صحيحًا من القوائم (مضاعفًا صحيحًا لـ ١٨٠°)."
+      },
+      {
+       "ar": "زاويتان متتامتان",
+       "en": "Complementary angles",
+       "def": "زاويتان مجموع قياسيهما ٩٠°."
+      },
+      {
+       "ar": "زاويتان متكاملتان",
+       "en": "Supplementary angles",
+       "def": "زاويتان مجموع قياسيهما ١٨٠°."
+      },
+      {
+       "ar": "الضلع النهائي",
+       "en": "Terminal side",
+       "def": "الضلع اللي بيحدد الزاوية في الوضع القياسي، وطرفه نقطة على دائرة الوحدة."
+      },
+      {
+       "ar": "دائرة الوحدة",
+       "en": "Unit circle",
+       "def": "دائرة مركزها نقطة الأصل ونصف قطرها وحدة، ونقطة عليها (س، ص) بتحقق س² + ص² = ١."
+      },
+      {
+       "ar": "الحل العام",
+       "en": "General solution",
+       "def": "كل قيم الزاوية اللي بتحقق المعادلة، وبنكتبها بدلالة عدد صحيح ن مع <bdi dir='ltr'>٢π</bdi>ن أو <bdi dir='ltr'>π</bdi>ن."
+      },
+      {
+       "ar": "الزاوية الحادة",
+       "en": "Acute angle",
+       "def": "زاوية قياسها أكبر من ٠° وأصغر من ٩٠°."
+      },
+      {
+       "ar": "الدالة المتتامة",
+       "en": "Cofunction",
+       "def": "كل زوج من الدوال اللي بيتحول واحد للتانى عند الزاوية المتتامة: جا وجتا، ظا وظتا، قا وقتا."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "أدوات الدرس ومراجعته",
+   "blocks": [
+    {
+     "type": "mount",
+     "mount": "progress"
+    },
+    {
+     "type": "mount",
+     "mount": "quiz",
+     "mode": "quick",
+     "count": "10",
+     "title": "اختبار سريع (١٠ أسئلة عشوائية)"
+    },
+    {
+     "type": "mount",
+     "mount": "quiz",
+     "mode": "unit",
+     "count": "",
+     "title": "اختبار شامل على الدرس ٤-٤"
+    },
+    {
+     "type": "mount",
+     "mount": "flashcards"
+    },
+    {
+     "type": "mount",
+     "mount": "lawsheet"
+    },
+    {
+     "type": "mount",
+     "mount": "calc-trig"
+    }
+   ]
+  }
+ ]
+}

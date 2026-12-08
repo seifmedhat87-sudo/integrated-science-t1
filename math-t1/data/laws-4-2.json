@@ -1,0 +1,48 @@
+{
+  "lesson": "4-2",
+  "title": "قوانين الدرس ٤-٢: تطبيقات التشابه في الدائرة",
+  "cards": [
+    {
+      "id": "c1",
+      "title": "وتران متقاطعان داخل الدائرة",
+      "front": "الوتران <span class='math'>اب</span> و <span class='math'>جـد</span> يتقاطعان في <span class='math'>هـ</span>",
+      "back": "<span class='math'>هـ ا × هـ ب = هـ جـ × هـ د</span>؛ لأن <span class='math'>△هـ ا د ~ △هـ جـ ب</span> (زاويتان محيطيتان تشتركان في القوس نفسه).",
+      "short": "هـا × هـب = هـجـ × هـد"
+    },
+    {
+      "id": "c2",
+      "title": "قاطعان من نقطة خارج الدائرة",
+      "front": "من النقطة الخارجية <span class='math'>هـ</span> قاطعان يقطعان الدائرة في <span class='math'>ا ، ب</span> و <span class='math'>جـ ، د</span>",
+      "back": "<span class='math'>هـ ا × هـ ب = هـ جـ × هـ د</span>؛ أي حاصل ضرب الجزء الخارجي في القاطع كاملًا يتساوى للقاطعين.",
+      "short": "خارجي × كامل = خارجي × كامل"
+    },
+    {
+      "id": "c3",
+      "title": "مماس وقاطع من نقطة خارجية (نتيجة ١)",
+      "front": "<span class='math'>م جـ</span> يمس الدائرة في <span class='math'>جـ</span> ، و <span class='math'>م ب</span> يقطعها في <span class='math'>ا ، ب</span>",
+      "back": "<span class='math'>(م جـ)² = م ا × م ب</span>",
+      "short": "(المماس)² = خارجي × كامل"
+    },
+    {
+      "id": "c4",
+      "title": "عكس التمرين المشهور (شرط الرباعي الدائري)",
+      "front": "<span class='math'>اب ∩ جـد = {هـ}</span> و <span class='math'>هـ</span> مختلفة عن <span class='math'>ا ، ب ، جـ ، د</span>",
+      "back": "إذا كان <span class='math'>هـ ا × هـ ب = هـ جـ × هـ د</span> فإن النقط <span class='math'>ا ، ب ، جـ ، د</span> تقع على دائرة واحدة، ويكون الشكل رباعيًا دائريًا.",
+      "short": "تساوي حاصلي الضرب ⟸ رباعي دائري"
+    },
+    {
+      "id": "c5",
+      "title": "نتيجة ٢: عكس حالة المماس",
+      "front": "<span class='math'>(هـ ا)² = هـ ب × هـ جـ</span>",
+      "back": "فإن <span class='math'>هـ ا</span> تمس الدائرة المارة بالنقط <span class='math'>ا ، ب ، جـ</span> عند النقطة <span class='math'>ا</span>.",
+      "short": "(هـا)² = هـب × هـجـ ⟸ مماس"
+    },
+    {
+      "id": "c6",
+      "title": "المثلثان المتشابهان في التمرين المشهور",
+      "front": "من <span class='math'>هـ</span> يرسم <span class='math'>ا د</span> و <span class='math'>ب جـ</span>",
+      "back": "<span class='math'>△هـ ا د ~ △هـ جـ ب</span> لأن <span class='math'>م(∠هـ ا د) = م(∠هـ جـ ب)</span> و <span class='math'>م(∠هـ د ا) = م(∠هـ ب جـ)</span> (زاويتان محيطيتان على القوس نفسه)، ومنه <span class='math'>هـ ا / هـ جـ = هـ د / هـ ب</span>.",
+      "short": "△هـاد ~ △هـجـب"
+    }
+  ]
+}
