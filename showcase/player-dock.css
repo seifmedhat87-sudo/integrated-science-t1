@@ -1,0 +1,94 @@
+/* ============================================================
+   مشغّل الدرس الموحّد: شريط واحد فوق أول قسم في كل صفحة درس.
+   يعتمد على متغيّرات الصفحة نفسها (--paper، --surface، --ink، --accent، --rule).
+   ============================================================ */
+
+.lesson-dock{
+  position:sticky;
+  inset-block-start:0;
+  z-index:40;
+  margin-block:var(--s5) 0;
+  background:color-mix(in srgb,var(--paper) 96%,transparent);
+  backdrop-filter:saturate(120%) blur(4px);
+  border:1px solid var(--rule);
+  border-radius:var(--r);
+  padding:var(--s2) var(--s3);
+}
+.lesson-dock .ld-in{
+  display:flex;
+  align-items:center;
+  gap:var(--s2);
+  flex-wrap:wrap;
+}
+.lesson-dock .ld-btn{
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  gap:var(--s1);
+  font-family:inherit;
+  font-size:.82rem;
+  line-height:1.2;
+  padding:.5rem .8rem;
+  border:1px solid var(--accent);
+  border-radius:var(--r);
+  background:var(--paper);
+  color:var(--accent);
+  cursor:pointer;
+  transition:background var(--d1) var(--e1),color var(--d1) var(--e1);
+}
+.lesson-dock .ld-btn:hover,
+.lesson-dock .ld-btn:focus-visible{background:var(--accent);color:var(--paper)}
+.lesson-dock .ld-btn[disabled]{opacity:.45;cursor:default}
+.lesson-dock .ld-main[aria-pressed="true"]{background:var(--accent);color:var(--paper)}
+.lesson-dock .ld-ico{width:.62rem;height:.62rem;flex:none;display:block;background:currentColor;
+  clip-path:polygon(12% 4%,96% 50%,12% 96%)}
+.lesson-dock .ld-main[aria-pressed="true"] .ld-ico{
+  clip-path:polygon(14% 6%,38% 6%,38% 94%,14% 94%,14% 6%,62% 6%,86% 6%,86% 94%,62% 94%,62% 6%)}
+.lesson-dock .ld-count{
+  flex:none;
+  font-size:.78rem;
+  color:var(--ink-2);
+  font-variant-numeric:tabular-nums;
+}
+.lesson-dock .ld-count bdi{color:var(--ink);font-weight:700}
+.lesson-dock .ld-title{
+  flex:1 1 8rem;
+  min-width:0;
+  font-size:.8rem;
+  color:var(--ink);
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.lesson-dock .ld-track{
+  flex:1 1 6rem;
+  min-width:4rem;
+  height:6px;
+  background:var(--rule);
+  border-radius:3px;
+  position:relative;
+  cursor:pointer;
+  touch-action:none;
+}
+.lesson-dock .ld-track[aria-disabled="true"]{cursor:default;opacity:.7}
+.lesson-dock .ld-track:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.lesson-dock .ld-fill{position:absolute;inset-block:0;left:0;width:0;background:var(--accent);border-radius:3px}
+.lesson-dock .ld-time{flex:none;font-size:.76rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
+
+/* لينك الفهرس أسفل كل درس */
+.ld-library{
+  margin:var(--s5) auto var(--s6);
+  max-width:var(--measure,34rem);
+  text-align:center;
+  font-size:.9rem;
+}
+.ld-library a{color:var(--accent);text-decoration:none;border-block-end:1px solid currentColor;padding-block-end:1px}
+.ld-library a:hover,.ld-library a:focus-visible{background:var(--surface)}
+
+@media print{
+  .lesson-dock,.ld-library{display:none !important}
+}
+@media (max-width:30rem){
+  .lesson-dock .ld-title{display:none}
+  .lesson-dock .ld-time{display:none}
+}

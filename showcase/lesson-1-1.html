@@ -515,6 +515,8 @@ svg.in .fx{
 @media print{.part{padding-block:var(--s5)}h1,h2,h3{break-after:avoid}.item,.q,.plate,.analogy{break-inside:avoid}}
 
 </style>
+<link rel="stylesheet" href="player-dock.css">
+<script src="player-dock.js" defer></script>
 </head>
 <body>
 
@@ -1139,6 +1141,7 @@ svg.in .fx{
 </div></div>
 </section>
 
+<p class="ld-library"><a href="library.html">كل دروس الكتاب <span aria-hidden="true">←</span></a></p>
 </main>
 
 
@@ -1306,7 +1309,7 @@ svg.in .fx{
     }
     function active() {
       var t = au.currentTime + 0.02, i = 0, k;
-      for (k = 0; k < times.length; k++) { if (t >= times[k]) i = k; else break; }
+      for (k = 0; k < times.length && k < spans.length; k++) { if (t >= times[k]) i = k; else break; }
       return i;
     }
     function paint() {
@@ -1341,7 +1344,7 @@ svg.in .fx{
         state(false);
       }
     });
-    au.addEventListener('play', function () { state(true); });
+    au.addEventListener('play', function () { apis.forEach(function (o) { if (o !== api && !o.au.paused) o.au.pause(); }); state(true); });
     au.addEventListener('pause', function () { state(false); });
     au.addEventListener('ended', function () { state(false); paint(); });
     au.addEventListener('timeupdate', paint);

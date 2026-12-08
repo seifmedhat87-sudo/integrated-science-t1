@@ -543,6 +543,8 @@ tbody tr:last-child td{border-block-end:0}
 .bank-line a:hover,.bank-line a:focus-visible{background:var(--accent);color:var(--paper)}
 @media print{.audioblk{display:none!important}}
 </style>
+<link rel="stylesheet" href="player-dock.css">
+<script src="player-dock.js" defer></script>
 </head>
 <body>
 <div class="progress" aria-hidden="true"><i id="bar"></i></div>
@@ -1381,6 +1383,7 @@ tbody tr:last-child td{border-block-end:0}
     </div>
 </section>
 
+<p class="ld-library"><a href="library.html">كل دروس الكتاب <span aria-hidden="true">←</span></a></p>
 </main>
 
 <footer class="foot">
@@ -1544,7 +1547,7 @@ tbody tr:last-child td{border-block-end:0}
     }
     function active() {
       var t = au.currentTime + 0.02, i = 0, k;
-      for (k = 0; k < times.length; k++) { if (t >= times[k]) i = k; else break; }
+      for (k = 0; k < times.length && k < spans.length; k++) { if (t >= times[k]) i = k; else break; }
       return i;
     }
     function paint() {
@@ -1579,7 +1582,7 @@ tbody tr:last-child td{border-block-end:0}
         state(false);
       }
     });
-    au.addEventListener('play', function () { state(true); });
+    au.addEventListener('play', function () { apis.forEach(function (o) { if (o !== api && !o.au.paused) o.au.pause(); }); state(true); });
     au.addEventListener('pause', function () { state(false); });
     au.addEventListener('ended', function () { state(false); paint(); });
     au.addEventListener('timeupdate', paint);
