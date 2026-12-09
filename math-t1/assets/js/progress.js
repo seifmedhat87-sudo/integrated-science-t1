@@ -25,6 +25,7 @@
   }
   function secStr(ms) {
     if (!ms) return "—";
+    if (ms < 1000) return "أقل من ثانية";
     var s = Math.round(ms / 1000);
     if (s < 60) return ar(s) + " ث";
     var m = Math.floor(s / 60), r = s % 60;
@@ -256,8 +257,8 @@
           (d.name ? d.name : "الخطأ: " + d.why) + "</div>" +
           '<ul class="diag-list">' +
           '<li><b>الخطوة</b><span>' + (d.step || "راجع الحل النموذجي") + "</span></li>" +
-          '<li><b>سبب الخطأ</b><span>' + (d.why || "") + "</span></li>" +
-          '<li><b>تلميح</b><span>' + (d.hint || "") + "</span></li>" +
+          (d.why ? '<li><b>سبب الخطأ</b><span>' + d.why + "</span></li>" : "") +
+          (d.hint ? '<li><b>تلميح</b><span>' + d.hint + "</span></li>" : "") +
           "</ul>" +
           '<div class="diag-acts">' +
           (d.sim ? '<button class="btn btn-sm" data-sim="' + d.qid + '">سؤال مشابه للتأكد</button>' : "") +
@@ -402,14 +403,16 @@
     Object.keys(st.skills).forEach(function (id) {
       var s = st.skills[id];
       if (!s.seen) return;
-      /* إتقان = دقة مع تصغير للعيّنة الصغيرة */
-      var mastery = Math.round(100 * (s.correct + 1) / (s.seen + 2));
+      /* إتقان = نسبة الإجابات الصح الحقيقية. العيّنة الصغيرة بتتوسم بدل ما تتلوّن بنسبة مضللة */
+      var mastery = s.seen ? Math.round(100 * s.correct / s.seen) : 0;
       skills.push({ id: id, name: exam.skills[id] ? exam.skills[id].title : id,
                     lesson: exam.skills[id] ? exam.skills[id].lesson : "", mastery: mastery,
                     seen: s.seen, due: s.due, interval: s.interval });
     });
     skills.sort(function (a, b) { return a.mastery - b.mastery; });
-    var overall = skills.length ? Math.round(skills.reduce(function (m, s) { return m + s.mastery; }, 0) / skills.length) : 0;
+    var solid = skills.filter(function (s) { return s.seen >= 3; });
+    var base = solid.length ? solid : skills;
+    var overall = base.length ? Math.round(base.reduce(function (m, s) { return m + s.mastery; }, 0) / base.length) : 0;
 
     /* أكثر ٣ أخطاء متكررة */
     var errs = {};
@@ -523,7 +526,7 @@
     else {
       html += '<ul class="skill-list">' + needReview.slice(0, 6).map(function (x) {
         return '<li class="skill-row is-weak"><span class="sr-name"><a href="lesson-' + x.lesson + '.html">' + x.title + "</a></span>" +
-          '<span class="sr-num">' + pct(x.acc) + " من " + ar(x.t) + " سؤال</span>" +
+          '<span class="sr-num">' + (x.t < 3 ? '<span class="chip chip-soon">عينة صغيرة</span> ' : pct(x.acc) + " ") + "من " + ar(x.t) + " سؤال</span>" +
           '<div class="bar"><i style="width:' + x.acc + '%"></i></div></li>';
       }).join("") + "</ul>";
     }
@@ -536,7 +539,8 @@
       html += '<ul class="skill-list">' + skills.slice(0, 12).map(function (s) {
         return '<li class="skill-row ' + (s.mastery >= 80 ? "is-strong" : s.mastery < 50 ? "is-weak" : "") + '">' +
           '<span class="sr-name">' + s.name + ' <a class="small muted" href="lesson-' + s.lesson + '.html">(' + s.lesson + ")</a></span>" +
-          '<span class="sr-num">' + pct(s.mastery) + " من " + ar(s.seen) + " سؤال</span>" +
+          '<span class="sr-num">' + (s.seen < 3 ? '<span class="chip chip-soon">عينة صغيرة</span> ' : pct(s.mastery) + " ") +
+            "من " + ar(s.seen) + " سؤال</span>" +
           '<div class="bar"><i style="width:' + s.mastery + '%"></i></div></li>';
       }).join("") + "</ul>";
       if (skills.length > 12) html += '<p class="small muted" style="margin-top:8px">وأول ' + ar(skills.length - 12) + " مهارة أقوى مخفيين هنا.</p>";

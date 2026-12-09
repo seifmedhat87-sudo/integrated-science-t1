@@ -486,8 +486,8 @@
         '<div class="diag-head"><span class="badge">تشخيص الخطأ</span>' + esc(name) + "</div>" +
         '<ul class="diag-list">' +
         '<li><b>الخطوة</b><span>' + esc(d.step) + "</span></li>" +
-        '<li><b>سبب الخطأ</b><span>' + esc(d.why) + "</span></li>" +
-        '<li><b>تلميح</b><span>' + esc(d.hint || q.hint || "") + "</span></li>" +
+        (d.why ? '<li><b>سبب الخطأ</b><span>' + esc(d.why) + "</span></li>" : "") +
+        (d.hint || q.hint ? '<li><b>تلميح</b><span>' + esc(d.hint || q.hint) + "</span></li>" : "") +
         "</ul>";
       var acts = ui.el("div", { class: "diag-acts" });
       var sim = ui.el("button", { class: "btn btn-sm", type: "button" }, "جرّب سؤال مشابه");
