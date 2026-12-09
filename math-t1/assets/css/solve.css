@@ -1,0 +1,82 @@
+/* ==========================================================================
+   math-t1 — solve.css
+   مساحة الحل: لوحة الرسم + خطوات الحل + المقارنة بالحل النموذجي.
+   نفس متغيرات base.css ونفس مكوّنات exam.css (.panel, .btn, .chip).
+   ========================================================================== */
+
+.solve-pick { align-items: center; gap: 8px; flex-wrap: wrap; }
+.solve-pick-label { font-size: 13px; color: var(--ink-2); }
+.solve-pick select {
+  min-height: 44px; max-width: 100%; padding: 8px 12px;
+  border: 1px solid var(--line-strong); border-radius: 12px;
+  background: var(--surface); color: var(--ink); font: inherit; font-size: 14px;
+}
+
+.solve-grid { display: grid; gap: 18px; align-items: start; }
+.solve-col { display: grid; gap: 18px; min-width: 0; }
+@media (min-width: 1000px) {
+  .solve-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); }
+}
+
+.solve-q-panel .q-text { font-size: clamp(16px, 2.4vw, 19px); line-height: 1.9; margin: 10px 0 0; }
+.solve-q-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.solve-q-head .small { margin-inline-start: auto; }
+.solve-hint { margin: 10px 0 0; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--line); }
+
+.solve-tools {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.solve-tools .tool-btn { min-height: 44px; min-width: 44px; }
+.solve-tools .tool-btn.is-on { background: var(--primary); color: var(--primary-ink); border-color: var(--primary); }
+.solve-sep { width: 1px; height: 24px; background: var(--line); margin: 0 2px; }
+.swatch {
+  width: 34px; height: 34px; min-width: 34px; border-radius: 50%;
+  border: 2px solid var(--line-strong); background: var(--sw, #151830); padding: 0;
+  cursor: pointer;
+}
+.swatch.is-on { outline: 3px solid var(--primary-soft); border-color: var(--primary); }
+
+.canvas-wrap {
+  position: relative; border: 1px solid var(--line-strong); border-radius: 16px;
+  background: #fff; overflow: hidden; touch-action: none;
+}
+#board { display: block; width: 100%; height: 400px; touch-action: none; cursor: crosshair; }
+@media (min-width: 700px) { #board { height: 470px; } }
+@media (min-width: 1000px) { #board { height: 520px; } }
+
+.solve-tip { margin: 10px 0 0; }
+.solve-acts { margin-top: 12px; }
+
+.solve-panel-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.solve-panel-head h2 { font-size: 16px; margin: 0; }
+.solve-panel-head .btn { margin-inline-start: auto; }
+
+.steps { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; counter-reset: st; }
+.step {
+  border: 1px solid var(--line); border-radius: 14px; background: var(--surface-2);
+  padding: 10px 12px;
+}
+.step-head { display: flex; align-items: center; gap: 10px; }
+.step-n {
+  width: 26px; height: 26px; min-width: 26px; border-radius: 50%;
+  background: var(--primary-soft); color: var(--primary);
+  display: grid; place-items: center; font-size: 13px; font-weight: 700;
+}
+.step-note { font-size: 13px; color: var(--ink-2); }
+.step .step-body { margin: 8px 0 0; font-size: 15.5px; line-height: 1.9; }
+.step .step-body[hidden] { display: none; }
+.step .step-toggle { margin-inline-start: auto; min-height: 36px; }
+.step.is-open { background: var(--surface); border-color: var(--line-strong); }
+
+.cmp { display: grid; gap: 14px; margin-top: 12px; }
+@media (min-width: 760px) { .cmp { grid-template-columns: 1fr 1fr; align-items: start; } }
+.cmp-item { margin: 0; min-width: 0; }
+.cmp-item figcaption { color: var(--ink-2); margin-bottom: 6px; }
+.cmp img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 12px; background: #fff; }
+.cmp-sol { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: var(--surface-2); }
+.cmp-sol ol { margin: 0; padding-inline-start: 20px; display: grid; gap: 8px; font-size: 15px; line-height: 1.9; }
+.cmp-sol .sol-hint { margin: 10px 0 0; padding-top: 10px; border-top: 1px dashed var(--line-strong); font-size: 13.5px; color: var(--ink-2); }
+
+/* الوضع الليلي: اللوحة تفضل ورقة بيضا */
+[data-theme="dark"] .canvas-wrap, [data-theme="dark"] .cmp img { background: #fff; }

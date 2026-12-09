@@ -58,6 +58,7 @@
       '<div class="row">' +
       '<a class="btn" href="dashboard.html">لوحة التقدم</a>' +
       '<a class="btn btn-ghost" href="diagnostic.html">اختبار تحديد المستوى</a>' +
+      '<a class="btn btn-ghost" href="solve.html">مساحة الحل</a>' +
       (queue.length ? '<a class="btn btn-ghost" href="exam.html?retest=1&m=practice">إعادة الأسئلة الغلط (' + ar(queue.length) + ")</a>" : "") +
       "</div></section>";
 
@@ -263,6 +264,7 @@
           '<div class="diag-acts">' +
           (d.sim ? '<button class="btn btn-sm" data-sim="' + d.qid + '">سؤال مشابه للتأكد</button>' : "") +
           '<button class="btn btn-sm btn-ghost" data-sol="' + d.qid + '">الحل النموذجي</button>' +
+          '<a class="btn btn-sm btn-ghost" href="solve.html?q=' + encodeURIComponent(d.qid) + '">مساحة الحل</a>' +
           "</div><div data-solbox></div></div></li>";
       });
       html += "</ul>";
@@ -287,6 +289,7 @@
         '<a class="btn" href="exam.html?retest=1&m=practice">إعادة الأسئلة الغلط (' + ar(wrong.filter(function (i) { return i.type === "mcq"; }).length) + ")</a>" : "") +
       '<a class="btn btn-ghost" href="dashboard.html">لوحة التقدم</a>' +
       '<a class="btn btn-ghost" href="exams.html">مركز الامتحانات</a>' +
+      '<a class="btn btn-ghost" href="solve.html">مساحة الحل</a>' +
       '<button class="btn btn-ghost" onclick="window.print()">طباعة</button>' +
       "</div>";
 
@@ -382,7 +385,8 @@
     });
     html += "</ul></section>";
     html += '<div class="row" style="margin-top:16px"><a class="btn" href="dashboard.html">لوحة التقدم</a>' +
-      '<a class="btn btn-ghost" href="exams.html">مركز الامتحانات</a></div>';
+      '<a class="btn btn-ghost" href="exams.html">مركز الامتحانات</a>' +
+      '<a class="btn btn-ghost" href="solve.html">مساحة الحل</a></div>';
     root.innerHTML = html;
   }
 
@@ -394,7 +398,7 @@
     if (!attempts.length) {
       root.innerHTML = '<section class="ex-hero"><span class="chip chip-accent">لوحة التقدم</span>' +
         "<h1>لسه مفيش بيانات</h1><p class=\"lead mb-0\">ابدأ باختبار تحديد المستوى (١٢ سؤال، ١٢ دقيقة) عشان نرسم مسار مراجعتك، أو جرّب اختبار درس.</p>" +
-        '<div class="row"><a class="btn" href="diagnostic.html">اختبار تحديد المستوى</a><a class="btn btn-ghost" href="exams.html">مركز الامتحانات</a></div></section>';
+        '<div class="row"><a class="btn" href="diagnostic.html">اختبار تحديد المستوى</a><a class="btn btn-ghost" href="exams.html">مركز الامتحانات</a><a class="btn btn-ghost" href="solve.html">مساحة الحل</a></div></section>';
       return;
     }
 
@@ -465,7 +469,7 @@
     var html = '<section class="ex-hero"><span class="chip chip-accent">لوحة التقدم</span>' +
       "<h1>مستواك الحالي: " + pct(overall) + " إتقان</h1>" +
       '<p class="mb-0">' + ar(skills.length) + " مهارة اتدرّبت عليها، " + ar(attempts.length) + " محاولة، " +
-      "ومتوسط زمن السؤال " + secStr(avg) + ".</p></section>";
+      "ومتوسط زمن السؤال " + secStr(avg) + '.</p><div class="row"><a class="btn btn-sm btn-ghost" href="solve.html">مساحة الحل</a></div></section>';
 
     html += '<div class="stat-grid" style="margin-bottom:16px">' +
       '<div class="stat"><div class="st-num">' + pct(overall) + '</div><div class="st-label">متوسط الإتقان</div></div>' +
@@ -563,6 +567,7 @@
     html += "</div>"; /* dash-grid */
 
     html += '<div class="row" style="margin-top:18px"><a class="btn" href="exams.html">مركز الامتحانات</a>' +
+      '<a class="btn btn-ghost" href="solve.html">مساحة الحل</a>' +
       '<button class="btn btn-ghost" id="ex-reset">مسح كل البيانات</button></div>';
 
     root.innerHTML = html;

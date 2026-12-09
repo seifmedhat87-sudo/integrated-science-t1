@@ -436,3 +436,15 @@
 .math .surd > .rad { font-size: 1.25em; line-height: 1; }
 .math .surd > .under { border-top: 1.4px solid currentColor; padding: 0 .12em; margin-top: .12em; }
 .math .eq { display: inline-flex; align-items: center; gap: .35em; flex-wrap: wrap; }
+
+/* ---------- رأس الصفحات الجديدة على الموبايل: ٥ عناصر نافيجيشن بدل ٤ ---------- */
+@media (max-width: 720px) {
+  body[data-page="exams"] .header-nav,
+  body[data-page="exam"] .header-nav,
+  body[data-page="result"] .header-nav,
+  body[data-page="dashboard"] .header-nav,
+  body[data-page="diagnostic"] .header-nav,
+  body[data-page="solve"] .header-nav {
+    flex-wrap: wrap; overflow: visible; row-gap: 4px;
+  }
+}

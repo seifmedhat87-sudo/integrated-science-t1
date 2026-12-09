@@ -344,6 +344,7 @@
       '<div class="toc-tools">' +
       '<button type="button" class="btn btn-sm btn-ghost" data-action="focus">وضع التركيز</button>' +
       '<button type="button" class="btn btn-sm btn-ghost" data-action="print">طباعة كارت القوانين</button>' +
+      '<a class="btn btn-sm btn-ghost" href="solve.html?lesson=' + L.id + '">مساحة الحل</a>' +
       "</div>";
     var tocOl = toc.querySelector("ol");
 
