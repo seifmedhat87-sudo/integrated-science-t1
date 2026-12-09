@@ -470,3 +470,12 @@ body.focus-mode { background-image: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
+
+/* ---------- نافيجيشن بـ٥ عناصر: يلفّ على سطرين على الموبايل بدل ما يتخبى ورا السحب ---------- */
+@media (max-width: 720px) {
+  body[data-page="index"] .header-nav,
+  body[data-page="library"] .header-nav,
+  body[data-page="figures"] .header-nav {
+    flex-wrap: wrap; overflow: visible; row-gap: 4px;
+  }
+}
