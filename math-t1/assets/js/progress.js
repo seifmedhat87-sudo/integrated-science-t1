@@ -235,7 +235,7 @@
         var lesson = exam.skills[sid] ? exam.skills[sid].lesson : "";
         html += '<li class="skill-row ' + (p >= 80 ? "is-strong" : p < 50 ? "is-weak" : "") + '">' +
           '<span class="sr-name">' + name + (lesson ? ' <a class="small muted" href="lesson-' + lesson + '.html">(الدرس ' + lesson + ")</a>" : "") + "</span>" +
-          '<span class="sr-num">' + pct(p) + " (" + ar(s.c) + " من " + ar(s.t) + ")</span>" +
+          '<span class="sr-num">' + (s.t < 3 ? '<span class="chip chip-soon">عينة صغيرة</span> ' : pct(p) + " ") + "(" + ar(s.c) + " من " + ar(s.t) + ")</span>" +
           '<div class="bar"><i style="width:' + p + '%"></i></div></li>';
       });
       html += "</ul></section>";
